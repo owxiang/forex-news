@@ -4,4 +4,4 @@
 |------|----------|-------|--------|----------|----------|
 | 10:00 | USD | OPEC Meeting |  |  |  |
 | 10:00 | EUR | Spanish General Election |  |  |  |
-| 23:50 | JPY | Industrial Production (MoM) (Oct) |  |  | 2.0% |
+| 23:50 | JPY | Industrial Production (MoM) (Oct) | -1.6% |  | 2.0% |
