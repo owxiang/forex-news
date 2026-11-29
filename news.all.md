@@ -13,4 +13,4 @@
 | 23:50 | JPY | Low | Industrial Production forecast 2m ahead (MoM) (Dec) |  |  | 0.8% |
 | 23:50 | JPY | Low | Large Retailers' Sales (MoM) (Oct) |  |  | -0.7% |
 | 23:50 | JPY | Low | Large Scale Retail Sales YoY (YoY) (Oct) |  | 2.2% | 2.0% |
-| 23:50 | JPY | Low | Retail Sales (YoY) (Oct) |  | 2.7% | 2.3% |
+| 23:50 | JPY | Low | Retail Sales (YoY) (Oct) |  | 2.7% | 2.4% |
