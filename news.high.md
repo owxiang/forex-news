@@ -1,8 +1,7 @@
-## 03 December 2026 - High Impact Forex News
+## 04 December 2026 - High Impact Forex News
 
 | Time (GMT) | Currency | Event | Actual | Forecast | Previous |
 |------|----------|-------|--------|----------|----------|
-| 13:30 | USD | Initial Jobless Claims |  | 192K | 189K |
-| 14:45 | USD | S&P Global Services PMI (Nov) |  | 54.7 | 56.1 |
-| 15:00 | USD | ISM Non-Manufacturing PMI (Nov) |  | 54.5 | 54.5 |
-| 15:00 | USD | ISM Non-Manufacturing Prices (Nov) |  |  | 73.0 |
+| 13:30 | USD | Average Hourly Earnings (MoM) (Nov) |  | 0.3% | 0.4% |
+| 13:30 | USD | Nonfarm Payrolls (Nov) |  | 92K | 165K |
+| 13:30 | USD | Unemployment Rate (Nov) |  | 4.1% | 4.1% |
