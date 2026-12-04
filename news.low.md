@@ -29,15 +29,15 @@
 | 13:30 | CAD | Participation Rate (Nov) | 64.7% |  | 64.8% |
 | 15:00 | USD | Michigan Current Conditions (Dec) | 50.8 |  | 49.4 |
 | 15:00 | CAD | Ivey PMI n.s.a (Nov) | 52.0 |  | 56.4 |
-| 18:00 | BRL | Trade Balance (Nov) |  | 8.60B | 9.32B |
-| 20:30 | USD | CFTC Aluminium speculative net positions |  |  | -2.3K |
-| 20:30 | USD | CFTC Copper speculative net positions |  |  | 9.6K |
-| 20:30 | USD | CFTC Corn speculative net positions |  |  | 5.3K |
-| 20:30 | USD | CFTC Natural Gas speculative net positions |  |  | -257.5K |
-| 20:30 | USD | CFTC Silver speculative net positions |  |  | 15.8K |
-| 20:30 | USD | CFTC Soybeans speculative net positions |  |  | 155.7K |
-| 20:30 | USD | CFTC Wheat speculative net positions |  |  | -64.6K |
-| 20:30 | CAD | CFTC CAD speculative net positions |  |  | -35.0K |
-| 20:30 | MXN | CFTC MXN speculative net positions |  |  | 25.6K |
-| 20:30 | CHF | CFTC CHF speculative net positions |  |  | -4.0K |
-| 20:30 | NZD | CFTC NZD speculative net positions |  |  | -63.2K |
+| 18:00 | BRL | Trade Balance (Nov) | 7.66B | 8.60B | 9.14B |
+| 20:30 | USD | CFTC Aluminium speculative net positions | -2.3K |  | -2.3K |
+| 20:30 | USD | CFTC Copper speculative net positions | 8.2K |  | 9.6K |
+| 20:30 | USD | CFTC Corn speculative net positions | 22.0K |  | 5.3K |
+| 20:30 | USD | CFTC Natural Gas speculative net positions | -257.3K |  | -257.5K |
+| 20:30 | USD | CFTC Silver speculative net positions | 14.5K |  | 15.8K |
+| 20:30 | USD | CFTC Soybeans speculative net positions | 168.0K |  | 155.7K |
+| 20:30 | USD | CFTC Wheat speculative net positions | -58.4K |  | -64.6K |
+| 20:30 | CAD | CFTC CAD speculative net positions | -65.1K |  | -35.0K |
+| 20:30 | MXN | CFTC MXN speculative net positions | 27.4K |  | 25.6K |
+| 20:30 | CHF | CFTC CHF speculative net positions | -8.3K |  | -4.0K |
+| 20:30 | NZD | CFTC NZD speculative net positions | -58.8K |  | -63.2K |

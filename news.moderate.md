@@ -18,14 +18,14 @@
 | 15:00 | USD | Michigan Consumer Sentiment (Dec) | 55.7 | 53.4 | 51.5 |
 | 15:00 | CAD | Ivey PMI (Nov) | 55.8 | 57.5 | 58.3 |
 | 15:30 | EUR | German Buba President Nagel Speaks |  |  |  |
-| 18:00 | USD | U.S. Baker Hughes Oil Rig Count |  | 469 | 470 |
-| 18:00 | USD | U.S. Baker Hughes Total Rig Count |  |  | 607 |
-| 20:30 | GBP | CFTC GBP speculative net positions |  |  | -36.6K |
-| 20:30 | USD | CFTC Crude Oil speculative net positions |  |  | 52.4K |
-| 20:30 | USD | CFTC Gold speculative net positions |  |  | 157.3K |
-| 20:30 | USD | CFTC Nasdaq 100 speculative net positions |  |  | 14.4K |
-| 20:30 | USD | CFTC S&P 500 speculative net positions |  |  | -52.2K |
-| 20:30 | AUD | CFTC AUD speculative net positions |  |  | -184.8K |
-| 20:30 | BRL | CFTC BRL speculative net positions |  |  | 38.5K |
-| 20:30 | JPY | CFTC JPY speculative net positions |  |  | 139.7K |
-| 20:30 | EUR | CFTC EUR speculative net positions |  |  | -122.9K |
+| 18:00 | USD | U.S. Baker Hughes Oil Rig Count | 470 | 469 | 470 |
+| 18:00 | USD | U.S. Baker Hughes Total Rig Count | 607 |  | 607 |
+| 20:30 | GBP | CFTC GBP speculative net positions | -36.0K |  | -36.6K |
+| 20:30 | USD | CFTC Crude Oil speculative net positions | 41.6K |  | 52.4K |
+| 20:30 | USD | CFTC Gold speculative net positions | 151.2K |  | 157.3K |
+| 20:30 | USD | CFTC Nasdaq 100 speculative net positions | 15.8K |  | 14.4K |
+| 20:30 | USD | CFTC S&P 500 speculative net positions | -41.4K |  | -52.2K |
+| 20:30 | AUD | CFTC AUD speculative net positions | -167.4K |  | -184.8K |
+| 20:30 | BRL | CFTC BRL speculative net positions | 42.4K |  | 38.5K |
+| 20:30 | JPY | CFTC JPY speculative net positions | 90.6K |  | 139.7K |
+| 20:30 | EUR | CFTC EUR speculative net positions | -95.1K |  | -122.9K |
