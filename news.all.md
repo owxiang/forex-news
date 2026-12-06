@@ -1,5 +1,5 @@
-## 05 December 2026 - All Forex News
+## 06 December 2026 - All Forex News
 
 | Time (GMT) | Currency | Importance | Event | Actual | Forecast | Previous |
 |------|----------|------------|-------|--------|----------|----------|
-| 16:00 | EUR | Moderate | ECB's Lane Speaks |  |  |  |
+| 23:50 | JPY | Low | Foreign Reserves (USD) (Nov) |  |  | 1,179.1B |
