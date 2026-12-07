@@ -2,13 +2,13 @@
 
 | Time (GMT) | Currency | Event | Actual | Forecast | Previous |
 |------|----------|-------|--------|----------|----------|
-| 07:00 | GBP | Lloyds House Price Index (MoM) (Nov) |  | 0.2% | -0.6% |
-| 07:00 | GBP | Lloyds House Price Index (YoY) (Nov) |  |  | -1.2% |
-| 07:00 | EUR | German Factory Orders (MoM) (Oct) |  | 0.9% | 4.4% |
+| 07:00 | GBP | Lloyds House Price Index (MoM) (Nov) | 0.2% | 0.2% | -0.6% |
+| 07:00 | GBP | Lloyds House Price Index (YoY) (Nov) | -0.7% |  | -1.1% |
+| 07:00 | EUR | German Factory Orders (MoM) (Oct) | -3.1% | 0.9% | 4.9% |
 | 09:15 | GBP | BoE Gov Bailey Speaks |  |  |  |
-| 10:00 | GBP | Mortgage Rate (GBP) (Nov) |  |  | 6.58% |
-| 10:00 | EUR | GDP (YoY) (Q3) |  | 1.3% | 0.5% |
-| 10:00 | EUR | GDP (QoQ) (Q3) |  | 0.4% | 0.4% |
+| 09:30 | GBP | Mortgage Rate (GBP) (Nov) | 6.73% |  | 6.60% |
+| 10:00 | EUR | GDP (QoQ) (Q3) | 0.4% | 0.4% | 0.7% |
+| 10:00 | EUR | GDP (YoY) (Q3) | 1.3% | 1.3% | 0.5% |
 | 11:30 | GBP | MPC Member Ramsden Speaks |  |  |  |
 | 15:45 | EUR | German Buba Vice President Buch Speaks |  |  |  |
 | 16:00 | USD | NY Fed 1-Year Consumer Inflation Expectations (Nov) |  |  | 3.9% |
