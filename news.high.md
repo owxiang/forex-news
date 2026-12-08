@@ -1,5 +1,6 @@
-## 07 December 2026 - High Impact Forex News
+## 08 December 2026 - High Impact Forex News
 
 | Time (GMT) | Currency | Event | Actual | Forecast | Previous |
 |------|----------|-------|--------|----------|----------|
-| 23:50 | JPY | GDP (QoQ) (Q3) |  | 0.0% | 0.0% |
+| 03:30 | AUD | RBA Interest Rate Decision (Dec) | 4.85% | 4.85% | 4.85% |
+| 18:00 | USD | 10-Year Note Auction |  |  | 5.020% |
