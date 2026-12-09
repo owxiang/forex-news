@@ -1,53 +1,79 @@
-## 08 December 2026 - All Forex News
+## 09 December 2026 - All Forex News
 
 | Time (GMT) | Currency | Importance | Event | Actual | Forecast | Previous |
 |------|----------|------------|-------|--------|----------|----------|
-| 00:01 | GBP | Moderate | BRC Retail Sales Monitor (YoY) (Nov) | 0.2% | 1.3% | 1.1% |
-| 00:30 | AUD | Moderate | Building Approvals (MoM) (Oct) | -1.1% | -1.1% | 3.4% |
-| 00:30 | AUD | Low | Building Approvals (YoY) (Oct) | 5.10% | 7.40% | -0.80% |
-| 00:30 | AUD | Moderate | NAB Business Confidence (Nov) | -19 |  | -15 |
-| 00:30 | AUD | Low | NAB Business Survey (Nov) | -11 |  | -2 |
-| 00:30 | AUD | Low | Private House Approvals (Oct) | -2.5% | -2.5% | -5.0% |
-| 02:30 | CNY | Low | Exports (Nov) | 23.40M |  | 28.70M |
-| 02:30 | CNY | Moderate | Exports (YoY) (Nov) | 30.2% | 30.5% | 35.2% |
-| 02:30 | CNY | Low | Imports (Nov) | 34.30M |  | 34.70M |
-| 02:30 | CNY | Moderate | Imports (YoY) (Nov) | 41.8% | 40.0% | 41.6% |
-| 02:30 | CNY | Low | Trade Balance (Nov) | 791.03B | 810.00B | 712.78B |
-| 02:30 | CNY | Moderate | Trade Balance (USD) (Nov) | 117.54B | 120.40B | 105.28B |
-| 03:00 | IDR | Low | Consumer Confidence (Nov) | 119.7 |  | 119.9 |
-| 03:30 | AUD | High | RBA Interest Rate Decision (Dec) | 4.85% | 4.85% | 4.85% |
-| 03:30 | AUD | Moderate | RBA Rate Statement |  |  |  |
-| 03:35 | JPY | Low | 30-Year JGB Auction | 3.931% |  | 3.847% |
-| 04:00 | IDR | Low | Car Sales (YoY) (Nov) | 14.60% |  | 10.00% |
-| 05:00 | JPY | Low | Economy Watchers Current Index (Nov) | 45.7 | 45.7 | 46.1 |
-| 07:00 | EUR | Low | German Industrial Production (YoY) (Oct) | -2.29% |  | 1.10% |
-| 07:00 | EUR | Moderate | German Industrial Production (MoM) (Oct) | -2.8% | -0.1% | 1.2% |
-| 07:45 | EUR | Low | French Current Account (Oct) | -3.40B |  | -2.90B |
-| 07:45 | EUR | Low | French Exports (Oct) | 56.4B |  | 55.5B |
-| 07:45 | EUR | Low | French Imports (Oct) | 64.1B |  | 62.5B |
-| 07:45 | EUR | Low | French Trade Balance (Oct) | -7.7B | -6.4B | -7.1B |
-| 10:00 | GBP | Low | 10-Year Treasury Gilt Auction | 5.136% |  | 5.418% |
-| 10:30 | EUR | Low | German 2-Year Schatz Auction | 3.030% |  | 3.100% |
-| 11:00 | USD | Low | NFIB Small Business Optimism (Nov) | 95.2 | 98.0 | 97.8 |
-| 12:00 | BRL | Moderate | Retail Sales (YoY) (Oct) | 1.7% | 1.8% | 1.7% |
-| 12:00 | BRL | Moderate | Retail Sales (MoM) (Oct) | 0.1% | 0.1% | 0.1% |
-| 13:14 | USD | Moderate | ADP Employment Change Weekly | 16.50K |  | 21.00K |
-| 13:15 | USD | Moderate | ADP Employment Change Weekly | 9.00K |  | 16.50K |
-| 13:30 | USD | Moderate | Exports (Oct) | 331.40B |  | 321.50B |
-| 13:30 | USD | Moderate | Imports (Oct) | 451.60B |  | 426.60B |
-| 13:30 | USD | Moderate | Nonfarm Productivity (QoQ) (Q3) | 4.9% | 3.6% | 1.4% |
-| 13:30 | USD | Moderate | Trade Balance (Oct) | -120.30B | -119.30B | -104.50B |
-| 13:30 | USD | Moderate | Unit Labor Costs (QoQ) (Q3) | -2.0% | -0.7% | 1.2% |
-| 13:30 | CAD | Low | Exports (Oct) | 77.39B |  | 78.68B |
-| 13:30 | CAD | Low | Imports (Oct) | 72.85B |  | 72.96B |
-| 13:30 | CAD | Moderate | Trade Balance (Oct) | 4.55B | 4.90B | 5.72B |
-| 13:55 | USD | Low | Redbook (YoY) | 9.6% |  | 13.0% |
-| 4 min | USD | Moderate | Atlanta Fed GDPNow (Q4) |  | 3.1% | 3.1% |
-| 34 min | USD | Moderate | EIA Short-Term Energy Outlook |  |  |  |
-| 18:00 | USD | High | 10-Year Note Auction |  |  | 5.020% |
-| 21:30 | USD | Moderate | API Weekly Crude Oil Stock |  | 1.500M | -1.191M |
-| 23:00 | KRW | Low | GDP (YoY) (Q3) |  | 3.4% | 3.7% |
-| 23:00 | KRW | Low | GDP (QoQ) (Q3) |  | 1.0% | 0.6% |
-| 23:00 | JPY | Low | Reuters Tankan Index (Dec) |  |  | 27 |
-| 23:50 | JPY | Low | M2 Money Stock (YoY) |  | 1.7% | 1.7% |
-| 23:50 | JPY | Low | M3 Money Supply (Nov) |  |  | 2,344.4B |
+| 00:30 | AUD | Low | RBA Chart Pack Release |  |  |  |
+| 01:00 | AUD | Moderate | RBA Rate Statement |  |  |  |
+| 01:00 | NZD | High | RBNZ Interest Rate Decision | 3.00% | 3.00% | 2.75% |
+| 01:00 | NZD | Moderate | RBNZ Monetary Policy Statement |  |  |  |
+| 01:30 | CNY | Moderate | CPI (YoY) (Nov) | 0.6% | 0.6% | 0.7% |
+| 01:30 | CNY | Moderate | CPI (MoM) (Nov) | -0.2% | -0.2% | 0.0% |
+| 01:30 | CNY | Moderate | PPI (YoY) (Nov) | 5.3% | 5.2% | 5.7% |
+| 02:00 | NZD | Moderate | RBNZ Press Conference |  |  |  |
+| 37 min | IDR | Low | Retail Sales (YoY) (Oct) |  |  | 0.6% |
+| 06:00 | JPY | Low | Machine Tool Orders (YoY) |  |  | 42.5% |
+| 07:00 | EUR | Low | German Exports (MoM) (Oct) |  |  | 2.0% |
+| 07:00 | EUR | Low | German Imports (MoM) (Oct) |  |  | 4.2% |
+| 07:00 | EUR | Moderate | German Trade Balance (Oct) |  | 16.7B | 15.6B |
+| 07:00 | NOK | Low | PPI (YoY) (Nov) |  |  | 59.0% |
+| 09:10 | EUR | Moderate | ECB President Lagarde Speaks |  |  |  |
+| 09:40 | EUR | Low | Spanish 3-Month Letras Auction |  |  | 2.652% |
+| 11:00 | ZAR | Low | Retail Sales (YoY) (Oct) |  |  | 2.4% |
+| 11:30 | INR | Low | M3 Money Supply |  |  | 16.2% |
+| 12:00 | USD | Low | MBA 30-Year Mortgage Rate |  |  | 7.28% |
+| 12:00 | USD | Low | MBA Mortgage Applications (WoW) |  |  | -3.6% |
+| 12:00 | USD | Low | MBA Purchase Index |  |  | 155.0 |
+| 12:00 | USD | Low | Mortgage Market Index |  |  | 204.4 |
+| 12:00 | USD | Low | Mortgage Refinance Index |  |  | 468.5 |
+| 12:00 | MXN | Low | Core CPI (MoM) (Nov) |  |  | 0.34% |
+| 12:00 | MXN | Low | CPI (YoY) (Nov) |  |  | 3.75% |
+| 12:00 | MXN | Low | CPI (MoM) (Nov) |  |  | 0.65% |
+| 12:00 | MXN | Low | Month Core Inflation (YoY) (Nov) |  |  | 3.80% |
+| 12:00 | MXN | Low | PPI (YoY) (Nov) |  |  | 5.60% |
+| 12:00 | MXN | Low | PPI (MoM) (Nov) |  |  | 1.80% |
+| 12:55 | EUR | Moderate | ECB's Lane Speaks |  |  |  |
+| 14:45 | CAD | High | BoC Interest Rate Decision |  | 2.75% | 2.50% |
+| 14:45 | CAD | Moderate | BoC Rate Statement |  |  |  |
+| 15:00 | USD | High | Existing Home Sales (Nov) |  | 3.65M | 3.75M |
+| 15:00 | USD | Moderate | Existing Home Sales (MoM) (Nov) |  |  | -5.5% |
+| 15:00 | USD | Low | Wholesale Inventories (MoM) (Oct) |  | 0.9% | 0.9% |
+| 15:00 | USD | Low | Wholesale Trade Sales (MoM) (Oct) |  |  | 2.8% |
+| 15:30 | USD | Low | Crude Oil Imports |  |  | -0.999M |
+| 15:30 | USD | High | Crude Oil Inventories |  |  | 3.288M |
+| 15:30 | USD | Moderate | Cushing Crude Oil Inventories |  |  | -0.590M |
+| 15:30 | USD | Low | Distillate Fuel Production |  |  | 0.308M |
+| 15:30 | USD | Low | EIA Refinery Crude Runs (WoW) |  |  | 0.059M |
+| 15:30 | USD | Low | EIA Weekly Distillates Stocks |  |  | 1.193M |
+| 15:30 | USD | Low | EIA Weekly Refinery Utilization Rates (WoW) |  |  | 0.3% |
+| 15:30 | USD | Low | Gasoline Inventories |  |  | 1.138M |
+| 15:30 | USD | Low | Gasoline Production |  |  | -0.034M |
+| 15:30 | USD | Low | Heating Oil Stockpiles |  |  | 0.212M |
+| 15:30 | CAD | Moderate | BOC Press Conference |  |  |  |
+| 16:00 | USD | Low | Thomson Reuters IPSOS PCSI (Dec) |  |  | 49.20 |
+| 16:00 | CAD | Low | Thomson Reuters IPSOS PCSI (Dec) |  |  | 47.22 |
+| 16:00 | MXN | Low | Thomson Reuters IPSOS PCSI (Dec) |  |  | 53.57 |
+| 16:00 | BRL | Low | Brazil Thomson Reuters IPSOS PCSI (Dec) |  |  | 55.70 |
+| 16:30 | USD | Moderate | Atlanta Fed GDPNow (Q4) |  |  |  |
+| 17:00 | EUR | Moderate | German Buba Mauderer Speaks |  |  |  |
+| 17:30 | BRL | Low | Foreign Exchange Flows |  |  | -1.445B |
+| 18:00 | EUR | Moderate | German Buba President Nagel Speaks |  |  |  |
+| 18:00 | EUR | Moderate | ECB's Elderson Speaks |  |  |  |
+| 19:00 | USD | High | Fed Interest Rate Decision |  | 4.25% | 4.00% |
+| 19:00 | USD | High | FOMC Economic Projections |  |  |  |
+| 19:00 | USD | High | FOMC Statement |  |  |  |
+| 19:00 | USD | Moderate | Interest Rate Projection - 1st Yr (Q4) |  |  | 4.1% |
+| 19:00 | USD | Moderate | Interest Rate Projection - 2nd Yr (Q4) |  |  | 3.9% |
+| 19:00 | USD | Moderate | Interest Rate Projection - 3rd Yr (Q2) |  |  | 3.6% |
+| 19:00 | USD | Moderate | Interest Rate Projection - Current (Q4) |  |  | 4.1% |
+| 19:00 | USD | Moderate | Interest Rate Projection - Longer (Q4) |  |  | 3.2% |
+| 19:30 | USD | High | FOMC Press Conference |  |  |  |
+| 21:30 | BRL | Moderate | Interest Rate Decision |  |  | 13.75% |
+| 21:45 | NZD | Low | External Migration & Visitors (Oct) |  |  | 9.80% |
+| 21:45 | NZD | Low | Permanent/Long-Term Migration (Oct) |  |  | 2,290 |
+| 21:45 | NZD | Low | Visitor Arrivals (MoM) |  |  | 2.6% |
+| 23:30 | IDR | Low | Motorbike Sales (YoY) (Nov) |  |  | 7.90% |
+| 23:50 | JPY | Moderate | BSI Large Manufacturing Conditions (Q4) |  | 8.2 | 7.6 |
+| 23:50 | JPY | Low | Foreign Bonds Buying |  |  | -37.1B |
+| 23:50 | JPY | Low | Foreign Investments in Japanese Stocks |  |  | -468.4B |
+| 23:50 | JPY | Low | PPI (MoM) (Nov) |  | 0.4% | 0.7% |
+| 23:50 | JPY | Low | PPI (YoY) (Nov) |  | 7.2% | 7.1% |

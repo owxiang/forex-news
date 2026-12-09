@@ -1,30 +1,47 @@
-## 08 December 2026 - Low Impact Forex News
+## 09 December 2026 - Low Impact Forex News
 
 | Time (GMT) | Currency | Event | Actual | Forecast | Previous |
 |------|----------|-------|--------|----------|----------|
-| 00:30 | AUD | Building Approvals (YoY) (Oct) | 5.10% | 7.40% | -0.80% |
-| 00:30 | AUD | NAB Business Survey (Nov) | -11 |  | -2 |
-| 00:30 | AUD | Private House Approvals (Oct) | -2.5% | -2.5% | -5.0% |
-| 02:30 | CNY | Exports (Nov) | 23.40M |  | 28.70M |
-| 02:30 | CNY | Imports (Nov) | 34.30M |  | 34.70M |
-| 02:30 | CNY | Trade Balance (Nov) | 791.03B | 810.00B | 712.78B |
-| 03:00 | IDR | Consumer Confidence (Nov) | 119.7 |  | 119.9 |
-| 03:35 | JPY | 30-Year JGB Auction | 3.931% |  | 3.847% |
-| 04:00 | IDR | Car Sales (YoY) (Nov) | 14.60% |  | 10.00% |
-| 05:00 | JPY | Economy Watchers Current Index (Nov) | 45.7 | 45.7 | 46.1 |
-| 07:00 | EUR | German Industrial Production (YoY) (Oct) | -2.29% |  | 1.10% |
-| 07:45 | EUR | French Current Account (Oct) | -3.40B |  | -2.90B |
-| 07:45 | EUR | French Exports (Oct) | 56.4B |  | 55.5B |
-| 07:45 | EUR | French Imports (Oct) | 64.1B |  | 62.5B |
-| 07:45 | EUR | French Trade Balance (Oct) | -7.7B | -6.4B | -7.1B |
-| 10:00 | GBP | 10-Year Treasury Gilt Auction | 5.136% |  | 5.418% |
-| 10:30 | EUR | German 2-Year Schatz Auction | 3.030% |  | 3.100% |
-| 11:00 | USD | NFIB Small Business Optimism (Nov) | 95.2 | 98.0 | 97.8 |
-| 13:30 | CAD | Exports (Oct) | 77.39B |  | 78.68B |
-| 13:30 | CAD | Imports (Oct) | 72.85B |  | 72.96B |
-| 13:55 | USD | Redbook (YoY) | 9.6% |  | 13.0% |
-| 23:00 | KRW | GDP (YoY) (Q3) |  | 3.4% | 3.7% |
-| 23:00 | KRW | GDP (QoQ) (Q3) |  | 1.0% | 0.6% |
-| 23:00 | JPY | Reuters Tankan Index (Dec) |  |  | 27 |
-| 23:50 | JPY | M2 Money Stock (YoY) |  | 1.7% | 1.7% |
-| 23:50 | JPY | M3 Money Supply (Nov) |  |  | 2,344.4B |
+| 00:30 | AUD | RBA Chart Pack Release |  |  |  |
+| 37 min | IDR | Retail Sales (YoY) (Oct) |  |  | 0.6% |
+| 06:00 | JPY | Machine Tool Orders (YoY) |  |  | 42.5% |
+| 07:00 | EUR | German Exports (MoM) (Oct) |  |  | 2.0% |
+| 07:00 | EUR | German Imports (MoM) (Oct) |  |  | 4.2% |
+| 07:00 | NOK | PPI (YoY) (Nov) |  |  | 59.0% |
+| 09:40 | EUR | Spanish 3-Month Letras Auction |  |  | 2.652% |
+| 11:00 | ZAR | Retail Sales (YoY) (Oct) |  |  | 2.4% |
+| 11:30 | INR | M3 Money Supply |  |  | 16.2% |
+| 12:00 | USD | MBA 30-Year Mortgage Rate |  |  | 7.28% |
+| 12:00 | USD | MBA Mortgage Applications (WoW) |  |  | -3.6% |
+| 12:00 | USD | MBA Purchase Index |  |  | 155.0 |
+| 12:00 | USD | Mortgage Market Index |  |  | 204.4 |
+| 12:00 | USD | Mortgage Refinance Index |  |  | 468.5 |
+| 12:00 | MXN | Core CPI (MoM) (Nov) |  |  | 0.34% |
+| 12:00 | MXN | CPI (YoY) (Nov) |  |  | 3.75% |
+| 12:00 | MXN | CPI (MoM) (Nov) |  |  | 0.65% |
+| 12:00 | MXN | Month Core Inflation (YoY) (Nov) |  |  | 3.80% |
+| 12:00 | MXN | PPI (YoY) (Nov) |  |  | 5.60% |
+| 12:00 | MXN | PPI (MoM) (Nov) |  |  | 1.80% |
+| 15:00 | USD | Wholesale Inventories (MoM) (Oct) |  | 0.9% | 0.9% |
+| 15:00 | USD | Wholesale Trade Sales (MoM) (Oct) |  |  | 2.8% |
+| 15:30 | USD | Crude Oil Imports |  |  | -0.999M |
+| 15:30 | USD | Distillate Fuel Production |  |  | 0.308M |
+| 15:30 | USD | EIA Refinery Crude Runs (WoW) |  |  | 0.059M |
+| 15:30 | USD | EIA Weekly Distillates Stocks |  |  | 1.193M |
+| 15:30 | USD | EIA Weekly Refinery Utilization Rates (WoW) |  |  | 0.3% |
+| 15:30 | USD | Gasoline Inventories |  |  | 1.138M |
+| 15:30 | USD | Gasoline Production |  |  | -0.034M |
+| 15:30 | USD | Heating Oil Stockpiles |  |  | 0.212M |
+| 16:00 | USD | Thomson Reuters IPSOS PCSI (Dec) |  |  | 49.20 |
+| 16:00 | CAD | Thomson Reuters IPSOS PCSI (Dec) |  |  | 47.22 |
+| 16:00 | MXN | Thomson Reuters IPSOS PCSI (Dec) |  |  | 53.57 |
+| 16:00 | BRL | Brazil Thomson Reuters IPSOS PCSI (Dec) |  |  | 55.70 |
+| 17:30 | BRL | Foreign Exchange Flows |  |  | -1.445B |
+| 21:45 | NZD | External Migration & Visitors (Oct) |  |  | 9.80% |
+| 21:45 | NZD | Permanent/Long-Term Migration (Oct) |  |  | 2,290 |
+| 21:45 | NZD | Visitor Arrivals (MoM) |  |  | 2.6% |
+| 23:30 | IDR | Motorbike Sales (YoY) (Nov) |  |  | 7.90% |
+| 23:50 | JPY | Foreign Bonds Buying |  |  | -37.1B |
+| 23:50 | JPY | Foreign Investments in Japanese Stocks |  |  | -468.4B |
+| 23:50 | JPY | PPI (MoM) (Nov) |  | 0.4% | 0.7% |
+| 23:50 | JPY | PPI (YoY) (Nov) |  | 7.2% | 7.1% |
