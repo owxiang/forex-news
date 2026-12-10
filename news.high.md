@@ -1,12 +1,12 @@
-## 09 December 2026 - High Impact Forex News
+## 10 December 2026 - High Impact Forex News
 
 | Time (GMT) | Currency | Event | Actual | Forecast | Previous |
 |------|----------|-------|--------|----------|----------|
-| 01:00 | NZD | RBNZ Interest Rate Decision | 3.00% | 3.00% | 2.75% |
-| 14:45 | CAD | BoC Interest Rate Decision | 2.75% | 2.75% | 2.50% |
-| 15:00 | USD | Existing Home Sales (Nov) | 3.49M | 3.65M | 3.72M |
-| 15:30 | USD | Crude Oil Inventories | 2.360M | 1.500M | 3.288M |
-| 19:00 | USD | Fed Interest Rate Decision |  | 4.25% | 4.00% |
-| 19:00 | USD | FOMC Economic Projections |  |  |  |
-| 19:00 | USD | FOMC Statement |  |  |  |
-| 19:30 | USD | FOMC Press Conference |  |  |  |
+| 21 min | EUR | German CPI (MoM) (Nov) |  | -0.5% | -0.2% |
+| 08:30 | CHF | SNB Interest Rate Decision (Q4) |  | 0.00% | 0.00% |
+| 13:30 | USD | Core CPI (MoM) (Nov) |  | 0.2% | 0.3% |
+| 13:30 | USD | CPI (YoY) (Nov) |  | 3.7% | 3.7% |
+| 13:30 | USD | CPI (MoM) (Nov) |  | -0.1% | 0.4% |
+| 13:30 | USD | Initial Jobless Claims |  | 192K | 181K |
+| 14:45 | CAD | BoC Interest Rate Decision |  | 2.75% | 2.50% |
+| 18:00 | USD | 30-Year Bond Auction |  |  | 5.441% |
