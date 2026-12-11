@@ -1,50 +1,52 @@
-## 10 December 2026 - Low Impact Forex News
+## 11 December 2026 - Low Impact Forex News
 
 | Time (GMT) | Currency | Event | Actual | Forecast | Previous |
 |------|----------|-------|--------|----------|----------|
-| 00:00 | HKD | Interest Rate Decision | 4.50% |  | 4.25% |
-| 03:35 | JPY | 5-Year JGB Auction | 2.067% |  | 2.186% |
-| 07:00 | EUR | German HICP (MoM) (Nov) | -0.6% | -0.6% | -0.1% |
-| 07:00 | EUR | German HICP (YoY) (Nov) | 2.7% | 2.7% | 2.8% |
-| 07:00 | NOK | Core CPI YTD (Nov) | 3.0% | 2.8% | 2.7% |
-| 07:00 | NOK | Core Inflation (MoM) (Nov) | 0.0% | -0.1% | 0.3% |
-| 07:00 | NOK | CPI (MoM) (Nov) | -0.1% | -0.2% | 0.3% |
-| 07:00 | NOK | CPI (YoY) (Nov) | 3.3% | 3.3% | 3.6% |
-| 09:30 | ZAR | Gold Production (YoY) (Oct) | -13.0% |  | -7.5% |
-| 09:30 | ZAR | Mining Production (Oct) | -7.3% |  | -10.5% |
-| 09:40 | EUR | Spanish 3-Year Bonos Auction | 3.091% |  | 3.313% |
-| 09:40 | EUR | Spanish 30-Year Obligacion Auction | 4.288% |  | 4.286% |
-| 10:10 | EUR | Italian 12-Month BOT Auction | 3.192% |  | 3.207% |
-| 10:30 | GBP | 5-Year Treasury Gilt Auction | 4.852% |  | 4.944% |
-| 11:00 | GBP | Thomson Reuters IPSOS PCSI (Dec) | 44.0 |  | 44.0 |
-| 11:00 | EUR | Italy Thomson Reuters IPSOS PCSI (Dec) | 43.64 |  | 41.40 |
-| 11:00 | EUR | Germany Thomson Reuters IPSOS PCSI (Dec) | 41.62 |  | 41.95 |
-| 11:00 | EUR | France Thomson Reuters IPSOS PCSI (Dec) | 39.35 |  | 37.90 |
-| 11:00 | EUR | Thomson Reuters IPSOS PCSI (Dec) | 49.76 |  | 47.55 |
-| 11:00 | ZAR | Manufacturing Production (YoY) (Oct) | -4.2% |  | -3.0% |
-| 11:00 | ZAR | Manufacturing Production (MoM) (Oct) | 0.8% |  | 0.2% |
-| 11:00 | ZAR | Thomson Reuters IPSOS PCSI (Dec) | 50.82 |  | 51.73 |
-| 11:59 | USD | OPEC Crude Oil Production Algeria (Barrel) | 1.01M |  | 1.01M |
-| 11:59 | USD | OPEC Crude Oil Production Congo (Barrel) | 0.27M |  | 0.28M |
-| 11:59 | USD | OPEC Crude Oil Production Gabon (Barrel) | 0.21M |  | 0.21M |
-| 11:59 | USD | OPEC Crude Oil Production Guinea (Barrel) | 0.04M |  | 0.05M |
-| 11:59 | USD | OPEC Crude oil Production Iran (Barrel) | 1.75M |  | 1.75M |
-| 11:59 | USD | OPEC Crude oil Production Iraq (Barrel) | 4.58M |  | 4.40M |
-| 11:59 | USD | OPEC Crude Oil Production Kuwait (Barrel) | 2.15M |  | 2.10M |
-| 11:59 | USD | OPEC Crude Oil Production Libya (Barrel) | 1.20M |  | 1.20M |
-| 11:59 | USD | OPEC Crude Oil Production Nigeria (Barrel) | 1.72M |  | 1.70M |
-| 11:59 | USD | OPEC Crude oil Production Saudi Arabia (Barrel) | 9.00M |  | 9.00M |
-| 11:59 | USD | OPEC Crude oil Production Venezuela (Barrel) | 1.12M |  | 1.17M |
-| 12:00 | BRL | Brazilian Service Sector Growth (MoM) (Oct) | -0.3% | 0.1% | -0.1% |
-| 12:00 | BRL | Brazilian Service Sector Growth (YoY) (Oct) | -1.3% | -0.6% | -0.2% |
-| 13:30 | USD | Core CPI Index (Nov) | 340.73 |  | 339.90 |
-| 13:30 | USD | CPI Index, n.s.a. (Nov) | 336.04 | 335.89 | 337.51 |
-| 13:30 | USD | CPI Index, s.a (Nov) | 337.20 |  | 337.48 |
-| 13:30 | USD | CPI, n.s.a (MoM) (Nov) | -0.44% |  | 0.17% |
-| 13:30 | USD | Jobless Claims 4-Week Avg. | 191.75K |  | 194.00K |
-| 13:30 | USD | Real Earnings (MoM) (Nov) | 0.3% |  | 0.0% |
-| 15:30 | USD | Natural Gas Storage | -23B | -27B | -24B |
-| 16:00 | USD | Cleveland CPI (MoM) (Nov) | 0.3% |  | 0.3% |
-| 16:30 | USD | 4-Week Bill Auction | 4.105% |  | 4.100% |
-| 16:30 | USD | 8-Week Bill Auction | 4.200% |  | 4.160% |
-| 21:30 | USD | Reserve Balances with Federal Reserve Banks | 3.042T |  | 2.911T |
+| 02:00 | KRW | Thomson Reuters IPSOS PCSI (Dec) | 42.93 |  | 43.00 |
+| 02:00 | INR | Thomson Reuters IPSOS PCSI (Dec) | 63.66 |  | 64.54 |
+| 02:00 | AUD | Thomson Reuters IPSOS PCSI (Dec) | 43.50 |  | 44.06 |
+| 02:00 | JPY | Thomson Reuters IPSOS PCSI (Dec) | 38.07 |  | 37.67 |
+| 02:00 | CNY | China Thomson Reuters IPSOS PCSI (Dec) | 75.00 |  | 70.44 |
+| 07:00 | GBP | Construction Output (MoM) (Oct) | 0.7% | -0.3% | 0.5% |
+| 07:00 | GBP | GDP (YoY) (Oct) | 2.2% | 2.4% | 2.1% |
+| 07:00 | GBP | Index of Services | 0.6% | 0.6% | 0.9% |
+| 07:00 | GBP | Industrial Production (YoY) (Oct) | 1.8% | 1.4% | 3.1% |
+| 07:00 | GBP | Manufacturing Production (YoY) (Oct) | 3.6% | 3.9% | 4.4% |
+| 07:00 | GBP | U.K. Construction Output (YoY) (Oct) | 0.6% | -0.3% | -1.5% |
+| 07:45 | EUR | France Inflation Ex-Tobacco (YoY) (Nov) | 2.80% |  | 3.40% |
+| 07:45 | EUR | French CPI (YoY) (Nov) | 2.8% | 2.9% | 3.4% |
+| 07:45 | EUR | French CPI NSA (MoM) (Nov) | -0.70% |  | -0.70% |
+| 07:45 | EUR | French CPI NSA (YoY) (Nov) | 2.80% |  | 2.90% |
+| 07:45 | EUR | French HICP (YoY) (Nov) | 3.1% | 3.2% | 3.2% |
+| 09:00 | EUR | Italian Industrial Production (YoY) (Oct) | 1.2% | 0.8% | 0.0% |
+| 09:00 | EUR | Italian Industrial Production (MoM) (Oct) | 0.2% | -0.2% | 1.2% |
+| 09:30 | GBP | Inflation Expectations | 3.5% |  | 3.2% |
+| 10:00 | EUR | Italian Quarterly Unemployment Rate | 6.3% | 5.6% | 5.6% |
+| 10:00 | EUR | ECOFIN Meetings |  |  |  |
+| 10:10 | EUR | Italian 3-Year BTP Auction | 3.37% |  | 3.58% |
+| 10:10 | EUR | Italian 7-Year BTP Auction | 3.86% |  | 4.04% |
+| 11:30 | INR | Bank Loan Growth | 20.3% |  | 19.3% |
+| 11:30 | INR | Deposit Growth | 16.8% |  | 16.4% |
+| 11:30 | INR | FX Reserves, USD | 698.59B |  | 699.39B |
+| 12:00 | MXN | Industrial Production (YoY) (Oct) | 2.5% | 1.3% | 1.6% |
+| 12:00 | MXN | Industrial Production (MoM) (Oct) | 1.3% | 0.7% | -1.1% |
+| 12:00 | BRL | Brazilian IPCA Inflation Index SA (MoM) (Nov) | 0.30% |  | 0.12% |
+| 12:00 | BRL | CPI (MoM) (Nov) | 0.36% | 0.34% | 0.14% |
+| 12:00 | BRL | IBC-Br Economic Activity (Oct) | 0.10% | 0.20% | -0.20% |
+| 12:30 | EUR | Spanish Consumer Confidence (Sep) | 65.5 |  | 84.1 |
+| 13:30 | EUR | German Current Account Balance n.s.a (Oct) | 14.2B |  | 21.7B |
+| 5 min | CAD | New Motor Vehicle Sales (MoM) (Oct) |  |  | 180.5K |
+| 15 min | USD | Fed Goolsbee Speaks |  |  |  |
+| 15 min | USD | FOMC Member Barkin Speaks |  |  |  |
+| 19:00 | USD | Fed Governor Cook Speaks |  |  |  |
+| 20:30 | USD | CFTC Aluminium speculative net positions |  |  | -2.3K |
+| 20:30 | USD | CFTC Copper speculative net positions |  |  | 8.2K |
+| 20:30 | USD | CFTC Corn speculative net positions |  |  | 22.0K |
+| 20:30 | USD | CFTC Natural Gas speculative net positions |  |  | -257.3K |
+| 20:30 | USD | CFTC Silver speculative net positions |  |  | 14.5K |
+| 20:30 | USD | CFTC Soybeans speculative net positions |  |  | 168.0K |
+| 20:30 | USD | CFTC Wheat speculative net positions |  |  | -58.4K |
+| 20:30 | CAD | CFTC CAD speculative net positions |  |  | -65.1K |
+| 20:30 | MXN | CFTC MXN speculative net positions |  |  | 27.4K |
+| 20:30 | CHF | CFTC CHF speculative net positions |  |  | -8.3K |
+| 20:30 | NZD | CFTC NZD speculative net positions |  |  | -58.8K |
