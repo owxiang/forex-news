@@ -25,38 +25,38 @@
 | 07:15 | IDR | Deposit Facility Rate (Dec) | 5.50% | 5.25% | 5.25% |
 | 07:15 | IDR | Lending Facility Rate (Dec) | 7.00% | 6.75% | 6.75% |
 | 07:15 | IDR | Loans (YoY) (Nov) | 13.79% |  | 13.21% |
-| 4 min | CHF | SECO Economic Forecasts |  |  |  |
-| 19 min | EUR | HCOB France Composite PMI (Dec) |  |  | 47.1 |
-| 34 min | EUR | HCOB Germany Composite PMI (Dec) |  | 55.3 | 55.9 |
-| 09:00 | EUR | Italian CPI (MoM) (Nov) |  | -0.3% | 1.0% |
-| 09:00 | EUR | Italian CPI (YoY) (Nov) |  | 5.5% | 5.5% |
-| 09:00 | EUR | Italian CPI Ex Tobacco (YoY) (Nov) |  |  | 5.4% |
-| 09:00 | EUR | Italian HICP (YoY) (Nov) |  | 5.6% | 5.6% |
-| 09:00 | EUR | Italian HICP (MoM) (Nov) |  | -0.3% | 1.2% |
-| 09:30 | GBP | House Price Index (YoY) |  | 1.0% | 1.2% |
-| 10:00 | EUR | Italian Trade Balance (Oct) |  | 2.870B | 2.083B |
-| 10:00 | EUR | Italian Trade Balance EU (Oct) |  |  | -0.78B |
+| 08:00 | CHF | SECO Economic Forecasts |  |  |  |
+| 08:15 | EUR | HCOB France Composite PMI (Dec) | 46.0 | 47.9 | 47.1 |
+| 08:30 | EUR | HCOB Germany Composite PMI (Dec) | 53.1 | 55.3 | 55.9 |
+| 09:00 | EUR | Italian CPI (MoM) (Nov) | -0.4% | -0.3% | 1.0% |
+| 09:00 | EUR | Italian CPI (YoY) (Nov) | 5.4% | 5.5% | 5.5% |
+| 09:00 | EUR | Italian CPI Ex Tobacco (YoY) (Nov) | 5.2% |  | 5.1% |
+| 09:00 | EUR | Italian HICP (YoY) (Nov) | 5.6% | 5.6% | 5.6% |
+| 09:00 | EUR | Italian HICP (MoM) (Nov) | -0.3% | -0.3% | 1.2% |
+| 09:30 | GBP | House Price Index (YoY) | 1.1% | 1.0% | 1.2% |
+| 10:00 | EUR | Italian Trade Balance (Oct) | 0.913B | 2.870B | 1.688B |
+| 10:00 | EUR | Italian Trade Balance EU (Oct) | -1.54B |  | -1.18B |
 | 11:00 | EUR | German Buba Monthly Report |  |  |  |
-| 12:00 | USD | MBA 30-Year Mortgage Rate |  |  | 7.35% |
-| 12:00 | USD | MBA Mortgage Applications (WoW) |  |  | -0.8% |
-| 12:00 | USD | MBA Purchase Index |  |  | 149.0 |
-| 12:00 | USD | Mortgage Market Index |  |  | 202.8 |
-| 12:00 | USD | Mortgage Refinance Index |  |  | 505.4 |
-| 13:30 | USD | Retail Sales (YoY) (Nov) |  |  | 6.82% |
-| 13:30 | USD | Retail Sales Ex Gas/Autos (MoM) (Nov) |  |  | 0.5% |
+| 12:00 | USD | MBA 30-Year Mortgage Rate | 7.32% |  | 7.35% |
+| 12:00 | USD | MBA Mortgage Applications (WoW) | -0.9% |  | -0.8% |
+| 12:00 | USD | MBA Purchase Index | 148.7 |  | 149.0 |
+| 12:00 | USD | Mortgage Market Index | 200.9 |  | 202.8 |
+| 12:00 | USD | Mortgage Refinance Index | 502.7 |  | 505.4 |
+| 13:30 | USD | Retail Sales (YoY) (Nov) | 6.20% |  | 6.90% |
+| 13:30 | USD | Retail Sales Ex Gas/Autos (MoM) (Nov) | 0.7% |  | 0.4% |
 | 14:00 | CHF | SNB Quarterly Bulletin |  |  |  |
-| 14:15 | USD | Capacity Utilization Rate (Nov) |  | 76.7% | 76.4% |
-| 14:15 | USD | Manufacturing Production (MoM) (Nov) |  | 0.1% | 0.3% |
-| 15:00 | USD | NAHB Housing Market Index (Dec) |  | 25 | 25 |
-| 15:30 | USD | Crude Oil Imports |  |  | 0.920M |
-| 15:30 | USD | Distillate Fuel Production |  |  | -0.059M |
-| 15:30 | USD | EIA Refinery Crude Runs (WoW) |  |  | 0.037M |
-| 15:30 | USD | EIA Weekly Distillates Stocks |  | 1.500M | 5.890M |
-| 15:30 | USD | EIA Weekly Refinery Utilization Rates (WoW) |  |  | -0.1% |
-| 15:30 | USD | Gasoline Inventories |  | 2.300M | 4.420M |
-| 15:30 | USD | Gasoline Production |  |  | -0.286M |
-| 15:30 | USD | Heating Oil Stockpiles |  |  | -0.938M |
-| 17:30 | BRL | Foreign Exchange Flows |  |  | 1.771B |
+| 14:15 | USD | Capacity Utilization Rate (Nov) | 76.7% | 76.7% | 76.9% |
+| 14:15 | USD | Manufacturing Production (MoM) (Nov) | -0.2% | 0.1% | 0.4% |
+| 15:00 | USD | NAHB Housing Market Index (Dec) | 24 | 25 | 25 |
+| 15:30 | USD | Crude Oil Imports | -1.690M |  | 0.920M |
+| 15:30 | USD | Distillate Fuel Production | 0.024M |  | -0.059M |
+| 15:30 | USD | EIA Refinery Crude Runs (WoW) | -0.272M |  | 0.037M |
+| 15:30 | USD | EIA Weekly Distillates Stocks | 0.637M | 1.700M | 5.890M |
+| 15:30 | USD | EIA Weekly Refinery Utilization Rates (WoW) | -0.8% |  | -0.1% |
+| 15:30 | USD | Gasoline Inventories | 3.109M | 2.100M | 4.420M |
+| 15:30 | USD | Gasoline Production | -0.022M |  | -0.286M |
+| 15:30 | USD | Heating Oil Stockpiles | 0.159M |  | -0.938M |
+| 17:30 | BRL | Foreign Exchange Flows | -1.515B |  | 1.771B |
 | 21:45 | NZD | Current Account % of GDP (Q4) |  |  | -3.70% |
 | 21:45 | NZD | GDP (YoY) (Q3) |  | 2.1% | 2.6% |
 | 21:45 | NZD | GDP Annual Average (Q3) |  |  | 1.7% |
