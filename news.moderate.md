@@ -1,37 +1,33 @@
-## 15 December 2026 - Moderate Impact Forex News
+## 16 December 2026 - Moderate Impact Forex News
 
 | Time (GMT) | Currency | Event | Actual | Forecast | Previous |
 |------|----------|-------|--------|----------|----------|
-| 02:00 | CNY | Chinese Industrial Production YTD (YoY) (Nov) | 5.2% |  | 5.3% |
-| 02:00 | CNY | Chinese Unemployment Rate (Nov) | 5.1% | 5.1% | 5.1% |
-| 02:00 | CNY | Fixed Asset Investment (YoY) (Nov) | -8.9% | -8.4% | -8.1% |
-| 02:00 | CNY | Industrial Production (YoY) (Nov) | 4.6% | 5.0% | 4.8% |
-| 02:00 | CNY | NBS Press Conference |  |  |  |
-| 07:00 | GBP | Average Earnings Index +Bonus (Oct) | 3.3% | 3.4% | 3.7% |
-| 07:00 | GBP | Claimant Count Change (Nov) | 16.5K | 25.3K | -0.3K |
-| 07:00 | GBP | Employment Change 3M/3M (MoM) (Oct) | 114K | 165K | 156K |
-| 07:00 | GBP | Unemployment Rate (Oct) | 4.7% | 4.6% | 4.6% |
-| 07:30 | CHF | PPI (MoM) (Nov) | 0.4% | 0.4% | 0.9% |
-| 08:00 | EUR | Spanish CPI (YoY) (Nov) | 4.0% | 4.1% | 4.9% |
-| 08:00 | EUR | Spanish HICP (YoY) (Nov) | 4.1% | 4.1% | 4.9% |
-| 10:00 | EUR | German ZEW Current Conditions (Dec) | -38.1 | -35.5 | -33.2 |
-| 10:00 | EUR | German ZEW Economic Sentiment (Dec) | 24.0 | 31.5 | 35.6 |
-| 10:00 | EUR | Industrial Production (MoM) (Oct) | 0.2% | -0.1% | 0.3% |
-| 10:00 | EUR | ZEW Economic Sentiment (Dec) | 21.6 | 23.3 | 26.5 |
-| 12:00 | USD | FOMC Member Bowman Speaks |  |  |  |
-| 13:15 | USD | ADP Employment Change Weekly | 1.30K |  | 12.00K |
-| 13:15 | CAD | Housing Starts (Nov) | 258.4K | 248.0K | 243.4K |
-| 13:30 | USD | Core PPI (MoM) (Nov) | 0.4% | 0.2% | 0.0% |
-| 13:30 | USD | NY Empire State Manufacturing Index (Dec) | 15.90 | 10.40 | 7.80 |
-| 13:30 | CAD | Wholesale Sales (MoM) (Oct) | -0.8% | -1.7% | 0.8% |
-| 15:00 | USD | FOMC Member Bowman Speaks |  |  |  |
-| 18:15 | USD | FOMC Member Williams Speaks |  |  |  |
-| 20:00 | NZD | Westpac Consumer Sentiment |  |  | 89.5 |
-| 21:00 | USD | TIC Net Long-Term Transactions (Oct) |  |  | 155.3B |
-| 21:30 | USD | API Weekly Crude Oil Stock |  | 0.500M | 2.231M |
-| 21:45 | NZD | Current Account (QoQ) (Q3) |  | -9.14B | -1.67B |
+| 00:30 | JPY | S&P Global Services PMI (Dec) | 52.7 |  | 50.9 |
+| 07:00 | GBP | CPI (MoM) (Nov) | -0.3% | -0.1% | 0.5% |
+| 07:00 | GBP | PPI Input (MoM) (Nov) | -0.5% | -0.5% | 2.4% |
+| 07:15 | IDR | Interest Rate Decision (Dec) | 6.25% | 6.00% | 6.00% |
+| 19 min | EUR | HCOB France Manufacturing PMI (Dec) |  | 47.9 | 47.6 |
+| 19 min | EUR | HCOB France Services PMI (Dec) |  | 48.1 | 47.7 |
+| 34 min | EUR | HCOB Germany Manufacturing PMI (Dec) |  | 54.8 | 55.1 |
+| 34 min | EUR | HCOB Germany Services PMI (Dec) |  | 54.6 | 55.1 |
+| 09:00 | EUR | HCOB Eurozone Composite PMI (Dec) |  | 52.0 | 51.9 |
+| 09:00 | EUR | HCOB Eurozone Manufacturing PMI (Dec) |  | 52.9 | 53.0 |
+| 09:00 | EUR | HCOB Eurozone Services PMI (Dec) |  | 51.6 | 51.4 |
+| 09:30 | GBP | S&P Global Composite PMI (Dec) |  | 52.8 | 53.4 |
+| 09:30 | GBP | S&P Global Manufacturing PMI (Dec) |  | 52.9 | 53.0 |
+| 09:30 | GBP | S&P Global Services PMI (Dec) |  | 53.0 | 53.3 |
+| 10:00 | EUR | EU Leaders Summit |  |  |  |
+| 10:00 | EUR | Trade Balance (Oct) |  | -5.2B | -10.3B |
+| 12:00 | GBP | BOE Inflation Letter |  |  |  |
+| 13:30 | USD | Retail Control (MoM) (Nov) |  | 0.4% | 0.6% |
+| 14:00 | USD | FOMC Member Bowman Speaks |  |  |  |
+| 14:15 | USD | Industrial Production (YoY) (Nov) |  |  | 1.70% |
+| 14:15 | USD | Industrial Production (MoM) (Nov) |  | 0.1% | -0.4% |
+| 14:45 | USD | S&P Global Composite PMI (Dec) |  |  | 53.7 |
+| 15:00 | USD | Business Inventories (MoM) (Oct) |  | 0.7% | 0.5% |
+| 15:00 | USD | Retail Inventories Ex Auto (Oct) |  | 0.6% | 0.7% |
+| 15:30 | USD | Cushing Crude Oil Inventories |  |  | -0.530M |
+| 16:30 | USD | Atlanta Fed GDPNow (Q4) |  | 1.5% | 1.5% |
 | 21:45 | NZD | Current Account (YoY) (Q3) |  |  | -14.58B |
-| 23:25 | CAD | BoC Gov Macklem Speaks |  |  |  |
-| 23:50 | JPY | Adjusted Trade Balance |  | -0.78T | -0.77T |
-| 23:50 | JPY | Exports (YoY) (Nov) |  | 15.1% | 20.5% |
-| 23:50 | JPY | Trade Balance (Nov) |  | -602.1B | -476.5B |
+| 21:45 | NZD | Current Account (QoQ) (Q4) |  | -9.30B | -9.33B |
+| 21:45 | NZD | GDP (QoQ) (Q3) |  | 0.5% | 0.2% |
