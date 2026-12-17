@@ -29,10 +29,10 @@
 | 13:30 | USD | Philly Fed Employment (Dec) | 5.3 |  | 11.6 |
 | 13:30 | CAD | Foreign Securities Purchases (Oct) | 28.80B | 15.48B | 19.51B |
 | 13:30 | CAD | RMPI (MoM) (Nov) | -7.2% | -2.3% | -0.6% |
-| 49 min | USD | Atlanta Fed GDPNow (Q4) |  |  |  |
-| 49 min | USD | Pending Home Sales (MoM) (Nov) |  | 0.2% | -4.7% |
+| 15:00 | USD | Atlanta Fed GDPNow (Q4) | 1.5% |  | 1.7% |
+| 15:00 | USD | Pending Home Sales (MoM) (Nov) | -0.6% | 0.2% | -4.5% |
 | 19:00 | GBP | BoE MPC Member Mann Speaks |  |  |  |
-| 19:00 | MXN | Interest Rate Decision (Dec) |  | 6.25% | 6.25% |
+| 19:00 | MXN | Interest Rate Decision (Dec) | 6.25% | 6.25% | 6.25% |
 | 21:30 | USD | Fed's Balance Sheet |  |  | 6,743B |
 | 21:45 | NZD | Current Account (YoY) (Q4) |  |  | -17.07B |
 | 21:45 | NZD | Current Account (QoQ) (Q4) |  | -9.30B | -9.33B |

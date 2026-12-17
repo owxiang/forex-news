@@ -70,16 +70,16 @@
 | 13:30 | CAD | Moderate | RMPI (MoM) (Nov) | -7.2% | -2.3% | -0.6% |
 | 13:30 | CAD | Low | RMPI (YoY) (Nov) | 14.6% |  | 24.0% |
 | 13:45 | EUR | High | ECB Press Conference |  |  |  |
-| 49 min | USD | Moderate | Atlanta Fed GDPNow (Q4) |  |  |  |
-| 49 min | USD | Moderate | Pending Home Sales (MoM) (Nov) |  | 0.2% | -4.7% |
-| 49 min | USD | Low | Pending Home Sales Index (Nov) |  |  | 63.0 |
-| 15:30 | USD | Low | Natural Gas Storage |  | -43B | -23B |
-| 16:00 | USD | Low | KC Fed Composite Index (Dec) |  |  | 18 |
-| 16:00 | USD | Low | KC Fed Manufacturing Index (Dec) |  |  | 23 |
-| 16:30 | USD | Low | 4-Week Bill Auction |  |  | 4.105% |
-| 16:30 | USD | Low | 8-Week Bill Auction |  |  | 4.200% |
+| 15:00 | USD | Moderate | Atlanta Fed GDPNow (Q4) | 1.5% |  | 1.7% |
+| 15:00 | USD | Moderate | Pending Home Sales (MoM) (Nov) | -0.6% | 0.2% | -4.5% |
+| 15:00 | USD | Low | Pending Home Sales Index (Nov) | 62.7 |  | 63.1 |
+| 15:30 | USD | Low | Natural Gas Storage | -55B | -43B | -23B |
+| 16:00 | USD | Low | KC Fed Composite Index (Dec) | 14 |  | 18 |
+| 16:00 | USD | Low | KC Fed Manufacturing Index (Dec) | 20 |  | 23 |
+| 16:30 | USD | Low | 4-Week Bill Auction | 4.135% |  | 4.105% |
+| 16:30 | USD | Low | 8-Week Bill Auction | 4.245% |  | 4.200% |
 | 19:00 | GBP | Moderate | BoE MPC Member Mann Speaks |  |  |  |
-| 19:00 | MXN | Moderate | Interest Rate Decision (Dec) |  | 6.25% | 6.25% |
+| 19:00 | MXN | Moderate | Interest Rate Decision (Dec) | 6.25% | 6.25% | 6.25% |
 | 21:30 | USD | Moderate | Fed's Balance Sheet |  |  | 6,743B |
 | 21:30 | USD | Low | Reserve Balances with Federal Reserve Banks |  |  | 3.042T |
 | 21:45 | NZD | Moderate | Current Account (YoY) (Q4) |  |  | -17.07B |

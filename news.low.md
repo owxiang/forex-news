@@ -36,12 +36,12 @@
 | 13:30 | CAD | IPPI (YoY) (Nov) | 8.6% |  | 12.7% |
 | 13:30 | CAD | IPPI (MoM) (Nov) | -2.9% | -0.1% | 0.4% |
 | 13:30 | CAD | RMPI (YoY) (Nov) | 14.6% |  | 24.0% |
-| 49 min | USD | Pending Home Sales Index (Nov) |  |  | 63.0 |
-| 15:30 | USD | Natural Gas Storage |  | -43B | -23B |
-| 16:00 | USD | KC Fed Composite Index (Dec) |  |  | 18 |
-| 16:00 | USD | KC Fed Manufacturing Index (Dec) |  |  | 23 |
-| 16:30 | USD | 4-Week Bill Auction |  |  | 4.105% |
-| 16:30 | USD | 8-Week Bill Auction |  |  | 4.200% |
+| 15:00 | USD | Pending Home Sales Index (Nov) | 62.7 |  | 63.1 |
+| 15:30 | USD | Natural Gas Storage | -55B | -43B | -23B |
+| 16:00 | USD | KC Fed Composite Index (Dec) | 14 |  | 18 |
+| 16:00 | USD | KC Fed Manufacturing Index (Dec) | 20 |  | 23 |
+| 16:30 | USD | 4-Week Bill Auction | 4.135% |  | 4.105% |
+| 16:30 | USD | 8-Week Bill Auction | 4.245% |  | 4.200% |
 | 21:30 | USD | Reserve Balances with Federal Reserve Banks |  |  | 3.042T |
 | 21:45 | NZD | Current Account % of GDP (Q4) |  |  | -3.70% |
 | 21:45 | NZD | Exports (Nov) |  |  | 6.95B |
