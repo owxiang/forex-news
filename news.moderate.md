@@ -33,7 +33,7 @@
 | 15:00 | USD | Pending Home Sales (MoM) (Nov) | -0.6% | 0.2% | -4.5% |
 | 19:00 | GBP | BoE MPC Member Mann Speaks |  |  |  |
 | 19:00 | MXN | Interest Rate Decision (Dec) | 6.25% | 6.25% | 6.25% |
-| 21:30 | USD | Fed's Balance Sheet |  |  | 6,743B |
+| 21:30 | USD | Fed's Balance Sheet | 6,750B |  | 6,743B |
 | 21:45 | NZD | Current Account (YoY) (Q4) |  |  | -17.07B |
 | 21:45 | NZD | Current Account (QoQ) (Q4) |  | -9.30B | -9.33B |
 | 23:30 | JPY | National Core CPI (YoY) (Nov) |  | 2.6% | 2.2% |

@@ -42,12 +42,12 @@
 | 16:00 | USD | KC Fed Manufacturing Index (Dec) | 20 |  | 23 |
 | 16:30 | USD | 4-Week Bill Auction | 4.135% |  | 4.105% |
 | 16:30 | USD | 8-Week Bill Auction | 4.245% |  | 4.200% |
-| 21:30 | USD | Reserve Balances with Federal Reserve Banks |  |  | 3.042T |
+| 21:30 | USD | Reserve Balances with Federal Reserve Banks | 2.919T |  | 3.042T |
 | 21:45 | NZD | Current Account % of GDP (Q4) |  |  | -3.70% |
-| 21:45 | NZD | Exports (Nov) |  |  | 6.95B |
-| 21:45 | NZD | FPI (MoM) (Nov) |  |  | -0.4% |
-| 21:45 | NZD | Imports (Nov) |  |  | 9.72B |
-| 21:45 | NZD | Trade Balance (YoY) (Nov) |  |  | -7,520M |
-| 21:45 | NZD | Trade Balance (MoM) (Nov) |  | -1,630M | -2,772M |
+| 21:45 | NZD | Exports (Nov) | 7.36B |  | 6.87B |
+| 21:45 | NZD | FPI (MoM) (Nov) | 0.5% |  | -0.4% |
+| 21:45 | NZD | Imports (Nov) | 8.70B |  | 9.71B |
+| 21:45 | NZD | Trade Balance (YoY) (Nov) | -8,560M |  | -7,540M |
+| 21:45 | NZD | Trade Balance (MoM) (Nov) | -1,341M | -1,630M | -2,840M |
 | 23:30 | JPY | CPI, n.s.a (MoM) (Nov) |  |  | 0.8% |
 | 23:30 | JPY | National CPI (YoY) (Nov) |  |  | 2.3% |

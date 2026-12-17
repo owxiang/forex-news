@@ -80,16 +80,16 @@
 | 16:30 | USD | Low | 8-Week Bill Auction | 4.245% |  | 4.200% |
 | 19:00 | GBP | Moderate | BoE MPC Member Mann Speaks |  |  |  |
 | 19:00 | MXN | Moderate | Interest Rate Decision (Dec) | 6.25% | 6.25% | 6.25% |
-| 21:30 | USD | Moderate | Fed's Balance Sheet |  |  | 6,743B |
-| 21:30 | USD | Low | Reserve Balances with Federal Reserve Banks |  |  | 3.042T |
+| 21:30 | USD | Moderate | Fed's Balance Sheet | 6,750B |  | 6,743B |
+| 21:30 | USD | Low | Reserve Balances with Federal Reserve Banks | 2.919T |  | 3.042T |
 | 21:45 | NZD | Moderate | Current Account (YoY) (Q4) |  |  | -17.07B |
 | 21:45 | NZD | Moderate | Current Account (QoQ) (Q4) |  | -9.30B | -9.33B |
 | 21:45 | NZD | Low | Current Account % of GDP (Q4) |  |  | -3.70% |
-| 21:45 | NZD | Low | Exports (Nov) |  |  | 6.95B |
-| 21:45 | NZD | Low | FPI (MoM) (Nov) |  |  | -0.4% |
-| 21:45 | NZD | Low | Imports (Nov) |  |  | 9.72B |
-| 21:45 | NZD | Low | Trade Balance (YoY) (Nov) |  |  | -7,520M |
-| 21:45 | NZD | Low | Trade Balance (MoM) (Nov) |  | -1,630M | -2,772M |
+| 21:45 | NZD | Low | Exports (Nov) | 7.36B |  | 6.87B |
+| 21:45 | NZD | Low | FPI (MoM) (Nov) | 0.5% |  | -0.4% |
+| 21:45 | NZD | Low | Imports (Nov) | 8.70B |  | 9.71B |
+| 21:45 | NZD | Low | Trade Balance (YoY) (Nov) | -8,560M |  | -7,540M |
+| 21:45 | NZD | Low | Trade Balance (MoM) (Nov) | -1,341M | -1,630M | -2,840M |
 | 23:30 | JPY | Low | CPI, n.s.a (MoM) (Nov) |  |  | 0.8% |
 | 23:30 | JPY | Moderate | National Core CPI (YoY) (Nov) |  | 2.6% | 2.2% |
 | 23:30 | JPY | Low | National CPI (YoY) (Nov) |  |  | 2.3% |
