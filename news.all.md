@@ -3,21 +3,21 @@
 | Time (GMT) | Currency | Importance | Event | Actual | Forecast | Previous |
 |------|----------|------------|-------|--------|----------|----------|
 | 00:00 | AUD | Low | MI Inflation Expectations (Dec) | 4.8% |  | 5.3% |
-| 00:30 | AUD | Moderate | Employment Change (Nov) | 17.9K | 23.0K | -43.5K |
-| 00:30 | AUD | Moderate | Full Employment Change (Nov) | -41.8K |  | -2.9K |
-| 00:30 | AUD | Low | Participation Rate (Nov) | 66.5% | 66.7% | 66.6% |
-| 00:30 | AUD | Low | Reserve Assets Total (Nov) | 117,418.0B |  | 117,418.0B |
+| 00:30 | AUD | Moderate | Employment Change (Nov) | 17.9K | 21.5K | -43.9K |
+| 00:30 | AUD | Moderate | Full Employment Change (Nov) | -41.8K |  | -9.2K |
+| 00:30 | AUD | Low | Participation Rate (Nov) | 66.5% | 66.7% | 66.5% |
+| 00:30 | AUD | Low | Reserve Assets Total (Nov) | 117.4B |  | 117.4B |
 | 00:30 | AUD | Moderate | Unemployment Rate (Nov) | 4.8% | 4.9% | 4.9% |
 | 00:30 | SGD | Low | Non-Oil Exports (YoY) (Nov) | 28.30% | 51.10% | 79.80% |
 | 00:30 | SGD | Low | Non-Oil Exports (MoM) (Nov) | -25.40% |  | 14.20% |
 | 00:30 | SGD | Low | Trade Balance (Nov) | 8.726B | 18.000B | 19.325B |
-| 07:00 | CHF | Low | Trade Balance (Nov) |  |  | 4.089B |
-| 07:45 | EUR | Low | French Business Survey (Dec) |  | 104 | 104 |
+| 1 min | CHF | Low | Trade Balance (Nov) |  |  | 4.089B |
+| 46 min | EUR | Low | French Business Survey (Dec) |  | 104 | 104 |
 | 08:00 | CHF | Low | SECO Economic Forecasts |  |  |  |
 | 08:30 | HKD | Low | Unemployment Rate (Nov) |  |  | 3.8% |
 | 09:00 | EUR | Moderate | German Business Expectations (Dec) |  | 92.0 | 91.9 |
 | 09:00 | EUR | Moderate | German Current Assessment (Dec) |  | 89.4 | 89.4 |
-| 09:00 | EUR | Moderate | German Ifo Business Climate Index (Dec) |  | 90.7 | 90.6 |
+| 09:00 | EUR | Moderate | German Ifo Business Climate Index (Dec) |  | 90.9 | 90.6 |
 | 09:00 | NOK | Moderate | Interest Rate Decision |  | 4.50% | 4.50% |
 | 09:30 | ZAR | Low | PPI (MoM) (Nov) |  |  | 1.7% |
 | 09:30 | ZAR | Low | PPI (YoY) (Nov) |  |  | 8.1% |
@@ -41,7 +41,7 @@
 | 12:00 | GBP | Moderate | BoE MPC Meeting Minutes |  |  |  |
 | 12:00 | GBP | Moderate | BoE MPC vote cut (Dec) |  | 0 | 0 |
 | 12:00 | GBP | Moderate | BoE MPC vote hike (Dec) |  | 5 | 9 |
-| 12:00 | GBP | Moderate | BoE MPC vote unchanged (Dec) |  | 0 | 0 |
+| 12:00 | GBP | Moderate | BoE MPC vote unchanged (Dec) |  | 4 | 0 |
 | 12:00 | MXN | Low | Retail Sales (MoM) (Oct) |  | 0.2% | -0.3% |
 | 12:00 | MXN | Low | Retail Sales (YoY) (Oct) |  | 2.1% | 2.2% |
 | 12:00 | BRL | Low | BCB National Monetary Council Meeting |  |  |  |

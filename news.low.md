@@ -3,13 +3,13 @@
 | Time (GMT) | Currency | Event | Actual | Forecast | Previous |
 |------|----------|-------|--------|----------|----------|
 | 00:00 | AUD | MI Inflation Expectations (Dec) | 4.8% |  | 5.3% |
-| 00:30 | AUD | Participation Rate (Nov) | 66.5% | 66.7% | 66.6% |
-| 00:30 | AUD | Reserve Assets Total (Nov) | 117,418.0B |  | 117,418.0B |
+| 00:30 | AUD | Participation Rate (Nov) | 66.5% | 66.7% | 66.5% |
+| 00:30 | AUD | Reserve Assets Total (Nov) | 117.4B |  | 117.4B |
 | 00:30 | SGD | Non-Oil Exports (YoY) (Nov) | 28.30% | 51.10% | 79.80% |
 | 00:30 | SGD | Non-Oil Exports (MoM) (Nov) | -25.40% |  | 14.20% |
 | 00:30 | SGD | Trade Balance (Nov) | 8.726B | 18.000B | 19.325B |
-| 07:00 | CHF | Trade Balance (Nov) |  |  | 4.089B |
-| 07:45 | EUR | French Business Survey (Dec) |  | 104 | 104 |
+| 1 min | CHF | Trade Balance (Nov) |  |  | 4.089B |
+| 46 min | EUR | French Business Survey (Dec) |  | 104 | 104 |
 | 08:00 | CHF | SECO Economic Forecasts |  |  |  |
 | 08:30 | HKD | Unemployment Rate (Nov) |  |  | 3.8% |
 | 09:30 | ZAR | PPI (MoM) (Nov) |  |  | 1.7% |

@@ -2,12 +2,12 @@
 
 | Time (GMT) | Currency | Event | Actual | Forecast | Previous |
 |------|----------|-------|--------|----------|----------|
-| 00:30 | AUD | Employment Change (Nov) | 17.9K | 23.0K | -43.5K |
-| 00:30 | AUD | Full Employment Change (Nov) | -41.8K |  | -2.9K |
+| 00:30 | AUD | Employment Change (Nov) | 17.9K | 21.5K | -43.9K |
+| 00:30 | AUD | Full Employment Change (Nov) | -41.8K |  | -9.2K |
 | 00:30 | AUD | Unemployment Rate (Nov) | 4.8% | 4.9% | 4.9% |
 | 09:00 | EUR | German Business Expectations (Dec) |  | 92.0 | 91.9 |
 | 09:00 | EUR | German Current Assessment (Dec) |  | 89.4 | 89.4 |
-| 09:00 | EUR | German Ifo Business Climate Index (Dec) |  | 90.7 | 90.6 |
+| 09:00 | EUR | German Ifo Business Climate Index (Dec) |  | 90.9 | 90.6 |
 | 09:00 | NOK | Interest Rate Decision |  | 4.50% | 4.50% |
 | 10:00 | EUR | Core CPI (YoY) (Nov) |  | 2.4% | 2.6% |
 | 10:00 | EUR | CPI (MoM) (Nov) |  | -0.6% | 0.5% |
@@ -16,7 +16,7 @@
 | 12:00 | GBP | BoE MPC Meeting Minutes |  |  |  |
 | 12:00 | GBP | BoE MPC vote cut (Dec) |  | 0 | 0 |
 | 12:00 | GBP | BoE MPC vote hike (Dec) |  | 5 | 9 |
-| 12:00 | GBP | BoE MPC vote unchanged (Dec) |  | 0 | 0 |
+| 12:00 | GBP | BoE MPC vote unchanged (Dec) |  | 4 | 0 |
 | 13:15 | EUR | ECB Marginal Lending Facility |  |  | 2.90% |
 | 13:15 | EUR | ECB Monetary Policy Statement |  |  |  |
 | 13:30 | USD | Building Permits (Nov) |  | 1.310M | 1.297M |
