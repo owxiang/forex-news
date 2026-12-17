@@ -1,100 +1,99 @@
-## 16 December 2026 - All Forex News
+## 17 December 2026 - All Forex News
 
 | Time (GMT) | Currency | Importance | Event | Actual | Forecast | Previous |
 |------|----------|------------|-------|--------|----------|----------|
-| 00:00 | AUD | Low | MI Leading Index (MoM) (Nov) | -0.1% |  | -0.1% |
-| 00:30 | JPY | Low | Manufacturing & Services PMI (Dec) | 53.00 |  | 51.70 |
-| 00:30 | JPY | Low | S&P Global Manufacturing PMI (Dec) | 54.8 | 53.5 | 53.6 |
-| 00:30 | JPY | Moderate | S&P Global Services PMI (Dec) | 52.7 |  | 50.9 |
-| 02:00 | NZD | Low | RBNZ Offshore Holdings (Nov) | 56.30% |  | 55.30% |
-| 04:30 | JPY | Low | Tertiary Industry Activity Index (Oct) | -0.40 |  | 3.50 |
-| 05:00 | INR | Low | HSBC India Manufacturing PMI (Dec) | 56.5 |  | 55.7 |
-| 05:00 | INR | Low | HSBC India Services PMI (Dec) | 57.6 |  | 56.0 |
-| 05:00 | INR | Low | HSBC Manufacturing & Services PMI (Dec) | 58.20 |  | 56.60 |
-| 07:00 | GBP | Low | Core CPI (YoY) (Nov) | 2.8% | 2.9% | 2.8% |
-| 07:00 | GBP | Low | Core CPI (MoM) (Nov) | -0.2% | -0.1% | 0.3% |
-| 07:00 | GBP | Low | Core PPI Output (MoM) (Nov) | 0.3% |  | 0.0% |
-| 07:00 | GBP | Low | Core PPI Output (YoY) (Nov) | 3.1% |  | 2.9% |
-| 07:00 | GBP | Low | Core RPI (MoM) (Nov) | -0.2% |  | 0.5% |
-| 07:00 | GBP | Low | Core RPI (YoY) (Nov) | 4.4% |  | 4.1% |
-| 07:00 | GBP | High | CPI (YoY) (Nov) | 3.6% | 3.7% | 3.6% |
-| 07:00 | GBP | Moderate | CPI (MoM) (Nov) | -0.3% | -0.1% | 0.5% |
-| 07:00 | GBP | Low | CPI, n.s.a (Nov) | 144.50 |  | 144.90 |
-| 07:00 | GBP | Moderate | PPI Input (MoM) (Nov) | -0.5% | -0.5% | 2.4% |
-| 07:00 | GBP | Low | PPI Input (YoY) (Nov) | 10.0% |  | 11.0% |
-| 07:00 | GBP | Low | PPI Output (YoY) (Nov) | 5.0% | 5.0% | 5.1% |
-| 07:00 | GBP | Low | PPI Output (MoM) (Nov) | 0.1% | -0.1% | 0.4% |
-| 07:00 | GBP | Low | RPI (MoM) (Nov) | -0.2% | -0.2% | 0.6% |
-| 07:00 | GBP | Low | RPI (YoY) (Nov) | 4.5% | 4.5% | 4.2% |
-| 07:15 | IDR | Low | Deposit Facility Rate (Dec) | 5.50% | 5.25% | 5.25% |
-| 07:15 | IDR | Moderate | Interest Rate Decision (Dec) | 6.25% | 6.00% | 6.00% |
-| 07:15 | IDR | Low | Lending Facility Rate (Dec) | 7.00% | 6.75% | 6.75% |
-| 07:15 | IDR | Low | Loans (YoY) (Nov) | 13.79% |  | 13.21% |
+| 00:00 | AUD | Low | MI Inflation Expectations (Dec) | 4.8% |  | 5.3% |
+| 00:30 | AUD | Moderate | Employment Change (Nov) | 17.9K | 23.0K | -43.5K |
+| 00:30 | AUD | Moderate | Full Employment Change (Nov) | -41.8K |  | -2.9K |
+| 00:30 | AUD | Low | Participation Rate (Nov) | 66.5% | 66.7% | 66.6% |
+| 00:30 | AUD | Low | Reserve Assets Total (Nov) | 117,418.0B |  | 117,418.0B |
+| 00:30 | AUD | Moderate | Unemployment Rate (Nov) | 4.8% | 4.9% | 4.9% |
+| 00:30 | SGD | Low | Non-Oil Exports (YoY) (Nov) | 28.30% | 51.10% | 79.80% |
+| 00:30 | SGD | Low | Non-Oil Exports (MoM) (Nov) | -25.40% |  | 14.20% |
+| 00:30 | SGD | Low | Trade Balance (Nov) | 8.726B | 18.000B | 19.325B |
+| 07:00 | CHF | Low | Trade Balance (Nov) |  |  | 4.089B |
+| 07:45 | EUR | Low | French Business Survey (Dec) |  | 104 | 104 |
 | 08:00 | CHF | Low | SECO Economic Forecasts |  |  |  |
-| 08:15 | EUR | Low | HCOB France Composite PMI (Dec) | 46.0 | 47.9 | 47.1 |
-| 08:15 | EUR | Moderate | HCOB France Manufacturing PMI (Dec) | 48.7 | 47.9 | 47.6 |
-| 08:15 | EUR | Moderate | HCOB France Services PMI (Dec) | 45.9 | 48.1 | 47.7 |
-| 08:30 | EUR | Low | HCOB Germany Composite PMI (Dec) | 53.1 | 55.3 | 55.9 |
-| 08:30 | EUR | Moderate | HCOB Germany Manufacturing PMI (Dec) | 52.1 | 54.8 | 55.1 |
-| 08:30 | EUR | Moderate | HCOB Germany Services PMI (Dec) | 52.3 | 54.6 | 55.1 |
-| 09:00 | EUR | Low | Italian CPI (MoM) (Nov) | -0.4% | -0.3% | 1.0% |
-| 09:00 | EUR | Low | Italian CPI (YoY) (Nov) | 5.4% | 5.5% | 5.5% |
-| 09:00 | EUR | Low | Italian CPI Ex Tobacco (YoY) (Nov) | 5.2% |  | 5.1% |
-| 09:00 | EUR | Low | Italian HICP (YoY) (Nov) | 5.6% | 5.6% | 5.6% |
-| 09:00 | EUR | Low | Italian HICP (MoM) (Nov) | -0.3% | -0.3% | 1.2% |
-| 09:00 | EUR | Moderate | HCOB Eurozone Composite PMI (Dec) | 51.3 | 52.0 | 51.9 |
-| 09:00 | EUR | Moderate | HCOB Eurozone Manufacturing PMI (Dec) | 52.1 | 52.9 | 53.0 |
-| 09:00 | EUR | Moderate | HCOB Eurozone Services PMI (Dec) | 50.9 | 51.6 | 51.4 |
-| 09:30 | GBP | Low | House Price Index (YoY) | 1.1% | 1.0% | 1.2% |
-| 09:30 | GBP | Moderate | S&P Global Composite PMI (Dec) | 50.5 | 52.8 | 53.4 |
-| 09:30 | GBP | Moderate | S&P Global Manufacturing PMI (Dec) | 51.5 | 52.9 | 53.0 |
-| 09:30 | GBP | Moderate | S&P Global Services PMI (Dec) | 50.5 | 53.0 | 53.3 |
-| 10:00 | EUR | Low | Italian Trade Balance (Oct) | 0.913B | 2.870B | 1.688B |
-| 10:00 | EUR | Low | Italian Trade Balance EU (Oct) | -1.54B |  | -1.18B |
-| 10:00 | EUR | Moderate | EU Leaders Summit |  |  |  |
-| 10:00 | EUR | Moderate | Trade Balance (Oct) | -18.3B | -5.2B | -10.9B |
-| 11:00 | EUR | Low | German Buba Monthly Report |  |  |  |
-| 12:00 | GBP | Moderate | BOE Inflation Letter |  |  |  |
-| 12:00 | USD | Low | MBA 30-Year Mortgage Rate | 7.32% |  | 7.35% |
-| 12:00 | USD | Low | MBA Mortgage Applications (WoW) | -0.9% |  | -0.8% |
-| 12:00 | USD | Low | MBA Purchase Index | 148.7 |  | 149.0 |
-| 12:00 | USD | Low | Mortgage Market Index | 200.9 |  | 202.8 |
-| 12:00 | USD | Low | Mortgage Refinance Index | 502.7 |  | 505.4 |
-| 13:30 | USD | High | Core Retail Sales (MoM) (Nov) | 0.0% | -0.1% | 0.6% |
-| 13:30 | USD | Moderate | Retail Control (MoM) (Nov) | 0.7% | 0.4% | 0.4% |
-| 13:30 | USD | Low | Retail Sales (YoY) (Nov) | 6.20% |  | 6.90% |
-| 13:30 | USD | High | Retail Sales (MoM) (Nov) | 0.0% | 0.0% | 0.3% |
-| 13:30 | USD | Low | Retail Sales Ex Gas/Autos (MoM) (Nov) | 0.7% |  | 0.4% |
-| 14:00 | USD | Moderate | FOMC Member Bowman Speaks |  |  |  |
-| 14:00 | CHF | Low | SNB Quarterly Bulletin |  |  |  |
-| 14:15 | USD | Low | Capacity Utilization Rate (Nov) | 76.7% | 76.7% | 76.9% |
-| 14:15 | USD | Moderate | Industrial Production (YoY) (Nov) | 1.84% |  | 1.83% |
-| 14:15 | USD | Moderate | Industrial Production (MoM) (Nov) | -0.1% | 0.1% | -0.4% |
-| 14:15 | USD | Low | Manufacturing Production (MoM) (Nov) | -0.2% | 0.1% | 0.4% |
-| 14:45 | USD | Moderate | S&P Global Composite PMI (Dec) | 51.3 |  | 53.7 |
-| 14:45 | USD | High | S&P Global Manufacturing PMI (Dec) | 52.2 | 54.0 | 53.8 |
-| 14:45 | USD | High | S&P Global Services PMI (Dec) | 51.7 | 54.5 | 53.8 |
-| 15:00 | USD | Moderate | Business Inventories (MoM) (Oct) | 0.7% | 0.7% | 0.7% |
-| 15:00 | USD | Low | NAHB Housing Market Index (Dec) | 24 | 25 | 25 |
-| 15:00 | USD | Moderate | Retail Inventories Ex Auto (Oct) | 0.6% | 0.6% | 0.7% |
-| 15:30 | USD | Low | Crude Oil Imports | -1.690M |  | 0.920M |
-| 15:30 | USD | High | Crude Oil Inventories | -2.074M | 2.100M | 2.360M |
-| 15:30 | USD | Moderate | Cushing Crude Oil Inventories | -0.257M |  | -0.530M |
-| 15:30 | USD | Low | Distillate Fuel Production | 0.024M |  | -0.059M |
-| 15:30 | USD | Low | EIA Refinery Crude Runs (WoW) | -0.272M |  | 0.037M |
-| 15:30 | USD | Low | EIA Weekly Distillates Stocks | 0.637M | 1.700M | 5.890M |
-| 15:30 | USD | Low | EIA Weekly Refinery Utilization Rates (WoW) | -0.8% |  | -0.1% |
-| 15:30 | USD | Low | Gasoline Inventories | 3.109M | 2.100M | 4.420M |
-| 15:30 | USD | Low | Gasoline Production | -0.022M |  | -0.286M |
-| 15:30 | USD | Low | Heating Oil Stockpiles | 0.159M |  | -0.938M |
-| 16:30 | USD | Moderate | Atlanta Fed GDPNow (Q4) | 1.7% | 1.5% | 1.5% |
-| 17:30 | BRL | Low | Foreign Exchange Flows | -1.515B |  | 1.771B |
-| 21:45 | NZD | Moderate | Current Account (YoY) (Q3) |  |  | -14.58B |
+| 08:30 | HKD | Low | Unemployment Rate (Nov) |  |  | 3.8% |
+| 09:00 | EUR | Moderate | German Business Expectations (Dec) |  | 92.0 | 91.9 |
+| 09:00 | EUR | Moderate | German Current Assessment (Dec) |  | 89.4 | 89.4 |
+| 09:00 | EUR | Moderate | German Ifo Business Climate Index (Dec) |  | 90.7 | 90.6 |
+| 09:00 | NOK | Moderate | Interest Rate Decision |  | 4.50% | 4.50% |
+| 09:30 | ZAR | Low | PPI (MoM) (Nov) |  |  | 1.7% |
+| 09:30 | ZAR | Low | PPI (YoY) (Nov) |  |  | 8.1% |
+| 09:40 | EUR | Low | Spanish 10-Year Obligacion Auction |  |  | 3.802% |
+| 09:40 | EUR | Low | Spanish 3-Year Bonos Auction |  |  | 3.091% |
+| 09:40 | EUR | Low | Spanish 5-Year Bonos Auction |  |  | 3.475% |
+| 10:00 | EUR | Low | Core CPI (MoM) (Nov) |  | -0.7% | 0.3% |
+| 10:00 | EUR | Moderate | Core CPI (YoY) (Nov) |  | 2.4% | 2.6% |
+| 10:00 | EUR | High | CPI (YoY) (Nov) |  | 3.7% | 4.0% |
+| 10:00 | EUR | Moderate | CPI (MoM) (Nov) |  | -0.6% | 0.5% |
+| 10:00 | EUR | Low | CPI ex Tobacco (MoM) (Nov) |  |  | 0.5% |
+| 10:00 | EUR | Low | CPI ex Tobacco (YoY) (Nov) |  |  | 4.0% |
+| 10:00 | EUR | Low | CPI, n.s.a (Nov) |  | 104.15 | 104.80 |
+| 10:00 | EUR | Moderate | Euro Summit |  |  |  |
+| 10:00 | EUR | Low | HICP ex Energy & Food (YoY) (Nov) |  | 2.1% | 2.2% |
+| 10:00 | EUR | Low | HICP ex Energy and Food (MoM) (Nov) |  | -0.6% | 0.3% |
+| 10:00 | EUR | Low | Labor Cost Index (YoY) (Q3) |  |  | 3.10% |
+| 10:00 | EUR | Moderate | Wages in euro zone (YoY) (Q3) |  |  | 3.00% |
+| 11:00 | BRL | Low | BCB Inflation Report |  |  |  |
+| 12:00 | GBP | High | BoE Interest Rate Decision (Dec) |  | 4.25% | 4.00% |
+| 12:00 | GBP | Moderate | BoE MPC Meeting Minutes |  |  |  |
+| 12:00 | GBP | Moderate | BoE MPC vote cut (Dec) |  | 0 | 0 |
+| 12:00 | GBP | Moderate | BoE MPC vote hike (Dec) |  | 5 | 9 |
+| 12:00 | GBP | Moderate | BoE MPC vote unchanged (Dec) |  | 0 | 0 |
+| 12:00 | MXN | Low | Retail Sales (MoM) (Oct) |  | 0.2% | -0.3% |
+| 12:00 | MXN | Low | Retail Sales (YoY) (Oct) |  | 2.1% | 2.2% |
+| 12:00 | BRL | Low | BCB National Monetary Council Meeting |  |  |  |
+| 13:15 | EUR | High | Deposit Facility Rate (Dec) |  | 2.75% | 2.50% |
+| 13:15 | EUR | High | ECB Interest Rate Decision (Dec) |  | 2.90% | 2.65% |
+| 13:15 | EUR | Moderate | ECB Marginal Lending Facility |  |  | 2.90% |
+| 13:15 | EUR | Moderate | ECB Monetary Policy Statement |  |  |  |
+| 13:30 | USD | Low | Building Permits (MoM) (Nov) |  |  | -7.2% |
+| 13:30 | USD | Moderate | Building Permits (Nov) |  | 1.310M | 1.297M |
+| 13:30 | USD | Moderate | Continuing Jobless Claims |  |  | 1,661K |
+| 13:30 | USD | Moderate | Export Price Index (MoM) (Nov) |  | -0.8% | 1.1% |
+| 13:30 | USD | Moderate | Housing Starts (MoM) (Nov) |  |  | 9.9% |
+| 13:30 | USD | Moderate | Housing Starts (Nov) |  | 1.260M | 1.309M |
+| 13:30 | USD | Moderate | Import Price Index (MoM) (Nov) |  | -0.4% | 1.1% |
+| 13:30 | USD | Low | Import Price Index (YoY) (Nov) |  |  | 8.1% |
+| 13:30 | USD | High | Initial Jobless Claims |  | 195K | 193K |
+| 13:30 | USD | Low | Jobless Claims 4-Week Avg. |  |  | 191.75K |
+| 13:30 | USD | High | Philadelphia Fed Manufacturing Index (Dec) |  | 12.3 | 6.3 |
+| 13:30 | USD | Low | Philly Fed Business Conditions (Dec) |  |  | 33.6 |
+| 13:30 | USD | Low | Philly Fed CAPEX Index (Dec) |  |  | 18.90 |
+| 13:30 | USD | Moderate | Philly Fed Employment (Dec) |  |  | 11.6 |
+| 13:30 | USD | Low | Philly Fed New Orders (Dec) |  |  | -0.4 |
+| 13:30 | USD | Low | Philly Fed Prices Paid (Dec) |  |  | 58.20 |
+| 13:30 | CAD | Moderate | Foreign Securities Purchases (Oct) |  | 15.48B | 19.46B |
+| 13:30 | CAD | Low | Foreign Securities Purchases by Canadians (Oct) |  |  | 13.480B |
+| 13:30 | CAD | Low | IPPI (YoY) (Nov) |  |  | 12.6% |
+| 13:30 | CAD | Low | IPPI (MoM) (Nov) |  | -0.1% | 0.3% |
+| 13:30 | CAD | Moderate | New Housing Price Index (MoM) (Nov) |  | -0.1% | -0.2% |
+| 13:30 | CAD | Moderate | RMPI (MoM) (Nov) |  | -2.3% | -1.0% |
+| 13:30 | CAD | Low | RMPI (YoY) (Nov) |  |  | 23.5% |
+| 13:45 | EUR | High | ECB Press Conference |  |  |  |
+| 15:00 | USD | Moderate | Atlanta Fed GDPNow (Q4) |  |  |  |
+| 15:00 | USD | Moderate | Pending Home Sales (MoM) (Nov) |  | 0.2% | -4.7% |
+| 15:00 | USD | Low | Pending Home Sales Index (Nov) |  |  | 63.0 |
+| 15:30 | USD | Low | Natural Gas Storage |  | -43B | -23B |
+| 16:00 | USD | Low | KC Fed Composite Index (Dec) |  |  | 18 |
+| 16:00 | USD | Low | KC Fed Manufacturing Index (Dec) |  |  | 23 |
+| 16:30 | USD | Low | 4-Week Bill Auction |  |  | 4.105% |
+| 16:30 | USD | Low | 8-Week Bill Auction |  |  | 4.200% |
+| 19:00 | GBP | Moderate | BoE MPC Member Mann Speaks |  |  |  |
+| 19:00 | MXN | Moderate | Interest Rate Decision (Dec) |  | 6.25% | 6.25% |
+| 21:30 | USD | Moderate | Fed's Balance Sheet |  |  | 6,743B |
+| 21:30 | USD | Low | Reserve Balances with Federal Reserve Banks |  |  | 3.042T |
+| 21:45 | NZD | Moderate | Current Account (YoY) (Q4) |  |  | -17.07B |
 | 21:45 | NZD | Moderate | Current Account (QoQ) (Q4) |  | -9.30B | -9.33B |
 | 21:45 | NZD | Low | Current Account % of GDP (Q4) |  |  | -3.70% |
-| 21:45 | NZD | Low | GDP (YoY) (Q3) |  | 2.1% | 2.6% |
-| 21:45 | NZD | Moderate | GDP (QoQ) (Q3) |  | 0.5% | 0.2% |
-| 21:45 | NZD | Low | GDP Annual Average (Q3) |  |  | 1.7% |
-| 21:45 | NZD | Low | GDP Expenditure (QoQ) (Q3) |  |  | 0.4% |
-| 23:50 | JPY | Low | Foreign Bonds Buying |  |  | -789.6B |
-| 23:50 | JPY | Low | Foreign Investments in Japanese Stocks |  |  | -260.8B |
+| 21:45 | NZD | Low | Exports (Nov) |  |  | 6.95B |
+| 21:45 | NZD | Low | FPI (MoM) (Nov) |  |  | -0.4% |
+| 21:45 | NZD | Low | Imports (Nov) |  |  | 9.72B |
+| 21:45 | NZD | Low | Trade Balance (YoY) (Nov) |  |  | -7,520M |
+| 21:45 | NZD | Low | Trade Balance (MoM) (Nov) |  | -1,630M | -2,772M |
+| 23:30 | JPY | Low | CPI, n.s.a (MoM) (Nov) |  |  | 0.8% |
+| 23:30 | JPY | Moderate | National Core CPI (YoY) (Nov) |  | 2.6% | 2.2% |
+| 23:30 | JPY | Low | National CPI (YoY) (Nov) |  |  | 2.3% |
+| 23:30 | JPY | Moderate | National CPI (MoM) (Nov) |  |  | 0.5% |
