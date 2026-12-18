@@ -25,15 +25,14 @@
 | 12:00 | MXN | Private Spending (YoY) (Q3) | 2.10% |  | 2.10% |
 | 12:00 | BRL | Federal Tax Revenue (Nov) | 253.92B |  | 293.98B |
 | 15:00 | USD | Michigan Current Conditions (Dec) | 52.9 | 50.8 | 49.4 |
-| 20:30 | USD | CFTC Aluminium speculative net positions |  |  | -2.4K |
-| 20:30 | USD | CFTC Copper speculative net positions |  |  | 11.8K |
-| 20:30 | USD | CFTC Corn speculative net positions |  |  | -3.9K |
-| 20:30 | USD | CFTC Natural Gas speculative net positions |  |  | -254.5K |
-| 20:30 | USD | CFTC Silver speculative net positions |  |  | 12.6K |
-| 20:30 | USD | CFTC Soybeans speculative net positions |  |  | 154.0K |
-| 20:30 | USD | CFTC Wheat speculative net positions |  |  | -60.8K |
-| 20:30 | CAD | CFTC CAD speculative net positions |  |  | -105.0K |
-| 20:30 | MXN | CFTC MXN speculative net positions |  |  | 21.1K |
-| 20:30 | CHF | CFTC CHF speculative net positions |  |  | -20.5K |
-| 20:30 | NZD | CFTC NZD speculative net positions |  |  | -52.1K |
-| 21:45 | NZD | Current Account % of GDP (Q4) |  |  | -3.70% |
+| 20:30 | USD | CFTC Aluminium speculative net positions | -2.7K |  | -2.4K |
+| 20:30 | USD | CFTC Copper speculative net positions | 13.7K |  | 11.8K |
+| 20:30 | USD | CFTC Corn speculative net positions | -79.6K |  | -3.9K |
+| 20:30 | USD | CFTC Natural Gas speculative net positions | -245.7K |  | -254.5K |
+| 20:30 | USD | CFTC Silver speculative net positions | 13.5K |  | 12.6K |
+| 20:30 | USD | CFTC Soybeans speculative net positions | 140.3K |  | 154.0K |
+| 20:30 | USD | CFTC Wheat speculative net positions | -61.2K |  | -60.8K |
+| 20:30 | CAD | CFTC CAD speculative net positions | -126.1K |  | -105.0K |
+| 20:30 | MXN | CFTC MXN speculative net positions | -25.0K |  | 21.1K |
+| 20:30 | CHF | CFTC CHF speculative net positions | -20.8K |  | -20.5K |
+| 20:30 | NZD | CFTC NZD speculative net positions | -45.9K |  | -52.1K |

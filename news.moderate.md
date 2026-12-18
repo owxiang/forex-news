@@ -20,16 +20,14 @@
 | 15:00 | USD | Michigan Consumer Expectations (Dec) | 58.7 | 58.8 | 58.8 |
 | 15:00 | USD | Michigan Consumer Sentiment (Dec) | 56.4 | 55.7 | 51.5 |
 | 15:00 | USD | US Leading Index (MoM) (Nov) | -0.5% | -0.1% | -0.2% |
-| 18:00 | USD | U.S. Baker Hughes Oil Rig Count |  | 471 | 472 |
-| 18:00 | USD | U.S. Baker Hughes Total Rig Count |  |  | 608 |
-| 20:30 | GBP | CFTC GBP speculative net positions |  |  | -10.7K |
-| 20:30 | USD | CFTC Crude Oil speculative net positions |  |  | 41.9K |
-| 20:30 | USD | CFTC Gold speculative net positions |  |  | 160.3K |
-| 20:30 | USD | CFTC Nasdaq 100 speculative net positions |  |  | 27.9K |
-| 20:30 | USD | CFTC S&P 500 speculative net positions |  |  | -68.5K |
-| 20:30 | AUD | CFTC AUD speculative net positions |  |  | -95.8K |
-| 20:30 | BRL | CFTC BRL speculative net positions |  |  | 16.5K |
-| 20:30 | JPY | CFTC JPY speculative net positions |  |  | 40.6K |
-| 20:30 | EUR | CFTC EUR speculative net positions |  |  | -82.5K |
-| 21:45 | NZD | Current Account (YoY) (Q4) |  |  | -17.07B |
-| 21:45 | NZD | Current Account (QoQ) (Q4) |  | -9.30B | -9.33B |
+| 18:00 | USD | U.S. Baker Hughes Oil Rig Count | 476 | 471 | 472 |
+| 18:00 | USD | U.S. Baker Hughes Total Rig Count | 612 |  | 608 |
+| 20:30 | GBP | CFTC GBP speculative net positions | -10.1K |  | -10.7K |
+| 20:30 | USD | CFTC Crude Oil speculative net positions | 28.8K |  | 41.9K |
+| 20:30 | USD | CFTC Gold speculative net positions | 168.6K |  | 160.3K |
+| 20:30 | USD | CFTC Nasdaq 100 speculative net positions | 22.3K |  | 27.9K |
+| 20:30 | USD | CFTC S&P 500 speculative net positions | -46.2K |  | -68.5K |
+| 20:30 | AUD | CFTC AUD speculative net positions | -88.5K |  | -95.8K |
+| 20:30 | BRL | CFTC BRL speculative net positions | 18.2K |  | 16.5K |
+| 20:30 | JPY | CFTC JPY speculative net positions | 4.8K |  | 40.6K |
+| 20:30 | EUR | CFTC EUR speculative net positions | -80.3K |  | -82.5K |

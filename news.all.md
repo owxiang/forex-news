@@ -44,28 +44,25 @@
 | 15:00 | USD | Moderate | Michigan Consumer Sentiment (Dec) | 56.4 | 55.7 | 51.5 |
 | 15:00 | USD | Low | Michigan Current Conditions (Dec) | 52.9 | 50.8 | 49.4 |
 | 15:00 | USD | Moderate | US Leading Index (MoM) (Nov) | -0.5% | -0.1% | -0.2% |
-| 18:00 | USD | Moderate | U.S. Baker Hughes Oil Rig Count |  | 471 | 472 |
-| 18:00 | USD | Moderate | U.S. Baker Hughes Total Rig Count |  |  | 608 |
-| 20:30 | GBP | Moderate | CFTC GBP speculative net positions |  |  | -10.7K |
-| 20:30 | USD | Low | CFTC Aluminium speculative net positions |  |  | -2.4K |
-| 20:30 | USD | Low | CFTC Copper speculative net positions |  |  | 11.8K |
-| 20:30 | USD | Low | CFTC Corn speculative net positions |  |  | -3.9K |
-| 20:30 | USD | Moderate | CFTC Crude Oil speculative net positions |  |  | 41.9K |
-| 20:30 | USD | Moderate | CFTC Gold speculative net positions |  |  | 160.3K |
-| 20:30 | USD | Moderate | CFTC Nasdaq 100 speculative net positions |  |  | 27.9K |
-| 20:30 | USD | Low | CFTC Natural Gas speculative net positions |  |  | -254.5K |
-| 20:30 | USD | Moderate | CFTC S&P 500 speculative net positions |  |  | -68.5K |
-| 20:30 | USD | Low | CFTC Silver speculative net positions |  |  | 12.6K |
-| 20:30 | USD | Low | CFTC Soybeans speculative net positions |  |  | 154.0K |
-| 20:30 | USD | Low | CFTC Wheat speculative net positions |  |  | -60.8K |
-| 20:30 | CAD | Low | CFTC CAD speculative net positions |  |  | -105.0K |
-| 20:30 | MXN | Low | CFTC MXN speculative net positions |  |  | 21.1K |
-| 20:30 | CHF | Low | CFTC CHF speculative net positions |  |  | -20.5K |
-| 20:30 | AUD | Moderate | CFTC AUD speculative net positions |  |  | -95.8K |
-| 20:30 | BRL | Moderate | CFTC BRL speculative net positions |  |  | 16.5K |
-| 20:30 | JPY | Moderate | CFTC JPY speculative net positions |  |  | 40.6K |
-| 20:30 | NZD | Low | CFTC NZD speculative net positions |  |  | -52.1K |
-| 20:30 | EUR | Moderate | CFTC EUR speculative net positions |  |  | -82.5K |
-| 21:45 | NZD | Moderate | Current Account (YoY) (Q4) |  |  | -17.07B |
-| 21:45 | NZD | Moderate | Current Account (QoQ) (Q4) |  | -9.30B | -9.33B |
-| 21:45 | NZD | Low | Current Account % of GDP (Q4) |  |  | -3.70% |
+| 18:00 | USD | Moderate | U.S. Baker Hughes Oil Rig Count | 476 | 471 | 472 |
+| 18:00 | USD | Moderate | U.S. Baker Hughes Total Rig Count | 612 |  | 608 |
+| 20:30 | GBP | Moderate | CFTC GBP speculative net positions | -10.1K |  | -10.7K |
+| 20:30 | USD | Low | CFTC Aluminium speculative net positions | -2.7K |  | -2.4K |
+| 20:30 | USD | Low | CFTC Copper speculative net positions | 13.7K |  | 11.8K |
+| 20:30 | USD | Low | CFTC Corn speculative net positions | -79.6K |  | -3.9K |
+| 20:30 | USD | Moderate | CFTC Crude Oil speculative net positions | 28.8K |  | 41.9K |
+| 20:30 | USD | Moderate | CFTC Gold speculative net positions | 168.6K |  | 160.3K |
+| 20:30 | USD | Moderate | CFTC Nasdaq 100 speculative net positions | 22.3K |  | 27.9K |
+| 20:30 | USD | Low | CFTC Natural Gas speculative net positions | -245.7K |  | -254.5K |
+| 20:30 | USD | Moderate | CFTC S&P 500 speculative net positions | -46.2K |  | -68.5K |
+| 20:30 | USD | Low | CFTC Silver speculative net positions | 13.5K |  | 12.6K |
+| 20:30 | USD | Low | CFTC Soybeans speculative net positions | 140.3K |  | 154.0K |
+| 20:30 | USD | Low | CFTC Wheat speculative net positions | -61.2K |  | -60.8K |
+| 20:30 | CAD | Low | CFTC CAD speculative net positions | -126.1K |  | -105.0K |
+| 20:30 | MXN | Low | CFTC MXN speculative net positions | -25.0K |  | 21.1K |
+| 20:30 | CHF | Low | CFTC CHF speculative net positions | -20.8K |  | -20.5K |
+| 20:30 | AUD | Moderate | CFTC AUD speculative net positions | -88.5K |  | -95.8K |
+| 20:30 | BRL | Moderate | CFTC BRL speculative net positions | 18.2K |  | 16.5K |
+| 20:30 | JPY | Moderate | CFTC JPY speculative net positions | 4.8K |  | 40.6K |
+| 20:30 | NZD | Low | CFTC NZD speculative net positions | -45.9K |  | -52.1K |
+| 20:30 | EUR | Moderate | CFTC EUR speculative net positions | -80.3K |  | -82.5K |
