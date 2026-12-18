@@ -1,96 +1,72 @@
-## 17 December 2026 - All Forex News
+## 18 December 2026 - All Forex News
 
 | Time (GMT) | Currency | Importance | Event | Actual | Forecast | Previous |
 |------|----------|------------|-------|--------|----------|----------|
-| 00:00 | AUD | Low | MI Inflation Expectations (Dec) | 4.8% |  | 5.3% |
-| 00:30 | AUD | Moderate | Employment Change (Nov) | 17.9K | 21.5K | -43.9K |
-| 00:30 | AUD | Moderate | Full Employment Change (Nov) | -41.8K |  | -9.2K |
-| 00:30 | AUD | Low | Participation Rate (Nov) | 66.5% | 66.7% | 66.5% |
-| 00:30 | AUD | Low | Reserve Assets Total (Nov) | 117.4B |  | 117.4B |
-| 00:30 | AUD | Moderate | Unemployment Rate (Nov) | 4.8% | 4.9% | 4.9% |
-| 00:30 | SGD | Low | Non-Oil Exports (YoY) (Nov) | 28.30% | 51.10% | 79.80% |
-| 00:30 | SGD | Low | Non-Oil Exports (MoM) (Nov) | -25.40% |  | 14.20% |
-| 00:30 | SGD | Low | Trade Balance (Nov) | 8.726B | 18.000B | 19.325B |
-| 07:00 | CHF | Low | Trade Balance (Nov) | 3.098B |  | 4.001B |
-| 07:45 | EUR | Low | French Business Survey (Dec) | 105 | 104 | 104 |
-| 08:00 | CHF | Low | SECO Economic Forecasts |  |  |  |
-| 08:30 | HKD | Low | Unemployment Rate (Nov) | 3.8% |  | 3.8% |
-| 09:00 | EUR | Moderate | German Business Expectations (Dec) | 91.5 | 92.0 | 91.8 |
-| 09:00 | EUR | Moderate | German Current Assessment (Dec) | 89.9 | 89.4 | 89.4 |
-| 09:00 | EUR | Moderate | German Ifo Business Climate Index (Dec) | 90.7 | 90.9 | 90.6 |
-| 09:00 | NOK | Moderate | Interest Rate Decision | 4.50% | 4.50% | 4.50% |
-| 09:30 | ZAR | Low | PPI (MoM) (Nov) | -0.2% |  | 1.7% |
-| 09:30 | ZAR | Low | PPI (YoY) (Nov) | 7.9% | 8.2% | 8.1% |
-| 10:00 | EUR | Low | Core CPI (MoM) (Nov) | -0.7% | -0.7% | 0.3% |
-| 10:00 | EUR | Moderate | Core CPI (YoY) (Nov) | 2.4% | 2.4% | 2.6% |
-| 10:00 | EUR | High | CPI (YoY) (Nov) | 3.7% | 3.7% | 4.0% |
-| 10:00 | EUR | Moderate | CPI (MoM) (Nov) | -0.6% | -0.6% | 0.5% |
-| 10:00 | EUR | Low | CPI ex Tobacco (MoM) (Nov) | -0.7% |  | 0.5% |
-| 10:00 | EUR | Low | CPI ex Tobacco (YoY) (Nov) | 3.6% |  | 4.0% |
-| 10:00 | EUR | Low | CPI, n.s.a (Nov) | 104.12 | 104.15 | 104.80 |
+| 00:00 | NZD | Low | ANZ Business Confidence (Dec) | 54.3 |  | 57.0 |
+| 00:00 | NZD | Low | NBNZ Own Activity (Dec) | 45.7% |  | 49.6% |
+| 00:01 | GBP | Low | GfK Consumer Confidence (Dec) | -22 | -21 | -22 |
+| 03:00 | JPY | High | BoJ Interest Rate Decision | 1.50% | 1.50% | 1.25% |
+| 03:00 | JPY | Moderate | BoJ Monetary Policy Statement |  |  |  |
+| 06:30 | JPY | Moderate | BoJ Press Conference |  |  |  |
+| 07:00 | GBP | Moderate | Core Retail Sales (YoY) (Nov) |  | 2.6% | 2.5% |
+| 07:00 | GBP | Moderate | Core Retail Sales (MoM) (Nov) |  | -0.5% | 0.9% |
+| 07:00 | GBP | Moderate | Retail Sales (YoY) (Nov) |  | 2.4% | 2.3% |
+| 07:00 | GBP | Moderate | Retail Sales (MoM) (Nov) |  | -0.3% | 0.7% |
+| 07:00 | EUR | Low | German PPI (YoY) (Nov) |  | 8.1% | 8.1% |
+| 07:00 | EUR | Moderate | German PPI (MoM) (Nov) |  | -0.1% | 1.4% |
+| 07:00 | EUR | Moderate | GfK German Consumer Climate (Jan) |  | -29.7 | -30.2 |
+| 07:00 | NOK | Low | Unemployment Rate n.s.a. (Dec) |  |  | 2.00% |
+| 07:45 | EUR | Low | French PPI (MoM) (Nov) |  |  | 1.3% |
+| 07:45 | EUR | Low | PPI (YoY) (Nov) |  |  | 8.20% |
+| 09:00 | EUR | Low | Italian Industrial Sales (MoM) (Oct) |  |  | 3.00% |
+| 09:00 | EUR | Low | Italian Industrial Sales (YoY) (Oct) |  |  | 5.60% |
+| 09:00 | EUR | Low | Current Account (Oct) |  | 10.2B | 12.5B |
+| 09:00 | EUR | Low | Current Account n.s.a. (Oct) |  |  | 27.5B |
+| 10:00 | EUR | Low | German Buba Monthly Report |  |  |  |
+| 10:00 | EUR | Low | Construction Output (MoM) (Oct) |  |  | 0.10% |
 | 10:00 | EUR | Moderate | Euro Summit |  |  |  |
-| 10:00 | EUR | Low | HICP ex Energy & Food (YoY) (Nov) | 2.1% | 2.1% | 2.2% |
-| 10:00 | EUR | Low | HICP ex Energy and Food (MoM) (Nov) | -0.6% | -0.6% | 0.3% |
-| 10:00 | EUR | Low | Labor Cost Index (YoY) (Q3) | 3.50% |  | 3.10% |
-| 10:00 | EUR | Moderate | Wages in euro zone (YoY) (Q3) | 3.40% |  | 3.00% |
-| 11:00 | BRL | Low | BCB Inflation Report |  |  |  |
-| 12:00 | GBP | Moderate | BOE Inflation Letter |  |  |  |
-| 12:00 | GBP | High | BoE Interest Rate Decision (Dec) | 4.00% | 4.25% | 4.00% |
-| 12:00 | GBP | Moderate | BoE MPC Meeting Minutes |  |  |  |
-| 12:00 | GBP | Moderate | BoE MPC vote cut (Dec) | 0 | 0 | 0 |
-| 12:00 | GBP | Moderate | BoE MPC vote hike (Dec) | 4 | 5 | 9 |
-| 12:00 | GBP | Moderate | BoE MPC vote unchanged (Dec) | 5 | 4 | 0 |
-| 12:00 | MXN | Low | Retail Sales (MoM) (Oct) | 0.2% | 0.2% | -0.3% |
-| 12:00 | MXN | Low | Retail Sales (YoY) (Oct) | 2.2% | 2.1% | 2.2% |
-| 12:00 | BRL | Low | BCB National Monetary Council Meeting |  |  |  |
-| 13:15 | EUR | High | Deposit Facility Rate (Dec) | 2.75% | 2.75% | 2.50% |
-| 13:15 | EUR | High | ECB Interest Rate Decision (Dec) | 2.90% | 2.90% | 2.65% |
-| 13:15 | EUR | Moderate | ECB Marginal Lending Facility | 3.15% | 3.15% | 2.90% |
-| 13:15 | EUR | Moderate | ECB Monetary Policy Statement |  |  |  |
-| 13:30 | USD | Low | Building Permits (MoM) (Nov) | -8.2% |  | -7.2% |
-| 13:30 | USD | Moderate | Building Permits (Nov) | 1.191M | 1.310M | 1.297M |
-| 13:30 | USD | Moderate | Continuing Jobless Claims | 1,683K |  | 1,653K |
-| 13:30 | USD | Moderate | Export Price Index (MoM) (Nov) | -0.7% | -0.8% | 1.3% |
-| 13:30 | USD | Moderate | Housing Starts (MoM) (Nov) | -7.1% |  | 7.1% |
-| 13:30 | USD | Moderate | Housing Starts (Nov) | 1.191M | 1.260M | 1.282M |
-| 13:30 | USD | Moderate | Import Price Index (MoM) (Nov) | 0.8% | -0.4% | 1.1% |
-| 13:30 | USD | Low | Import Price Index (YoY) (Nov) | 9.7% |  | 8.0% |
-| 13:30 | USD | High | Initial Jobless Claims | 181K | 195K | 195K |
-| 13:30 | USD | Low | Jobless Claims 4-Week Avg. | 187.00K |  | 192.25K |
-| 13:30 | USD | High | Philadelphia Fed Manufacturing Index (Dec) | 2.3 | 12.3 | 6.3 |
-| 13:30 | USD | Low | Philly Fed Business Conditions (Dec) | 26.4 |  | 33.6 |
-| 13:30 | USD | Low | Philly Fed CAPEX Index (Dec) | 35.10 |  | 18.90 |
-| 13:30 | USD | Moderate | Philly Fed Employment (Dec) | 5.3 |  | 11.6 |
-| 13:30 | USD | Low | Philly Fed New Orders (Dec) | 21.5 |  | -0.4 |
-| 13:30 | USD | Low | Philly Fed Prices Paid (Dec) | 51.30 |  | 58.20 |
-| 13:30 | CAD | Moderate | Foreign Securities Purchases (Oct) | 28.80B | 15.48B | 19.51B |
-| 13:30 | CAD | Low | Foreign Securities Purchases by Canadians (Oct) | -16.860B |  | 13.480B |
-| 13:30 | CAD | Low | IPPI (YoY) (Nov) | 8.6% |  | 12.7% |
-| 13:30 | CAD | Low | IPPI (MoM) (Nov) | -2.9% | -0.1% | 0.4% |
-| 13:30 | CAD | Moderate | RMPI (MoM) (Nov) | -7.2% | -2.3% | -0.6% |
-| 13:30 | CAD | Low | RMPI (YoY) (Nov) | 14.6% |  | 24.0% |
-| 13:45 | EUR | High | ECB Press Conference |  |  |  |
-| 15:00 | USD | Moderate | Atlanta Fed GDPNow (Q4) | 1.5% |  | 1.7% |
-| 15:00 | USD | Moderate | Pending Home Sales (MoM) (Nov) | -0.6% | 0.2% | -4.5% |
-| 15:00 | USD | Low | Pending Home Sales Index (Nov) | 62.7 |  | 63.1 |
-| 15:30 | USD | Low | Natural Gas Storage | -55B | -43B | -23B |
-| 16:00 | USD | Low | KC Fed Composite Index (Dec) | 14 |  | 18 |
-| 16:00 | USD | Low | KC Fed Manufacturing Index (Dec) | 20 |  | 23 |
-| 16:30 | USD | Low | 4-Week Bill Auction | 4.135% |  | 4.105% |
-| 16:30 | USD | Low | 8-Week Bill Auction | 4.245% |  | 4.200% |
-| 19:00 | GBP | Moderate | BoE MPC Member Mann Speaks |  |  |  |
-| 19:00 | MXN | Moderate | Interest Rate Decision (Dec) | 6.25% | 6.25% | 6.25% |
-| 21:30 | USD | Moderate | Fed's Balance Sheet | 6,750B |  | 6,743B |
-| 21:30 | USD | Low | Reserve Balances with Federal Reserve Banks | 2.919T |  | 3.042T |
+| 11:00 | GBP | Low | CBI Distributive Trades Survey |  |  | 9 |
+| 11:00 | GBP | Low | CBI Industrial Trends Orders (Dec) |  | -13 | -12 |
+| 11:30 | INR | Low | FX Reserves, USD |  |  | 698.59B |
+| 11:30 | INR | Moderate | RBI MPC Meeting Minutes |  |  |  |
+| 11:30 | BRL | Low | Current Account (USD) (Nov) |  | -4.30B | -3.97B |
+| 11:30 | BRL | Low | Foreign direct investment (USD) (Nov) |  | 8.75B | 9.09B |
+| 12:00 | MXN | Low | Aggregate Demand (QoQ) (Q3) |  |  | 1.70% |
+| 12:00 | MXN | Low | Aggregate Demand (YoY) (Q3) |  |  | 5.80% |
+| 12:00 | MXN | Low | Private Spending (QoQ) (Q3) |  |  | 0.90% |
+| 12:00 | MXN | Low | Private Spending (YoY) (Q3) |  |  | 2.10% |
+| 13:30 | USD | Moderate | Current Account (Q3) |  | -328.0B | -246.0B |
+| 13:30 | CAD | Moderate | Core Retail Sales (MoM) (Oct) |  | -1.1% | 1.0% |
+| 13:30 | CAD | Moderate | Retail Sales (MoM) (Oct) |  | -1.4% | 0.8% |
+| 13:30 | CAD | Moderate | Retail Sales (MoM) (Oct) |  |  | 0.8% |
+| 15:00 | USD | Moderate | Michigan 1-Year Inflation Expectations (Dec) |  | 3.5% | 3.7% |
+| 15:00 | USD | Moderate | Michigan 5-Year Inflation Expectations (Dec) |  | 3.2% | 3.3% |
+| 15:00 | USD | Moderate | Michigan Consumer Expectations (Dec) |  | 58.8 | 58.8 |
+| 15:00 | USD | Moderate | Michigan Consumer Sentiment (Dec) |  | 55.7 | 51.5 |
+| 15:00 | USD | Low | Michigan Current Conditions (Dec) |  | 50.8 | 49.4 |
+| 15:00 | USD | Moderate | US Leading Index (MoM) (Nov) |  | -0.1% | -0.3% |
+| 18:00 | USD | Moderate | U.S. Baker Hughes Oil Rig Count |  | 471 | 472 |
+| 18:00 | USD | Moderate | U.S. Baker Hughes Total Rig Count |  |  | 608 |
+| 20:30 | GBP | Moderate | CFTC GBP speculative net positions |  |  | -10.7K |
+| 20:30 | USD | Low | CFTC Aluminium speculative net positions |  |  | -2.4K |
+| 20:30 | USD | Low | CFTC Copper speculative net positions |  |  | 11.8K |
+| 20:30 | USD | Low | CFTC Corn speculative net positions |  |  | -3.9K |
+| 20:30 | USD | Moderate | CFTC Crude Oil speculative net positions |  |  | 41.9K |
+| 20:30 | USD | Moderate | CFTC Gold speculative net positions |  |  | 160.3K |
+| 20:30 | USD | Moderate | CFTC Nasdaq 100 speculative net positions |  |  | 27.9K |
+| 20:30 | USD | Low | CFTC Natural Gas speculative net positions |  |  | -254.5K |
+| 20:30 | USD | Moderate | CFTC S&P 500 speculative net positions |  |  | -68.5K |
+| 20:30 | USD | Low | CFTC Silver speculative net positions |  |  | 12.6K |
+| 20:30 | USD | Low | CFTC Soybeans speculative net positions |  |  | 154.0K |
+| 20:30 | USD | Low | CFTC Wheat speculative net positions |  |  | -60.8K |
+| 20:30 | CAD | Low | CFTC CAD speculative net positions |  |  | -105.0K |
+| 20:30 | MXN | Low | CFTC MXN speculative net positions |  |  | 21.1K |
+| 20:30 | CHF | Low | CFTC CHF speculative net positions |  |  | -20.5K |
+| 20:30 | AUD | Moderate | CFTC AUD speculative net positions |  |  | -95.8K |
+| 20:30 | BRL | Moderate | CFTC BRL speculative net positions |  |  | 16.5K |
+| 20:30 | JPY | Moderate | CFTC JPY speculative net positions |  |  | 40.6K |
+| 20:30 | NZD | Low | CFTC NZD speculative net positions |  |  | -52.1K |
+| 20:30 | EUR | Moderate | CFTC EUR speculative net positions |  |  | -82.5K |
 | 21:45 | NZD | Moderate | Current Account (YoY) (Q4) |  |  | -17.07B |
 | 21:45 | NZD | Moderate | Current Account (QoQ) (Q4) |  | -9.30B | -9.33B |
 | 21:45 | NZD | Low | Current Account % of GDP (Q4) |  |  | -3.70% |
-| 21:45 | NZD | Low | Exports (Nov) | 7.36B |  | 6.87B |
-| 21:45 | NZD | Low | FPI (MoM) (Nov) | 0.5% |  | -0.4% |
-| 21:45 | NZD | Low | Imports (Nov) | 8.70B |  | 9.71B |
-| 21:45 | NZD | Low | Trade Balance (YoY) (Nov) | -8,560M |  | -7,540M |
-| 21:45 | NZD | Low | Trade Balance (MoM) (Nov) | -1,341M | -1,630M | -2,840M |
-| 23:30 | JPY | Low | CPI, n.s.a (MoM) (Nov) |  |  | 0.8% |
-| 23:30 | JPY | Moderate | National Core CPI (YoY) (Nov) |  | 2.6% | 2.2% |
-| 23:30 | JPY | Low | National CPI (YoY) (Nov) |  |  | 2.3% |
-| 23:30 | JPY | Moderate | National CPI (MoM) (Nov) |  |  | 0.5% |

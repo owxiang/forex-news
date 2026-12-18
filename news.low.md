@@ -1,53 +1,39 @@
-## 17 December 2026 - Low Impact Forex News
+## 18 December 2026 - Low Impact Forex News
 
 | Time (GMT) | Currency | Event | Actual | Forecast | Previous |
 |------|----------|-------|--------|----------|----------|
-| 00:00 | AUD | MI Inflation Expectations (Dec) | 4.8% |  | 5.3% |
-| 00:30 | AUD | Participation Rate (Nov) | 66.5% | 66.7% | 66.5% |
-| 00:30 | AUD | Reserve Assets Total (Nov) | 117.4B |  | 117.4B |
-| 00:30 | SGD | Non-Oil Exports (YoY) (Nov) | 28.30% | 51.10% | 79.80% |
-| 00:30 | SGD | Non-Oil Exports (MoM) (Nov) | -25.40% |  | 14.20% |
-| 00:30 | SGD | Trade Balance (Nov) | 8.726B | 18.000B | 19.325B |
-| 07:00 | CHF | Trade Balance (Nov) | 3.098B |  | 4.001B |
-| 07:45 | EUR | French Business Survey (Dec) | 105 | 104 | 104 |
-| 08:00 | CHF | SECO Economic Forecasts |  |  |  |
-| 08:30 | HKD | Unemployment Rate (Nov) | 3.8% |  | 3.8% |
-| 09:30 | ZAR | PPI (MoM) (Nov) | -0.2% |  | 1.7% |
-| 09:30 | ZAR | PPI (YoY) (Nov) | 7.9% | 8.2% | 8.1% |
-| 10:00 | EUR | Core CPI (MoM) (Nov) | -0.7% | -0.7% | 0.3% |
-| 10:00 | EUR | CPI ex Tobacco (MoM) (Nov) | -0.7% |  | 0.5% |
-| 10:00 | EUR | CPI ex Tobacco (YoY) (Nov) | 3.6% |  | 4.0% |
-| 10:00 | EUR | CPI, n.s.a (Nov) | 104.12 | 104.15 | 104.80 |
-| 10:00 | EUR | HICP ex Energy & Food (YoY) (Nov) | 2.1% | 2.1% | 2.2% |
-| 10:00 | EUR | HICP ex Energy and Food (MoM) (Nov) | -0.6% | -0.6% | 0.3% |
-| 10:00 | EUR | Labor Cost Index (YoY) (Q3) | 3.50% |  | 3.10% |
-| 11:00 | BRL | BCB Inflation Report |  |  |  |
-| 12:00 | MXN | Retail Sales (MoM) (Oct) | 0.2% | 0.2% | -0.3% |
-| 12:00 | MXN | Retail Sales (YoY) (Oct) | 2.2% | 2.1% | 2.2% |
-| 12:00 | BRL | BCB National Monetary Council Meeting |  |  |  |
-| 13:30 | USD | Building Permits (MoM) (Nov) | -8.2% |  | -7.2% |
-| 13:30 | USD | Import Price Index (YoY) (Nov) | 9.7% |  | 8.0% |
-| 13:30 | USD | Jobless Claims 4-Week Avg. | 187.00K |  | 192.25K |
-| 13:30 | USD | Philly Fed Business Conditions (Dec) | 26.4 |  | 33.6 |
-| 13:30 | USD | Philly Fed CAPEX Index (Dec) | 35.10 |  | 18.90 |
-| 13:30 | USD | Philly Fed New Orders (Dec) | 21.5 |  | -0.4 |
-| 13:30 | USD | Philly Fed Prices Paid (Dec) | 51.30 |  | 58.20 |
-| 13:30 | CAD | Foreign Securities Purchases by Canadians (Oct) | -16.860B |  | 13.480B |
-| 13:30 | CAD | IPPI (YoY) (Nov) | 8.6% |  | 12.7% |
-| 13:30 | CAD | IPPI (MoM) (Nov) | -2.9% | -0.1% | 0.4% |
-| 13:30 | CAD | RMPI (YoY) (Nov) | 14.6% |  | 24.0% |
-| 15:00 | USD | Pending Home Sales Index (Nov) | 62.7 |  | 63.1 |
-| 15:30 | USD | Natural Gas Storage | -55B | -43B | -23B |
-| 16:00 | USD | KC Fed Composite Index (Dec) | 14 |  | 18 |
-| 16:00 | USD | KC Fed Manufacturing Index (Dec) | 20 |  | 23 |
-| 16:30 | USD | 4-Week Bill Auction | 4.135% |  | 4.105% |
-| 16:30 | USD | 8-Week Bill Auction | 4.245% |  | 4.200% |
-| 21:30 | USD | Reserve Balances with Federal Reserve Banks | 2.919T |  | 3.042T |
+| 00:00 | NZD | ANZ Business Confidence (Dec) | 54.3 |  | 57.0 |
+| 00:00 | NZD | NBNZ Own Activity (Dec) | 45.7% |  | 49.6% |
+| 00:01 | GBP | GfK Consumer Confidence (Dec) | -22 | -21 | -22 |
+| 07:00 | EUR | German PPI (YoY) (Nov) |  | 8.1% | 8.1% |
+| 07:00 | NOK | Unemployment Rate n.s.a. (Dec) |  |  | 2.00% |
+| 07:45 | EUR | French PPI (MoM) (Nov) |  |  | 1.3% |
+| 07:45 | EUR | PPI (YoY) (Nov) |  |  | 8.20% |
+| 09:00 | EUR | Italian Industrial Sales (MoM) (Oct) |  |  | 3.00% |
+| 09:00 | EUR | Italian Industrial Sales (YoY) (Oct) |  |  | 5.60% |
+| 09:00 | EUR | Current Account (Oct) |  | 10.2B | 12.5B |
+| 09:00 | EUR | Current Account n.s.a. (Oct) |  |  | 27.5B |
+| 10:00 | EUR | German Buba Monthly Report |  |  |  |
+| 10:00 | EUR | Construction Output (MoM) (Oct) |  |  | 0.10% |
+| 11:00 | GBP | CBI Distributive Trades Survey |  |  | 9 |
+| 11:00 | GBP | CBI Industrial Trends Orders (Dec) |  | -13 | -12 |
+| 11:30 | INR | FX Reserves, USD |  |  | 698.59B |
+| 11:30 | BRL | Current Account (USD) (Nov) |  | -4.30B | -3.97B |
+| 11:30 | BRL | Foreign direct investment (USD) (Nov) |  | 8.75B | 9.09B |
+| 12:00 | MXN | Aggregate Demand (QoQ) (Q3) |  |  | 1.70% |
+| 12:00 | MXN | Aggregate Demand (YoY) (Q3) |  |  | 5.80% |
+| 12:00 | MXN | Private Spending (QoQ) (Q3) |  |  | 0.90% |
+| 12:00 | MXN | Private Spending (YoY) (Q3) |  |  | 2.10% |
+| 15:00 | USD | Michigan Current Conditions (Dec) |  | 50.8 | 49.4 |
+| 20:30 | USD | CFTC Aluminium speculative net positions |  |  | -2.4K |
+| 20:30 | USD | CFTC Copper speculative net positions |  |  | 11.8K |
+| 20:30 | USD | CFTC Corn speculative net positions |  |  | -3.9K |
+| 20:30 | USD | CFTC Natural Gas speculative net positions |  |  | -254.5K |
+| 20:30 | USD | CFTC Silver speculative net positions |  |  | 12.6K |
+| 20:30 | USD | CFTC Soybeans speculative net positions |  |  | 154.0K |
+| 20:30 | USD | CFTC Wheat speculative net positions |  |  | -60.8K |
+| 20:30 | CAD | CFTC CAD speculative net positions |  |  | -105.0K |
+| 20:30 | MXN | CFTC MXN speculative net positions |  |  | 21.1K |
+| 20:30 | CHF | CFTC CHF speculative net positions |  |  | -20.5K |
+| 20:30 | NZD | CFTC NZD speculative net positions |  |  | -52.1K |
 | 21:45 | NZD | Current Account % of GDP (Q4) |  |  | -3.70% |
-| 21:45 | NZD | Exports (Nov) | 7.36B |  | 6.87B |
-| 21:45 | NZD | FPI (MoM) (Nov) | 0.5% |  | -0.4% |
-| 21:45 | NZD | Imports (Nov) | 8.70B |  | 9.71B |
-| 21:45 | NZD | Trade Balance (YoY) (Nov) | -8,560M |  | -7,540M |
-| 21:45 | NZD | Trade Balance (MoM) (Nov) | -1,341M | -1,630M | -2,840M |
-| 23:30 | JPY | CPI, n.s.a (MoM) (Nov) |  |  | 0.8% |
-| 23:30 | JPY | National CPI (YoY) (Nov) |  |  | 2.3% |
