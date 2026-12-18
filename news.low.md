@@ -15,16 +15,16 @@
 | 09:00 | EUR | Current Account n.s.a. (Oct) | 8.5B |  | 27.5B |
 | 10:00 | EUR | German Buba Monthly Report |  |  |  |
 | 10:00 | EUR | Construction Output (MoM) (Oct) | -0.39% |  | 0.59% |
-| 11:00 | GBP | CBI Distributive Trades Survey |  |  | 9 |
 | 11:00 | GBP | CBI Industrial Trends Orders (Dec) | -15 | -13 | -12 |
-| 29 min | INR | FX Reserves, USD |  |  | 698.59B |
-| 29 min | BRL | Current Account (USD) (Nov) |  | -4.30B | -3.97B |
-| 29 min | BRL | Foreign direct investment (USD) (Nov) |  | 8.75B | 9.09B |
-| 59 min | MXN | Aggregate Demand (QoQ) (Q3) |  |  | 1.70% |
-| 59 min | MXN | Aggregate Demand (YoY) (Q3) |  |  | 5.80% |
-| 59 min | MXN | Private Spending (QoQ) (Q3) |  |  | 0.90% |
-| 59 min | MXN | Private Spending (YoY) (Q3) |  |  | 2.10% |
-| 15:00 | USD | Michigan Current Conditions (Dec) |  | 50.8 | 49.4 |
+| 11:30 | INR | FX Reserves, USD | 702.04B |  | 698.59B |
+| 11:30 | BRL | Current Account (USD) (Nov) | -4.38B | -4.30B | -3.97B |
+| 11:30 | BRL | Foreign direct investment (USD) (Nov) | 11.27B | 8.75B | 9.09B |
+| 12:00 | MXN | Aggregate Demand (QoQ) (Q3) | 3.70% |  | 1.70% |
+| 12:00 | MXN | Aggregate Demand (YoY) (Q3) | 9.60% |  | 5.80% |
+| 12:00 | MXN | Private Spending (QoQ) (Q3) | 0.60% |  | 0.90% |
+| 12:00 | MXN | Private Spending (YoY) (Q3) | 2.10% |  | 2.10% |
+| 12:00 | BRL | Federal Tax Revenue (Nov) | 253.92B |  | 293.98B |
+| 15:00 | USD | Michigan Current Conditions (Dec) | 52.9 | 50.8 | 49.4 |
 | 20:30 | USD | CFTC Aluminium speculative net positions |  |  | -2.4K |
 | 20:30 | USD | CFTC Copper speculative net positions |  |  | 11.8K |
 | 20:30 | USD | CFTC Corn speculative net positions |  |  | -3.9K |

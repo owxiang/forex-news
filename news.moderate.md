@@ -11,16 +11,15 @@
 | 07:00 | EUR | German PPI (MoM) (Nov) | 0.4% | -0.1% | 1.4% |
 | 07:00 | EUR | GfK German Consumer Climate (Jan) | -31.2 | -29.7 | -30.1 |
 | 10:00 | EUR | Euro Summit |  |  |  |
-| 29 min | INR | RBI MPC Meeting Minutes |  |  |  |
-| 13:30 | USD | Current Account (Q3) |  | -328.0B | -246.0B |
-| 13:30 | CAD | Core Retail Sales (MoM) (Oct) |  | -1.1% | 1.0% |
-| 13:30 | CAD | Retail Sales (MoM) (Oct) |  | -1.4% | 0.8% |
-| 13:30 | CAD | Retail Sales (MoM) (Oct) |  |  | 0.8% |
-| 15:00 | USD | Michigan 1-Year Inflation Expectations (Dec) |  | 3.5% | 3.7% |
-| 15:00 | USD | Michigan 5-Year Inflation Expectations (Dec) |  | 3.2% | 3.3% |
-| 15:00 | USD | Michigan Consumer Expectations (Dec) |  | 58.8 | 58.8 |
-| 15:00 | USD | Michigan Consumer Sentiment (Dec) |  | 55.7 | 51.5 |
-| 15:00 | USD | US Leading Index (MoM) (Nov) |  | -0.1% | -0.3% |
+| 11:30 | INR | RBI MPC Meeting Minutes |  |  |  |
+| 13:30 | USD | Current Account (Q3) | -361.4B | -328.0B | -260.0B |
+| 13:30 | CAD | Core Retail Sales (MoM) (Oct) | -0.4% | -1.1% | 0.9% |
+| 13:30 | CAD | Retail Sales (MoM) (Oct) | -1.0% | -1.4% | 0.7% |
+| 15:00 | USD | Michigan 1-Year Inflation Expectations (Dec) | 3.5% | 3.5% | 3.7% |
+| 15:00 | USD | Michigan 5-Year Inflation Expectations (Dec) | 3.2% | 3.2% | 3.3% |
+| 15:00 | USD | Michigan Consumer Expectations (Dec) | 58.7 | 58.8 | 58.8 |
+| 15:00 | USD | Michigan Consumer Sentiment (Dec) | 56.4 | 55.7 | 51.5 |
+| 15:00 | USD | US Leading Index (MoM) (Nov) | -0.5% | -0.1% | -0.2% |
 | 18:00 | USD | U.S. Baker Hughes Oil Rig Count |  | 471 | 472 |
 | 18:00 | USD | U.S. Baker Hughes Total Rig Count |  |  | 608 |
 | 20:30 | GBP | CFTC GBP speculative net positions |  |  | -10.7K |

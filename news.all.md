@@ -25,26 +25,25 @@
 | 10:00 | EUR | Low | German Buba Monthly Report |  |  |  |
 | 10:00 | EUR | Low | Construction Output (MoM) (Oct) | -0.39% |  | 0.59% |
 | 10:00 | EUR | Moderate | Euro Summit |  |  |  |
-| 11:00 | GBP | Low | CBI Distributive Trades Survey |  |  | 9 |
 | 11:00 | GBP | Low | CBI Industrial Trends Orders (Dec) | -15 | -13 | -12 |
-| 29 min | INR | Low | FX Reserves, USD |  |  | 698.59B |
-| 29 min | INR | Moderate | RBI MPC Meeting Minutes |  |  |  |
-| 29 min | BRL | Low | Current Account (USD) (Nov) |  | -4.30B | -3.97B |
-| 29 min | BRL | Low | Foreign direct investment (USD) (Nov) |  | 8.75B | 9.09B |
-| 59 min | MXN | Low | Aggregate Demand (QoQ) (Q3) |  |  | 1.70% |
-| 59 min | MXN | Low | Aggregate Demand (YoY) (Q3) |  |  | 5.80% |
-| 59 min | MXN | Low | Private Spending (QoQ) (Q3) |  |  | 0.90% |
-| 59 min | MXN | Low | Private Spending (YoY) (Q3) |  |  | 2.10% |
-| 13:30 | USD | Moderate | Current Account (Q3) |  | -328.0B | -246.0B |
-| 13:30 | CAD | Moderate | Core Retail Sales (MoM) (Oct) |  | -1.1% | 1.0% |
-| 13:30 | CAD | Moderate | Retail Sales (MoM) (Oct) |  | -1.4% | 0.8% |
-| 13:30 | CAD | Moderate | Retail Sales (MoM) (Oct) |  |  | 0.8% |
-| 15:00 | USD | Moderate | Michigan 1-Year Inflation Expectations (Dec) |  | 3.5% | 3.7% |
-| 15:00 | USD | Moderate | Michigan 5-Year Inflation Expectations (Dec) |  | 3.2% | 3.3% |
-| 15:00 | USD | Moderate | Michigan Consumer Expectations (Dec) |  | 58.8 | 58.8 |
-| 15:00 | USD | Moderate | Michigan Consumer Sentiment (Dec) |  | 55.7 | 51.5 |
-| 15:00 | USD | Low | Michigan Current Conditions (Dec) |  | 50.8 | 49.4 |
-| 15:00 | USD | Moderate | US Leading Index (MoM) (Nov) |  | -0.1% | -0.3% |
+| 11:30 | INR | Low | FX Reserves, USD | 702.04B |  | 698.59B |
+| 11:30 | INR | Moderate | RBI MPC Meeting Minutes |  |  |  |
+| 11:30 | BRL | Low | Current Account (USD) (Nov) | -4.38B | -4.30B | -3.97B |
+| 11:30 | BRL | Low | Foreign direct investment (USD) (Nov) | 11.27B | 8.75B | 9.09B |
+| 12:00 | MXN | Low | Aggregate Demand (QoQ) (Q3) | 3.70% |  | 1.70% |
+| 12:00 | MXN | Low | Aggregate Demand (YoY) (Q3) | 9.60% |  | 5.80% |
+| 12:00 | MXN | Low | Private Spending (QoQ) (Q3) | 0.60% |  | 0.90% |
+| 12:00 | MXN | Low | Private Spending (YoY) (Q3) | 2.10% |  | 2.10% |
+| 12:00 | BRL | Low | Federal Tax Revenue (Nov) | 253.92B |  | 293.98B |
+| 13:30 | USD | Moderate | Current Account (Q3) | -361.4B | -328.0B | -260.0B |
+| 13:30 | CAD | Moderate | Core Retail Sales (MoM) (Oct) | -0.4% | -1.1% | 0.9% |
+| 13:30 | CAD | Moderate | Retail Sales (MoM) (Oct) | -1.0% | -1.4% | 0.7% |
+| 15:00 | USD | Moderate | Michigan 1-Year Inflation Expectations (Dec) | 3.5% | 3.5% | 3.7% |
+| 15:00 | USD | Moderate | Michigan 5-Year Inflation Expectations (Dec) | 3.2% | 3.2% | 3.3% |
+| 15:00 | USD | Moderate | Michigan Consumer Expectations (Dec) | 58.7 | 58.8 | 58.8 |
+| 15:00 | USD | Moderate | Michigan Consumer Sentiment (Dec) | 56.4 | 55.7 | 51.5 |
+| 15:00 | USD | Low | Michigan Current Conditions (Dec) | 52.9 | 50.8 | 49.4 |
+| 15:00 | USD | Moderate | US Leading Index (MoM) (Nov) | -0.5% | -0.1% | -0.2% |
 | 18:00 | USD | Moderate | U.S. Baker Hughes Oil Rig Count |  | 471 | 472 |
 | 18:00 | USD | Moderate | U.S. Baker Hughes Total Rig Count |  |  | 608 |
 | 20:30 | GBP | Moderate | CFTC GBP speculative net positions |  |  | -10.7K |
