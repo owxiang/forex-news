@@ -4,14 +4,14 @@
 |------|----------|-------|--------|----------|----------|
 | 03:00 | JPY | BoJ Monetary Policy Statement |  |  |  |
 | 06:30 | JPY | BoJ Press Conference |  |  |  |
-| 07:00 | GBP | Core Retail Sales (YoY) (Nov) |  | 2.6% | 2.5% |
-| 07:00 | GBP | Core Retail Sales (MoM) (Nov) |  | -0.5% | 0.9% |
-| 07:00 | GBP | Retail Sales (YoY) (Nov) |  | 2.4% | 2.3% |
-| 07:00 | GBP | Retail Sales (MoM) (Nov) |  | -0.3% | 0.7% |
-| 07:00 | EUR | German PPI (MoM) (Nov) |  | -0.1% | 1.4% |
-| 07:00 | EUR | GfK German Consumer Climate (Jan) |  | -29.7 | -30.2 |
+| 07:00 | GBP | Core Retail Sales (YoY) (Nov) | 2.9% | 2.6% | 2.1% |
+| 07:00 | GBP | Core Retail Sales (MoM) (Nov) | 0.1% | -0.5% | 0.9% |
+| 07:00 | GBP | Retail Sales (YoY) (Nov) | 2.7% | 2.4% | 1.9% |
+| 07:00 | GBP | Retail Sales (MoM) (Nov) | 0.3% | -0.3% | 0.6% |
+| 07:00 | EUR | German PPI (MoM) (Nov) | 0.4% | -0.1% | 1.4% |
+| 07:00 | EUR | GfK German Consumer Climate (Jan) | -31.2 | -29.7 | -30.1 |
 | 10:00 | EUR | Euro Summit |  |  |  |
-| 11:30 | INR | RBI MPC Meeting Minutes |  |  |  |
+| 29 min | INR | RBI MPC Meeting Minutes |  |  |  |
 | 13:30 | USD | Current Account (Q3) |  | -328.0B | -246.0B |
 | 13:30 | CAD | Core Retail Sales (MoM) (Oct) |  | -1.1% | 1.0% |
 | 13:30 | CAD | Retail Sales (MoM) (Oct) |  | -1.4% | 0.8% |
