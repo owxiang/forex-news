@@ -2,10 +2,10 @@
 
 | Time (GMT) | Currency | Importance | Event | Actual | Forecast | Previous |
 |------|----------|------------|-------|--------|----------|----------|
-| 00:30 | AUD | Low | Housing Credit (Nov) |  |  | 0.4% |
-| 00:30 | AUD | Low | Private Sector Credit (MoM) (Nov) |  |  | 0.4% |
-| 01:00 | CNY | Moderate | China Loan Prime Rate 5Y (Dec) |  |  | 3.50% |
-| 01:15 | CNY | Moderate | PBoC Loan Prime Rate |  |  | 3.00% |
+| 00:30 | AUD | Low | Housing Credit (Nov) | 0.4% |  | 0.4% |
+| 00:30 | AUD | Low | Private Sector Credit (MoM) (Nov) | 0.6% |  | 0.5% |
+| 01:00 | CNY | Moderate | China Loan Prime Rate 5Y (Dec) | 3.50% |  | 3.50% |
+| 15 min | CNY | Moderate | PBoC Loan Prime Rate |  |  | 3.00% |
 | 02:00 | NZD | Low | Credit Card Spending (YoY) (Nov) |  |  | 5.0% |
 | 02:30 | SGD | Low | Unemployment Rate (Q3) |  | 2.0% | 2.0% |
 | 08:00 | CHF | Low | M3 Money Supply (Nov) |  |  | 1,248,933.0B |

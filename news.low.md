@@ -2,8 +2,8 @@
 
 | Time (GMT) | Currency | Event | Actual | Forecast | Previous |
 |------|----------|-------|--------|----------|----------|
-| 00:30 | AUD | Housing Credit (Nov) |  |  | 0.4% |
-| 00:30 | AUD | Private Sector Credit (MoM) (Nov) |  |  | 0.4% |
+| 00:30 | AUD | Housing Credit (Nov) | 0.4% |  | 0.4% |
+| 00:30 | AUD | Private Sector Credit (MoM) (Nov) | 0.6% |  | 0.5% |
 | 02:00 | NZD | Credit Card Spending (YoY) (Nov) |  |  | 5.0% |
 | 02:30 | SGD | Unemployment Rate (Q3) |  | 2.0% | 2.0% |
 | 08:00 | CHF | M3 Money Supply (Nov) |  |  | 1,248,933.0B |
