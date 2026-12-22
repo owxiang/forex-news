@@ -1,23 +1,43 @@
-## 21 December 2026 - All Forex News
+## 22 December 2026 - All Forex News
 
 | Time (GMT) | Currency | Importance | Event | Actual | Forecast | Previous |
 |------|----------|------------|-------|--------|----------|----------|
-| 00:30 | AUD | Low | Housing Credit (Nov) | 0.4% |  | 0.4% |
-| 00:30 | AUD | Low | Private Sector Credit (MoM) (Nov) | 0.6% | 0.4% | 0.5% |
-| 01:00 | CNY | Moderate | China Loan Prime Rate 5Y (Dec) | 3.50% | 3.50% | 3.50% |
-| 01:00 | CNY | Moderate | PBoC Loan Prime Rate | 3.00% | 3.00% | 3.00% |
-| 02:00 | NZD | Low | Credit Card Spending (YoY) (Nov) | 1.8% |  | 4.9% |
-| 02:30 | SGD | Low | Unemployment Rate (Q3) | 2.0% | 2.0% | 1.9% |
-| 08:30 | HKD | Low | CPI (MoM) (Nov) | 0.10% |  | 0.60% |
-| 08:30 | HKD | Low | CPI (YoY) (Nov) | 2.20% |  | 2.20% |
-| 09:30 | ZAR | Low | Business Confidence (Nov) | 136.5 |  | 134.3 |
-| 11:00 | GBP | Low | CBI Distributive Trades Survey (Dec) | -16 | 8 | 9 |
-| 11:00 | EUR | Low | German Buba Monthly Report |  |  |  |
-| 11:25 | BRL | Low | BCB Focus Market Readout |  |  |  |
-| 11:30 | INR | Low | Infrastructure Output (YoY) (Nov) | 4.5% |  | 11.6% |
-| 13:30 | USD | Low | Chicago Fed National Activity (Nov) | -0.15 |  | 0.00 |
-| 15:00 | EUR | Low | Consumer Confidence (Dec) | -16.1 | -17.0 | -16.9 |
-| 16:30 | USD | Low | 3-Month Bill Auction | 4.345% | 4.211% | 4.280% |
-| 16:30 | USD | Low | 6-Month Bill Auction | 4.500% |  | 4.435% |
-| 21:00 | KRW | Low | PPI (MoM) (Nov) |  |  | -0.1% |
-| 21:00 | KRW | Low | PPI (YoY) (Nov) |  |  | 7.2% |
+| 00:30 | AUD | Moderate | RBA Meeting Minutes |  |  |  |
+| 05:00 | GBP | Low | Car Registration (YoY) (Nov) |  |  | 5.4% |
+| 05:00 | GBP | Low | Car Registration (MoM) (Nov) |  |  | -56.4% |
+| 05:00 | GBP | Low | CBI Industrial Trends Orders |  |  | -12 |
+| 05:00 | EUR | Low | Italian Car Registration (MoM) (Nov) |  |  | -5.4% |
+| 05:00 | EUR | Low | Italian Car Registration (YoY) (Nov) |  |  | 5.0% |
+| 05:00 | CHF | Low | M3 Money Supply (Nov) |  |  | 1,248.9B |
+| 05:00 | EUR | Low | German Car Registration (YoY) (Nov) |  |  | 1.7% |
+| 05:00 | EUR | Low | German Car Registration (MoM) (Nov) |  |  | -0.9% |
+| 05:00 | EUR | Low | French 12-Month BTF Auction |  |  | 3.256% |
+| 05:00 | EUR | Low | French 3-Month BTF Auction |  |  | 2.945% |
+| 05:00 | EUR | Low | French 6-Month BTF Auction |  |  | 3.088% |
+| 05:00 | EUR | Low | French Car Registration (MoM) (Nov) |  |  | -4.7% |
+| 05:00 | EUR | Low | French Car Registration (YoY) (Nov) |  |  | 7.0% |
+| 07:00 | GBP | Low | Business Investment (YoY) (Q3) |  | 3.0% | 3.0% |
+| 07:00 | GBP | Moderate | Business Investment (QoQ) (Q3) |  | 0.4% | 0.4% |
+| 07:00 | GBP | Moderate | Current Account (Q3) |  |  | -19.9B |
+| 07:00 | GBP | High | GDP (YoY) (Q3) |  | 1.9% | 1.9% |
+| 07:00 | GBP | High | GDP (QoQ) (Q3) |  | 0.7% | 0.7% |
+| 07:00 | GBP | Low | Public Sector Net Borrowing |  |  | 17.00B |
+| 07:00 | GBP | Low | Public Sector Net Cash Requirement (Nov) |  |  | 10.791B |
+| 07:00 | NOK | Low | Unemployment Rate (Nov) |  |  | 4.6% |
+| 07:00 | ZAR | Low | Leading Indicators (Oct) |  |  | 119.30% |
+| 09:00 | EUR | Low | Italian PPI (MoM) (Nov) |  |  | 1.6% |
+| 09:00 | EUR | Low | Italian PPI (YoY) (Nov) |  |  | 16.0% |
+| 09:00 | EUR | Low | Spanish Trade Balance (Oct) |  |  | -7.82B |
+| 11:00 | BRL | Low | FGV Consumer confidence (Dec) |  |  | 83.5 |
+| 13:15 | USD | Moderate | ADP Employment Change Weekly |  |  |  |
+| 13:30 | CAD | Low | Manufacturing Sales (MoM) (Nov) |  |  | 2.0% |
+| 13:30 | CAD | Moderate | New Housing Price Index (MoM) (Nov) |  | -0.1% | -0.2% |
+| 13:55 | USD | Low | Redbook (YoY) |  |  | 9.8% |
+| 15:00 | USD | High | CB Consumer Confidence (Dec) |  |  | 103.3 |
+| 15:00 | USD | Low | Richmond Manufacturing Index (Dec) |  |  | 3 |
+| 15:00 | USD | Low | Richmond Manufacturing Shipments (Dec) |  |  | 2 |
+| 15:00 | USD | Low | Richmond Services Index (Dec) |  |  | -7 |
+| 16:30 | USD | Low | 52-Week Bill Auction |  |  | 4.365% |
+| 18:00 | USD | Low | M2 Money Supply (MoM) (Nov) |  |  | 23.53T |
+| 21:30 | USD | Moderate | API Weekly Crude Oil Stock |  |  | -1.432M |
+| 23:50 | JPY | Moderate | Monetary Policy Meeting Minutes |  |  |  |

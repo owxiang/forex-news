@@ -1,3 +1,7 @@
-## 21 December 2026 - High Impact Forex News
+## 22 December 2026 - High Impact Forex News
 
-There is no high impact news today.
+| Time (GMT) | Currency | Event | Actual | Forecast | Previous |
+|------|----------|-------|--------|----------|----------|
+| 07:00 | GBP | GDP (YoY) (Q3) |  | 1.9% | 1.9% |
+| 07:00 | GBP | GDP (QoQ) (Q3) |  | 0.7% | 0.7% |
+| 15:00 | USD | CB Consumer Confidence (Dec) |  |  | 103.3 |

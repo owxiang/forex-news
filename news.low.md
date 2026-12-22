@@ -1,21 +1,33 @@
-## 21 December 2026 - Low Impact Forex News
+## 22 December 2026 - Low Impact Forex News
 
 | Time (GMT) | Currency | Event | Actual | Forecast | Previous |
 |------|----------|-------|--------|----------|----------|
-| 00:30 | AUD | Housing Credit (Nov) | 0.4% |  | 0.4% |
-| 00:30 | AUD | Private Sector Credit (MoM) (Nov) | 0.6% | 0.4% | 0.5% |
-| 02:00 | NZD | Credit Card Spending (YoY) (Nov) | 1.8% |  | 4.9% |
-| 02:30 | SGD | Unemployment Rate (Q3) | 2.0% | 2.0% | 1.9% |
-| 08:30 | HKD | CPI (MoM) (Nov) | 0.10% |  | 0.60% |
-| 08:30 | HKD | CPI (YoY) (Nov) | 2.20% |  | 2.20% |
-| 09:30 | ZAR | Business Confidence (Nov) | 136.5 |  | 134.3 |
-| 11:00 | GBP | CBI Distributive Trades Survey (Dec) | -16 | 8 | 9 |
-| 11:00 | EUR | German Buba Monthly Report |  |  |  |
-| 11:25 | BRL | BCB Focus Market Readout |  |  |  |
-| 11:30 | INR | Infrastructure Output (YoY) (Nov) | 4.5% |  | 11.6% |
-| 13:30 | USD | Chicago Fed National Activity (Nov) | -0.15 |  | 0.00 |
-| 15:00 | EUR | Consumer Confidence (Dec) | -16.1 | -17.0 | -16.9 |
-| 16:30 | USD | 3-Month Bill Auction | 4.345% | 4.211% | 4.280% |
-| 16:30 | USD | 6-Month Bill Auction | 4.500% |  | 4.435% |
-| 21:00 | KRW | PPI (MoM) (Nov) |  |  | -0.1% |
-| 21:00 | KRW | PPI (YoY) (Nov) |  |  | 7.2% |
+| 05:00 | GBP | Car Registration (YoY) (Nov) |  |  | 5.4% |
+| 05:00 | GBP | Car Registration (MoM) (Nov) |  |  | -56.4% |
+| 05:00 | GBP | CBI Industrial Trends Orders |  |  | -12 |
+| 05:00 | EUR | Italian Car Registration (MoM) (Nov) |  |  | -5.4% |
+| 05:00 | EUR | Italian Car Registration (YoY) (Nov) |  |  | 5.0% |
+| 05:00 | CHF | M3 Money Supply (Nov) |  |  | 1,248.9B |
+| 05:00 | EUR | German Car Registration (YoY) (Nov) |  |  | 1.7% |
+| 05:00 | EUR | German Car Registration (MoM) (Nov) |  |  | -0.9% |
+| 05:00 | EUR | French 12-Month BTF Auction |  |  | 3.256% |
+| 05:00 | EUR | French 3-Month BTF Auction |  |  | 2.945% |
+| 05:00 | EUR | French 6-Month BTF Auction |  |  | 3.088% |
+| 05:00 | EUR | French Car Registration (MoM) (Nov) |  |  | -4.7% |
+| 05:00 | EUR | French Car Registration (YoY) (Nov) |  |  | 7.0% |
+| 07:00 | GBP | Business Investment (YoY) (Q3) |  | 3.0% | 3.0% |
+| 07:00 | GBP | Public Sector Net Borrowing |  |  | 17.00B |
+| 07:00 | GBP | Public Sector Net Cash Requirement (Nov) |  |  | 10.791B |
+| 07:00 | NOK | Unemployment Rate (Nov) |  |  | 4.6% |
+| 07:00 | ZAR | Leading Indicators (Oct) |  |  | 119.30% |
+| 09:00 | EUR | Italian PPI (MoM) (Nov) |  |  | 1.6% |
+| 09:00 | EUR | Italian PPI (YoY) (Nov) |  |  | 16.0% |
+| 09:00 | EUR | Spanish Trade Balance (Oct) |  |  | -7.82B |
+| 11:00 | BRL | FGV Consumer confidence (Dec) |  |  | 83.5 |
+| 13:30 | CAD | Manufacturing Sales (MoM) (Nov) |  |  | 2.0% |
+| 13:55 | USD | Redbook (YoY) |  |  | 9.8% |
+| 15:00 | USD | Richmond Manufacturing Index (Dec) |  |  | 3 |
+| 15:00 | USD | Richmond Manufacturing Shipments (Dec) |  |  | 2 |
+| 15:00 | USD | Richmond Services Index (Dec) |  |  | -7 |
+| 16:30 | USD | 52-Week Bill Auction |  |  | 4.365% |
+| 18:00 | USD | M2 Money Supply (MoM) (Nov) |  |  | 23.53T |

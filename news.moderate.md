@@ -1,6 +1,11 @@
-## 21 December 2026 - Moderate Impact Forex News
+## 22 December 2026 - Moderate Impact Forex News
 
 | Time (GMT) | Currency | Event | Actual | Forecast | Previous |
 |------|----------|-------|--------|----------|----------|
-| 01:00 | CNY | China Loan Prime Rate 5Y (Dec) | 3.50% | 3.50% | 3.50% |
-| 01:00 | CNY | PBoC Loan Prime Rate | 3.00% | 3.00% | 3.00% |
+| 00:30 | AUD | RBA Meeting Minutes |  |  |  |
+| 07:00 | GBP | Business Investment (QoQ) (Q3) |  | 0.4% | 0.4% |
+| 07:00 | GBP | Current Account (Q3) |  |  | -19.9B |
+| 13:15 | USD | ADP Employment Change Weekly |  |  |  |
+| 13:30 | CAD | New Housing Price Index (MoM) (Nov) |  | -0.1% | -0.2% |
+| 21:30 | USD | API Weekly Crude Oil Stock |  |  | -1.432M |
+| 23:50 | JPY | Monetary Policy Meeting Minutes |  |  |  |
