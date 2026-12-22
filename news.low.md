@@ -2,24 +2,21 @@
 
 | Time (GMT) | Currency | Event | Actual | Forecast | Previous |
 |------|----------|-------|--------|----------|----------|
-| 05:00 | GBP | Car Registration (YoY) (Nov) |  |  | 5.4% |
-| 05:00 | GBP | Car Registration (MoM) (Nov) |  |  | -56.4% |
-| 05:00 | GBP | CBI Industrial Trends Orders |  |  | -12 |
-| 05:00 | EUR | Italian Car Registration (MoM) (Nov) |  |  | -5.4% |
-| 05:00 | EUR | Italian Car Registration (YoY) (Nov) |  |  | 5.0% |
-| 05:00 | CHF | M3 Money Supply (Nov) |  |  | 1,248.9B |
-| 05:00 | EUR | German Car Registration (YoY) (Nov) |  |  | 1.7% |
-| 05:00 | EUR | German Car Registration (MoM) (Nov) |  |  | -0.9% |
-| 05:00 | EUR | French 12-Month BTF Auction |  |  | 3.256% |
-| 05:00 | EUR | French 3-Month BTF Auction |  |  | 2.945% |
-| 05:00 | EUR | French 6-Month BTF Auction |  |  | 3.088% |
-| 05:00 | EUR | French Car Registration (MoM) (Nov) |  |  | -4.7% |
-| 05:00 | EUR | French Car Registration (YoY) (Nov) |  |  | 7.0% |
-| 07:00 | GBP | Business Investment (YoY) (Q3) |  | 3.0% | 3.0% |
-| 07:00 | GBP | Public Sector Net Borrowing |  |  | 17.00B |
-| 07:00 | GBP | Public Sector Net Cash Requirement (Nov) |  |  | 10.791B |
-| 07:00 | NOK | Unemployment Rate (Nov) |  |  | 4.6% |
-| 07:00 | ZAR | Leading Indicators (Oct) |  |  | 119.30% |
+| 05:00 | GBP | Car Registration (YoY) (Nov) | 5.6% |  | 5.4% |
+| 05:00 | GBP | Car Registration (MoM) (Nov) | 4.6% |  | -56.4% |
+| 05:00 | EUR | Italian Car Registration (MoM) (Nov) | -1.2% |  | -5.4% |
+| 05:00 | EUR | Italian Car Registration (YoY) (Nov) | 4.9% |  | 5.0% |
+| 05:00 | EUR | German Car Registration (YoY) (Nov) | 4.4% |  | 1.7% |
+| 05:00 | EUR | German Car Registration (MoM) (Nov) | 2.8% |  | -0.9% |
+| 05:00 | EUR | French Car Registration (MoM) (Nov) | 0.6% |  | -4.7% |
+| 05:00 | EUR | French Car Registration (YoY) (Nov) | 13.0% |  | 7.0% |
+| 07:00 | GBP | Business Investment (YoY) (Q3) | 5.5% | 3.0% | 4.9% |
+| 07:00 | GBP | Public Sector Net Borrowing | 8.70B | 10.90B | 16.40B |
+| 07:00 | GBP | Public Sector Net Cash Requirement (Nov) | 18.124B |  | 11.250B |
+| 07:00 | NOK | Unemployment Rate (Nov) | 4.3% |  | 4.6% |
+| 07:00 | ZAR | Leading Indicators (Oct) | 120.00% |  | 120.53% |
+| 34 min | GBP | CBI Industrial Trends Orders |  |  | -12 |
+| 34 min | CHF | M3 Money Supply (Nov) |  |  | 1,248.9B |
 | 09:00 | EUR | Italian PPI (MoM) (Nov) |  |  | 1.6% |
 | 09:00 | EUR | Italian PPI (YoY) (Nov) |  |  | 16.0% |
 | 09:00 | EUR | Spanish Trade Balance (Oct) |  |  | -7.82B |
