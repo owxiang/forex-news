@@ -20,21 +20,19 @@
 | 07:00 | GBP | Low | Public Sector Net Cash Requirement (Nov) | 18.124B |  | 11.250B |
 | 07:00 | NOK | Low | Unemployment Rate (Nov) | 4.3% |  | 4.6% |
 | 07:00 | ZAR | Low | Leading Indicators (Oct) | 120.00% |  | 120.53% |
-| 34 min | GBP | Low | CBI Industrial Trends Orders |  |  | -12 |
-| 34 min | CHF | Low | M3 Money Supply (Nov) |  |  | 1,248.9B |
-| 09:00 | EUR | Low | Italian PPI (MoM) (Nov) |  |  | 1.6% |
-| 09:00 | EUR | Low | Italian PPI (YoY) (Nov) |  |  | 16.0% |
-| 09:00 | EUR | Low | Spanish Trade Balance (Oct) |  |  | -7.82B |
-| 11:00 | BRL | Low | FGV Consumer confidence (Dec) |  |  | 83.5 |
-| 13:15 | USD | Moderate | ADP Employment Change Weekly |  |  |  |
-| 13:30 | CAD | Low | Manufacturing Sales (MoM) (Nov) |  |  | 2.0% |
-| 13:30 | CAD | Moderate | New Housing Price Index (MoM) (Nov) |  | -0.1% | -0.2% |
-| 13:55 | USD | Low | Redbook (YoY) |  |  | 9.8% |
-| 15:00 | USD | High | CB Consumer Confidence (Dec) |  |  | 103.3 |
-| 15:00 | USD | Low | Richmond Manufacturing Index (Dec) |  |  | 3 |
-| 15:00 | USD | Low | Richmond Manufacturing Shipments (Dec) |  |  | 2 |
-| 15:00 | USD | Low | Richmond Services Index (Dec) |  |  | -7 |
-| 16:30 | USD | Low | 52-Week Bill Auction |  |  | 4.365% |
+| 09:00 | EUR | Low | Italian PPI (MoM) (Nov) | 0.3% |  | 1.6% |
+| 09:00 | EUR | Low | Italian PPI (YoY) (Nov) | 15.2% |  | 16.0% |
+| 09:00 | EUR | Low | Spanish Trade Balance (Oct) | -8.03B |  | -7.82B |
+| 11:00 | BRL | Low | FGV Consumer confidence (Dec) | 84.0 |  | 83.5 |
+| 13:15 | USD | Moderate | ADP Employment Change Weekly | 4.75K |  | 2.75K |
+| 13:30 | CAD | Low | Manufacturing Sales (MoM) (Nov) | 0.3% |  | 2.0% |
+| 13:30 | CAD | Moderate | New Housing Price Index (MoM) (Nov) | -0.2% | -0.1% | -0.2% |
+| 13:55 | USD | Low | Redbook (YoY) | 11.6% |  | 9.8% |
+| 15:00 | USD | High | CB Consumer Confidence (Dec) | 92.2 | 101.6 | 102.4 |
+| 15:00 | USD | Low | Richmond Manufacturing Index (Dec) | 4 | 4 | 3 |
+| 15:00 | USD | Low | Richmond Manufacturing Shipments (Dec) | 7 |  | 2 |
+| 15:00 | USD | Low | Richmond Services Index (Dec) | -8 |  | -7 |
+| 48 min | USD | Low | 52-Week Bill Auction |  |  | 4.365% |
 | 18:00 | USD | Low | M2 Money Supply (MoM) (Nov) |  |  | 23.53T |
 | 21:30 | USD | Moderate | API Weekly Crude Oil Stock |  |  | -1.432M |
 | 23:50 | JPY | Moderate | Monetary Policy Meeting Minutes |  |  |  |
