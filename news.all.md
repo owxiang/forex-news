@@ -32,7 +32,8 @@
 | 15:00 | USD | Low | Richmond Manufacturing Index (Dec) | 4 | 4 | 3 |
 | 15:00 | USD | Low | Richmond Manufacturing Shipments (Dec) | 7 |  | 2 |
 | 15:00 | USD | Low | Richmond Services Index (Dec) | -8 |  | -7 |
-| 48 min | USD | Low | 52-Week Bill Auction |  |  | 4.365% |
-| 18:00 | USD | Low | M2 Money Supply (MoM) (Nov) |  |  | 23.53T |
-| 21:30 | USD | Moderate | API Weekly Crude Oil Stock |  |  | -1.432M |
+| 16:30 | USD | Low | 52-Week Bill Auction | 4.515% |  | 4.365% |
+| 18:00 | USD | Moderate | 20-Year Bond Auction | 5.440% |  | 5.459% |
+| 18:00 | USD | Low | M2 Money Supply (MoM) (Nov) | 23.62T |  | 23.53T |
+| 11 min | USD | Moderate | API Weekly Crude Oil Stock |  |  | -1.432M |
 | 23:50 | JPY | Moderate | Monetary Policy Meeting Minutes |  |  |  |

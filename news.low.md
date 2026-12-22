@@ -24,5 +24,5 @@
 | 15:00 | USD | Richmond Manufacturing Index (Dec) | 4 | 4 | 3 |
 | 15:00 | USD | Richmond Manufacturing Shipments (Dec) | 7 |  | 2 |
 | 15:00 | USD | Richmond Services Index (Dec) | -8 |  | -7 |
-| 48 min | USD | 52-Week Bill Auction |  |  | 4.365% |
-| 18:00 | USD | M2 Money Supply (MoM) (Nov) |  |  | 23.53T |
+| 16:30 | USD | 52-Week Bill Auction | 4.515% |  | 4.365% |
+| 18:00 | USD | M2 Money Supply (MoM) (Nov) | 23.62T |  | 23.53T |
