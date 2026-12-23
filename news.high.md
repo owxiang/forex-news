@@ -1,7 +1,11 @@
-## 22 December 2026 - High Impact Forex News
+## 23 December 2026 - High Impact Forex News
 
 | Time (GMT) | Currency | Event | Actual | Forecast | Previous |
 |------|----------|-------|--------|----------|----------|
-| 07:00 | GBP | GDP (YoY) (Q3) | 1.8% | 1.9% | 1.9% |
-| 07:00 | GBP | GDP (QoQ) (Q3) | 0.6% | 0.7% | 0.7% |
-| 15:00 | USD | CB Consumer Confidence (Dec) | 92.2 | 101.6 | 102.4 |
+| 13:30 | USD | Core PCE Price Index (YoY) (Nov) |  |  | 3.3% |
+| 13:30 | USD | Core PCE Price Index (MoM) (Nov) |  |  | 0.3% |
+| 13:30 | USD | Durable Goods Orders (MoM) (Nov) |  |  | 0.2% |
+| 13:30 | USD | GDP (QoQ) (Q3) |  | 4.3% | 4.3% |
+| 13:30 | USD | Initial Jobless Claims |  |  | 181K |
+| 15:00 | USD | New Home Sales (Nov) |  |  | 701K |
+| 15:30 | USD | Crude Oil Inventories |  |  | -2.074M |

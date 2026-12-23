@@ -1,39 +1,83 @@
-## 22 December 2026 - All Forex News
+## 23 December 2026 - All Forex News
 
 | Time (GMT) | Currency | Importance | Event | Actual | Forecast | Previous |
 |------|----------|------------|-------|--------|----------|----------|
-| 00:30 | AUD | Moderate | RBA Meeting Minutes |  |  |  |
-| 05:00 | GBP | Low | Car Registration (YoY) (Nov) | 5.6% |  | 5.4% |
-| 05:00 | GBP | Low | Car Registration (MoM) (Nov) | 4.6% |  | -56.4% |
-| 05:00 | EUR | Low | Italian Car Registration (MoM) (Nov) | -1.2% |  | -5.4% |
-| 05:00 | EUR | Low | Italian Car Registration (YoY) (Nov) | 4.9% |  | 5.0% |
-| 05:00 | EUR | Low | German Car Registration (YoY) (Nov) | 4.4% |  | 1.7% |
-| 05:00 | EUR | Low | German Car Registration (MoM) (Nov) | 2.8% |  | -0.9% |
-| 05:00 | EUR | Low | French Car Registration (MoM) (Nov) | 0.6% |  | -4.7% |
-| 05:00 | EUR | Low | French Car Registration (YoY) (Nov) | 13.0% |  | 7.0% |
-| 07:00 | GBP | Low | Business Investment (YoY) (Q3) | 5.5% | 3.0% | 4.9% |
-| 07:00 | GBP | Moderate | Business Investment (QoQ) (Q3) | 2.4% | 0.4% | 1.4% |
-| 07:00 | GBP | Moderate | Current Account (Q3) | -14.0B | -20.1B | -14.0B |
-| 07:00 | GBP | High | GDP (YoY) (Q3) | 1.8% | 1.9% | 1.9% |
-| 07:00 | GBP | High | GDP (QoQ) (Q3) | 0.6% | 0.7% | 0.7% |
-| 07:00 | GBP | Low | Public Sector Net Borrowing | 8.70B | 10.90B | 16.40B |
-| 07:00 | GBP | Low | Public Sector Net Cash Requirement (Nov) | 18.124B |  | 11.250B |
-| 07:00 | NOK | Low | Unemployment Rate (Nov) | 4.3% |  | 4.6% |
-| 07:00 | ZAR | Low | Leading Indicators (Oct) | 120.00% |  | 120.53% |
-| 09:00 | EUR | Low | Italian PPI (MoM) (Nov) | 0.3% |  | 1.6% |
-| 09:00 | EUR | Low | Italian PPI (YoY) (Nov) | 15.2% |  | 16.0% |
-| 09:00 | EUR | Low | Spanish Trade Balance (Oct) | -8.03B |  | -7.82B |
-| 11:00 | BRL | Low | FGV Consumer confidence (Dec) | 84.0 |  | 83.5 |
-| 13:15 | USD | Moderate | ADP Employment Change Weekly | 4.75K |  | 2.75K |
-| 13:30 | CAD | Low | Manufacturing Sales (MoM) (Nov) | 0.3% |  | 2.0% |
-| 13:30 | CAD | Moderate | New Housing Price Index (MoM) (Nov) | -0.2% | -0.1% | -0.2% |
-| 13:55 | USD | Low | Redbook (YoY) | 11.6% |  | 9.8% |
-| 15:00 | USD | High | CB Consumer Confidence (Dec) | 92.2 | 101.6 | 102.4 |
-| 15:00 | USD | Low | Richmond Manufacturing Index (Dec) | 4 | 4 | 3 |
-| 15:00 | USD | Low | Richmond Manufacturing Shipments (Dec) | 7 |  | 2 |
-| 15:00 | USD | Low | Richmond Services Index (Dec) | -8 |  | -7 |
-| 16:30 | USD | Low | 52-Week Bill Auction | 4.515% |  | 4.365% |
-| 18:00 | USD | Moderate | 20-Year Bond Auction | 5.440% |  | 5.459% |
-| 18:00 | USD | Low | M2 Money Supply (MoM) (Nov) | 23.62T |  | 23.53T |
-| 11 min | USD | Moderate | API Weekly Crude Oil Stock |  |  | -1.432M |
-| 23:50 | JPY | Moderate | Monetary Policy Meeting Minutes |  |  |  |
+| 02:00 | NZD | Low | M3 Money Supply (Nov) |  |  | 461.5B |
+| 59 min | IDR | Low | M2 Money Supply (YoY) (Nov) |  |  | 9.30% |
+| 05:00 | CHF | Low | M3 Money Supply (Nov) |  |  | 1,248.9B |
+| 05:00 | SGD | Moderate | Core CPI (YoY) (Nov) |  |  | 1.50% |
+| 05:00 | SGD | Moderate | CPI (YoY) (Nov) |  |  | 1.9% |
+| 05:00 | SGD | Low | CPI (MoM) (Nov) |  |  | -0.30% |
+| 07:00 | EUR | Low | German Import Price Index (MoM) (Nov) |  |  | 1.8% |
+| 07:00 | EUR | Low | German Import Price Index (YoY) (Nov) |  |  | 12.2% |
+| 07:00 | NOK | Low | Credit Indicator (YoY) (Nov) |  |  | 4.9% |
+| 07:00 | NOK | Low | M3 Money Supply (Nov) |  |  | 3,651.6B |
+| 08:00 | EUR | Moderate | Spanish GDP (QoQ) (Q3) |  | 0.6% | 0.6% |
+| 08:00 | EUR | Low | Spanish GDP (YoY) (Q3) |  | 2.7% | 2.7% |
+| 08:00 | EUR | Low | Spanish PPI (YoY) (Nov) |  |  | 19.9% |
+| 09:00 | EUR | Low | Italian Trade Balance Non-EU (Nov) |  |  | 2.34B |
+| 09:00 | EUR | Low | Spanish Current account (Oct) |  |  | 2.92B |
+| 11:30 | INR | Low | M3 Money Supply |  |  | 16.4% |
+| 12:00 | USD | Low | MBA 30-Year Mortgage Rate |  |  | 7.32% |
+| 12:00 | USD | Low | MBA Mortgage Applications (WoW) |  |  | -0.9% |
+| 12:00 | USD | Low | MBA Purchase Index |  |  | 148.7 |
+| 12:00 | USD | Low | Mortgage Market Index |  |  | 200.9 |
+| 12:00 | USD | Low | Mortgage Refinance Index |  |  | 502.7 |
+| 12:00 | MXN | Low | 1st Half-Month Core CPI (Dec) |  |  | -0.10% |
+| 12:00 | MXN | Low | 1st Half-Month CPI (Dec) |  |  | 0.54% |
+| 12:00 | MXN | Low | Economic Activity (YoY) (Oct) |  |  | 3.00% |
+| 12:00 | MXN | Low | Economic Activity (MoM) (Oct) |  |  | -0.70% |
+| 12:00 | MXN | Low | Trade Balance (Nov) |  |  | 0.298B |
+| 12:00 | MXN | Low | Trade Balance (USD) (Nov) |  |  | 2.068B |
+| 12:00 | BRL | Low | Mid-Month CPI (MoM) (Dec) |  |  | 0.22% |
+| 12:00 | BRL | Low | Mid-Month CPI (YoY) (Dec) |  |  | 4.64% |
+| 13:00 | USD | Moderate | Building Permits (Nov) |  |  | 1.191M |
+| 13:00 | USD | Low | Building Permits (MoM) (Nov) |  |  | -8.2% |
+| 13:30 | USD | Moderate | Continuing Jobless Claims |  |  | 1,683K |
+| 13:30 | USD | Moderate | Core Durable Goods Orders (MoM) (Nov) |  |  | 0.5% |
+| 13:30 | USD | High | Core PCE Price Index (YoY) (Nov) |  |  | 3.3% |
+| 13:30 | USD | High | Core PCE Price Index (MoM) (Nov) |  |  | 0.3% |
+| 13:30 | USD | Moderate | Core PCE Prices (Q3) |  | 2.50% | 2.50% |
+| 13:30 | USD | Low | Corporate Profits (QoQ) (Q3) |  | 3.8% | 3.8% |
+| 13:30 | USD | High | Durable Goods Orders (MoM) (Nov) |  |  | 0.2% |
+| 13:30 | USD | Low | Durables Excluding Defense (MoM) (Nov) |  |  | 0.4% |
+| 13:30 | USD | High | GDP (QoQ) (Q3) |  | 4.3% | 4.3% |
+| 13:30 | USD | Moderate | GDP Price Index (QoQ) (Q3) |  | 1.8% | 1.8% |
+| 13:30 | USD | Low | GDP Sales (Q3) |  | 2.6% | 2.6% |
+| 13:30 | USD | Low | Goods Orders Non Defense Ex Air (MoM) (Nov) |  |  | 1.2% |
+| 13:30 | USD | High | Initial Jobless Claims |  |  | 181K |
+| 13:30 | USD | Low | Jobless Claims 4-Week Avg. |  |  | 187.00K |
+| 13:30 | USD | Moderate | PCE price index (MoM) (Nov) |  |  | 0.3% |
+| 13:30 | USD | Moderate | PCE Price index (YoY) (Nov) |  |  | 3.8% |
+| 13:30 | USD | Low | PCE Prices (Q3) |  | 2.1% | 2.1% |
+| 13:30 | USD | Low | Personal Income (MoM) (Nov) |  |  | 0.7% |
+| 13:30 | USD | Moderate | Personal Spending (MoM) (Nov) |  |  | 0.3% |
+| 13:30 | USD | Low | Real Consumer Spending (Q3) |  | 4.2% | 4.2% |
+| 13:30 | USD | Low | Real Personal Consumption (MoM) (Nov) |  |  | 0.0% |
+| 13:30 | CAD | Low | Average Weekly Earnings (YoY) (Oct) |  |  | 3.29% |
+| 13:30 | CAD | Moderate | GDP (MoM) (Oct) |  | 0.2% | -0.3% |
+| 13:30 | CAD | Moderate | GDP (MoM) (Oct) |  |  | -0.3% |
+| 15:00 | USD | Low | Dallas Fed PCE (Nov) |  |  | 2.80% |
+| 15:00 | USD | Moderate | New Home Sales (MoM) (Nov) |  |  | 14.2% |
+| 15:00 | USD | High | New Home Sales (Nov) |  |  | 701K |
+| 15:30 | USD | Low | Crude Oil Imports |  |  | -1.690M |
+| 15:30 | USD | High | Crude Oil Inventories |  |  | -2.074M |
+| 15:30 | USD | Moderate | Cushing Crude Oil Inventories |  |  | -0.257M |
+| 15:30 | USD | Low | Distillate Fuel Production |  |  | 0.024M |
+| 15:30 | USD | Low | EIA Refinery Crude Runs (WoW) |  |  | -0.272M |
+| 15:30 | USD | Low | EIA Weekly Distillates Stocks |  |  | 0.637M |
+| 15:30 | USD | Low | EIA Weekly Refinery Utilization Rates (WoW) |  |  | -0.8% |
+| 15:30 | USD | Low | Gasoline Inventories |  |  | 3.109M |
+| 15:30 | USD | Low | Gasoline Production |  |  | -0.022M |
+| 15:30 | USD | Low | Heating Oil Stockpiles |  |  | 0.159M |
+| 16:30 | USD | Moderate | Atlanta Fed GDPNow (Q4) |  |  |  |
+| 17:00 | USD | Low | Natural Gas Storage |  |  | -55B |
+| 17:30 | BRL | Low | Foreign Exchange Flows |  |  | -1.515B |
+| 18:00 | USD | Moderate | 5-Year TIPS Auction |  |  | 2.367% |
+| 18:00 | USD | Moderate | U.S. Baker Hughes Oil Rig Count |  |  |  |
+| 18:00 | USD | Moderate | U.S. Baker Hughes Total Rig Count |  |  |  |
+| 19:30 | CAD | Low | BOC Summary of Deliberations |  |  |  |
+| 21:00 | KRW | Low | Consumer Confidence (Dec) |  |  | 103.1 |
+| 23:50 | JPY | Low | Corporate Services Price Index (CSPI) (YoY) (Nov) |  |  | 4.2% |
+| 23:50 | JPY | Low | Foreign Bonds Buying |  |  | 611.5B |
+| 23:50 | JPY | Low | Foreign Investments in Japanese Stocks |  |  | -547.1B |
