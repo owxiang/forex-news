@@ -2,21 +2,20 @@
 
 | Time (GMT) | Currency | Importance | Event | Actual | Forecast | Previous |
 |------|----------|------------|-------|--------|----------|----------|
-| 02:00 | NZD | Low | M3 Money Supply (Nov) |  |  | 461.5B |
-| 59 min | IDR | Low | M2 Money Supply (YoY) (Nov) |  |  | 9.30% |
-| 05:00 | CHF | Low | M3 Money Supply (Nov) |  |  | 1,248.9B |
-| 05:00 | SGD | Moderate | Core CPI (YoY) (Nov) |  |  | 1.50% |
-| 05:00 | SGD | Moderate | CPI (YoY) (Nov) |  |  | 1.9% |
-| 05:00 | SGD | Low | CPI (MoM) (Nov) |  |  | -0.30% |
-| 07:00 | EUR | Low | German Import Price Index (MoM) (Nov) |  |  | 1.8% |
-| 07:00 | EUR | Low | German Import Price Index (YoY) (Nov) |  |  | 12.2% |
-| 07:00 | NOK | Low | Credit Indicator (YoY) (Nov) |  |  | 4.9% |
-| 07:00 | NOK | Low | M3 Money Supply (Nov) |  |  | 3,651.6B |
-| 08:00 | EUR | Moderate | Spanish GDP (QoQ) (Q3) |  | 0.6% | 0.6% |
-| 08:00 | EUR | Low | Spanish GDP (YoY) (Q3) |  | 2.7% | 2.7% |
-| 08:00 | EUR | Low | Spanish PPI (YoY) (Nov) |  |  | 19.9% |
-| 09:00 | EUR | Low | Italian Trade Balance Non-EU (Nov) |  |  | 2.34B |
-| 09:00 | EUR | Low | Spanish Current account (Oct) |  |  | 2.92B |
+| 02:00 | NZD | Low | M3 Money Supply (Nov) | 467.7B |  | 461.5B |
+| 03:00 | IDR | Low | M2 Money Supply (YoY) (Nov) | 8.50% |  | 9.30% |
+| 05:00 | SGD | Moderate | Core CPI (YoY) (Nov) | 1.90% |  | 1.50% |
+| 05:00 | SGD | Moderate | CPI (YoY) (Nov) | 2.3% |  | 1.9% |
+| 05:00 | SGD | Low | CPI (MoM) (Nov) | 0.70% |  | -0.30% |
+| 07:00 | EUR | Low | German Import Price Index (MoM) (Nov) | -0.3% |  | 1.8% |
+| 07:00 | EUR | Low | German Import Price Index (YoY) (Nov) | 11.3% |  | 12.2% |
+| 07:00 | NOK | Low | Credit Indicator (YoY) (Nov) | 5.1% |  | 4.9% |
+| 07:00 | NOK | Low | M3 Money Supply (Nov) | 3,690.6B |  | 3,651.7B |
+| 08:00 | EUR | Moderate | Spanish GDP (QoQ) (Q3) | 0.7% | 0.6% | 0.6% |
+| 08:00 | EUR | Low | Spanish GDP (YoY) (Q3) | 2.7% | 2.7% | 2.7% |
+| 08:00 | EUR | Low | Spanish PPI (YoY) (Nov) | 19.6% |  | 20.1% |
+| 18 min | EUR | Low | Italian Trade Balance Non-EU (Nov) |  |  | 2.34B |
+| 18 min | EUR | Low | Spanish Current account (Oct) |  |  | 2.92B |
 | 11:30 | INR | Low | M3 Money Supply |  |  | 16.4% |
 | 12:00 | USD | Low | MBA 30-Year Mortgage Rate |  |  | 7.32% |
 | 12:00 | USD | Low | MBA Mortgage Applications (WoW) |  |  | -0.9% |
@@ -29,6 +28,7 @@
 | 12:00 | MXN | Low | Economic Activity (MoM) (Oct) |  |  | -0.70% |
 | 12:00 | MXN | Low | Trade Balance (Nov) |  |  | 0.298B |
 | 12:00 | MXN | Low | Trade Balance (USD) (Nov) |  |  | 2.068B |
+| 12:00 | CHF | Low | M3 Money Supply (Nov) |  |  | 1,248.9B |
 | 12:00 | BRL | Low | Mid-Month CPI (MoM) (Dec) |  |  | 0.22% |
 | 12:00 | BRL | Low | Mid-Month CPI (YoY) (Dec) |  |  | 4.64% |
 | 13:00 | USD | Moderate | Building Permits (Nov) |  |  | 1.191M |

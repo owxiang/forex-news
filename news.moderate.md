@@ -2,9 +2,9 @@
 
 | Time (GMT) | Currency | Event | Actual | Forecast | Previous |
 |------|----------|-------|--------|----------|----------|
-| 05:00 | SGD | Core CPI (YoY) (Nov) |  |  | 1.50% |
-| 05:00 | SGD | CPI (YoY) (Nov) |  |  | 1.9% |
-| 08:00 | EUR | Spanish GDP (QoQ) (Q3) |  | 0.6% | 0.6% |
+| 05:00 | SGD | Core CPI (YoY) (Nov) | 1.90% |  | 1.50% |
+| 05:00 | SGD | CPI (YoY) (Nov) | 2.3% |  | 1.9% |
+| 08:00 | EUR | Spanish GDP (QoQ) (Q3) | 0.7% | 0.6% | 0.6% |
 | 13:00 | USD | Building Permits (Nov) |  |  | 1.191M |
 | 13:30 | USD | Continuing Jobless Claims |  |  | 1,683K |
 | 13:30 | USD | Core Durable Goods Orders (MoM) (Nov) |  |  | 0.5% |
