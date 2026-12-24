@@ -2,10 +2,10 @@
 
 | Time (GMT) | Currency | Importance | Event | Actual | Forecast | Previous |
 |------|----------|------------|-------|--------|----------|----------|
-| 03:35 | JPY | Low | 2-Year JGB Auction |  |  | 1.820% |
-| 05:00 | JPY | Low | Coincident Indicator (MoM) (Oct) |  | 0.4% | 0.7% |
-| 05:00 | JPY | Low | Leading Index (MoM) (Oct) |  | 0.4% | -1.5% |
-| 05:00 | JPY | Low | Leading Index (Oct) |  | 117.3 | 116.5 |
+| 03:35 | JPY | Low | 2-Year JGB Auction | 1.897% |  | 1.820% |
+| 05:00 | JPY | Low | Coincident Indicator (MoM) (Oct) | 0.0% | 0.4% | 0.7% |
+| 05:00 | JPY | Low | Leading Index (MoM) (Oct) | 0.2% | 0.4% | -1.5% |
+| 05:00 | JPY | Low | Leading Index (Oct) | 117.1 | 117.3 | 116.9 |
 | 12:00 | MXN | Low | Unemployment Rate (Nov) |  |  | 3.00% |
 | 12:00 | MXN | Low | Unemployment Rate n.s.a. (Nov) |  |  | 3.00% |
 | 16:00 | CAD | Low | Budget Balance (YoY) (Oct) |  |  | -10.50B |
