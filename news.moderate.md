@@ -3,4 +3,4 @@
 | Time (GMT) | Currency | Event | Actual | Forecast | Previous |
 |------|----------|-------|--------|----------|----------|
 | 13:30 | CAD | Wholesale Sales (MoM) (Nov) | 1.3% |  | -0.8% |
-| 23:30 | JPY | Tokyo Core CPI (YoY) (Dec) |  | 3.2% | 2.9% |
+| 52 min | JPY | Tokyo Core CPI (YoY) (Dec) |  | 3.2% | 2.9% |

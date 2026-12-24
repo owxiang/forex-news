@@ -14,9 +14,9 @@
 | 15:00 | USD | Low | 8-Week Bill Auction | 4.295% |  | 4.245% |
 | 16:00 | CAD | Low | Budget Balance (YoY) (Oct) | -10.97B |  | -10.50B |
 | 16:00 | CAD | Low | Budget Balance (Oct) | -0.47B |  | -5.14B |
-| 23:30 | JPY | Low | CPI Tokyo Ex Food & Energy (YoY) (Dec) |  |  | 2.3% |
-| 23:30 | JPY | Low | CPI Tokyo Ex Food and Energy (MoM) (Dec) |  |  | 0.0% |
-| 23:30 | JPY | Low | Jobs/applications ratio (Nov) |  |  | 1.19 |
-| 23:30 | JPY | Moderate | Tokyo Core CPI (YoY) (Dec) |  | 3.2% | 2.9% |
-| 23:30 | JPY | Low | Tokyo CPI (YoY) (Dec) |  |  | 2.8% |
-| 23:30 | JPY | Low | Unemployment Rate (Nov) |  | 2.4% | 2.4% |
+| 52 min | JPY | Low | CPI Tokyo Ex Food & Energy (YoY) (Dec) |  |  | 2.3% |
+| 52 min | JPY | Low | CPI Tokyo Ex Food and Energy (MoM) (Dec) |  |  | 0.0% |
+| 52 min | JPY | Low | Jobs/applications ratio (Nov) |  |  | 1.19 |
+| 52 min | JPY | Moderate | Tokyo Core CPI (YoY) (Dec) |  | 3.2% | 2.9% |
+| 52 min | JPY | Low | Tokyo CPI (YoY) (Dec) |  |  | 2.8% |
+| 52 min | JPY | Low | Unemployment Rate (Nov) |  | 2.4% | 2.4% |
