@@ -1,3 +1,5 @@
-## 25 December 2026 - Moderate Impact Forex News
+## 27 December 2026 - Moderate Impact Forex News
 
-There is no moderate impact news today.
+| Time (GMT) | Currency | Event | Actual | Forecast | Previous |
+|------|----------|-------|--------|----------|----------|
+| 23:50 | JPY | Industrial Production (MoM) (Nov) |  | 1.3% | -1.4% |

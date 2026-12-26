@@ -1,3 +1,3 @@
-## 25 December 2026 - High Impact Forex News
+## 27 December 2026 - High Impact Forex News
 
 There is no high impact news today.
