@@ -1,4 +1,4 @@
-## 27 December 2026 - Low Impact Forex News
+## None - Low Impact Forex News
 
 | Time (GMT) | Currency | Event | Actual | Forecast | Previous |
 |------|----------|-------|--------|----------|----------|
@@ -9,4 +9,3 @@
 | 23:50 | JPY | Large Retailers' Sales (MoM) |  |  | 1.8% |
 | 23:50 | JPY | Large Scale Retail Sales (YoY) (Nov) |  |  | 2.0% |
 | 23:50 | JPY | Retail Sales (YoY) (Nov) |  | 2.7% | 3.6% |
-| 23:50 | JPY | Retail Sales (YoY) |  | 2.7% | 3.6% |
