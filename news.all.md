@@ -1,4 +1,4 @@
-## None - All Forex News
+## 27 December 2026 - All Forex News
 
 | Time (GMT) | Currency | Importance | Event | Actual | Forecast | Previous |
 |------|----------|------------|-------|--------|----------|----------|
@@ -9,4 +9,4 @@
 | 23:50 | JPY | Low | Industrial Production forecast 2m ahead (MoM) (Jan) |  |  | -1.1% |
 | 23:50 | JPY | Low | Large Retailers' Sales (MoM) |  |  | 1.8% |
 | 23:50 | JPY | Low | Large Scale Retail Sales (YoY) (Nov) |  |  | 2.0% |
-| 23:50 | JPY | Low | Retail Sales (YoY) (Nov) |  | 2.7% | 3.6% |
+| 23:50 | JPY | Low | Retail Sales (YoY) (Nov) |  | 2.7% | 3.7% |
