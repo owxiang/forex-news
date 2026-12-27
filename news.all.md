@@ -2,7 +2,7 @@
 
 | Time (GMT) | Currency | Importance | Event | Actual | Forecast | Previous |
 |------|----------|------------|-------|--------|----------|----------|
-| 01:30 | CNY | Low | Chinese Industrial profit YTD (Nov) |  |  | 16.0% |
+| 01:30 | CNY | Low | Chinese Industrial profit YTD (Nov) | 14.8% |  | 16.0% |
 | 23:50 | JPY | Low | BoJ Summary of Opinions |  |  |  |
 | 23:50 | JPY | Moderate | Industrial Production (MoM) (Nov) |  | 1.3% | -1.4% |
 | 23:50 | JPY | Low | Industrial Production forecast 1m ahead (MoM) (Dec) |  |  | 3.9% |
