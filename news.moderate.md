@@ -2,8 +2,8 @@
 
 | Time (GMT) | Currency | Event | Actual | Forecast | Previous |
 |------|----------|-------|--------|----------|----------|
-| 13:30 | USD | Goods Trade Balance (Nov) |  | -145.70B | -149.68B |
-| 13:30 | USD | Retail Inventories Ex Auto (Nov) |  |  | 0.6% |
+| 13:30 | USD | Goods Trade Balance (Nov) | -162.70B | -145.70B | -149.68B |
+| 13:30 | USD | Retail Inventories Ex Auto (Nov) | -0.3% |  | 0.5% |
 | 20:30 | GBP | CFTC GBP speculative net positions |  |  | -10.1K |
 | 20:30 | USD | CFTC Crude Oil speculative net positions |  |  | 28.8K |
 | 20:30 | USD | CFTC Gold speculative net positions |  |  | 168.6K |
