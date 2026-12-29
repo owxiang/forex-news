@@ -14,9 +14,9 @@
 | 14:00 | USD | Low | S&P/CS HPI Composite - 20 s.a. (MoM) (Oct) | 0.2% |  | 0.1% |
 | 15:30 | USD | Low | Dallas Fed Services Revenues (Dec) | 3.0 |  | 4.5 |
 | 15:30 | USD | Low | Texas Services Sector Outlook (Dec) | -3.5 |  | -2.1 |
-| 18:00 | USD | Moderate | 7-Year Note Auction |  |  | 4.708% |
-| 21:30 | USD | Moderate | API Weekly Crude Oil Stock |  |  | 2.484M |
-| 23:00 | KRW | Low | Industrial Production (MoM) (Nov) |  |  | -3.6% |
-| 23:00 | KRW | Low | Industrial Production (YoY) (Nov) |  |  | 16.1% |
-| 23:00 | KRW | Low | Retail Sales (MoM) (Nov) |  |  | -4.2% |
-| 23:00 | KRW | Low | Service Sector Output (MoM) (Nov) |  |  | -1.6% |
+| 18:00 | USD | Moderate | 7-Year Note Auction | 4.985% |  | 4.708% |
+| 21:30 | USD | Moderate | API Weekly Crude Oil Stock | 8.500M | -2.100M | 2.484M |
+| 22 min | KRW | Low | Industrial Production (MoM) (Nov) |  |  | -3.6% |
+| 22 min | KRW | Low | Industrial Production (YoY) (Nov) |  |  | 16.1% |
+| 22 min | KRW | Low | Retail Sales (MoM) (Nov) |  |  | -4.2% |
+| 22 min | KRW | Low | Service Sector Output (MoM) (Nov) |  |  | -1.6% |

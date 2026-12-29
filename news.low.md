@@ -11,7 +11,7 @@
 | 14:00 | USD | S&P/CS HPI Composite - 20 s.a. (MoM) (Oct) | 0.2% |  | 0.1% |
 | 15:30 | USD | Dallas Fed Services Revenues (Dec) | 3.0 |  | 4.5 |
 | 15:30 | USD | Texas Services Sector Outlook (Dec) | -3.5 |  | -2.1 |
-| 23:00 | KRW | Industrial Production (MoM) (Nov) |  |  | -3.6% |
-| 23:00 | KRW | Industrial Production (YoY) (Nov) |  |  | 16.1% |
-| 23:00 | KRW | Retail Sales (MoM) (Nov) |  |  | -4.2% |
-| 23:00 | KRW | Service Sector Output (MoM) (Nov) |  |  | -1.6% |
+| 22 min | KRW | Industrial Production (MoM) (Nov) |  |  | -3.6% |
+| 22 min | KRW | Industrial Production (YoY) (Nov) |  |  | 16.1% |
+| 22 min | KRW | Retail Sales (MoM) (Nov) |  |  | -4.2% |
+| 22 min | KRW | Service Sector Output (MoM) (Nov) |  |  | -1.6% |
