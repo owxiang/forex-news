@@ -1,9 +1,14 @@
-## 29 December 2026 - Moderate Impact Forex News
+## 30 December 2026 - Moderate Impact Forex News
 
 | Time (GMT) | Currency | Event | Actual | Forecast | Previous |
 |------|----------|-------|--------|----------|----------|
-| 12:00 | BRL | Unemployment Rate (Nov) | 5.0% |  | 5.1% |
-| 14:00 | USD | S&P/CS HPI Composite - 20 n.s.a. (YoY) (Oct) | 2.4% | 2.4% | 2.6% |
-| 14:00 | USD | S&P/CS HPI Composite - 20 n.s.a. (MoM) (Oct) | -0.4% |  | -0.6% |
-| 18:00 | USD | 7-Year Note Auction | 4.985% |  | 4.708% |
-| 21:30 | USD | API Weekly Crude Oil Stock | 8.500M | -2.100M | 2.484M |
+| 07:00 | GBP | Nationwide HPI (MoM) (Dec) |  | -0.1% | -0.2% |
+| 07:00 | GBP | Nationwide HPI (YoY) (Dec) |  | 0.2% | 0.0% |
+| 08:00 | CHF | KOF Leading Indicators (Dec) |  | 105.6 | 106.1 |
+| 08:00 | EUR | Spanish CPI (YoY) (Dec) |  | 3.7% | 4.0% |
+| 08:00 | EUR | Spanish HICP (YoY) (Dec) |  | 3.9% | 4.1% |
+| 11:00 | EUR | France Jobseekers Total (Nov) |  |  | 3,160.4K |
+| 11:30 | BRL | Gross Debt-to-GDP ratio (MoM) (Nov) |  |  | 83.7% |
+| 15:30 | USD | Cushing Crude Oil Inventories |  |  | 1.218M |
+| 18:00 | USD | U.S. Baker Hughes Oil Rig Count |  |  | 477 |
+| 18:00 | USD | U.S. Baker Hughes Total Rig Count |  |  | 614 |
