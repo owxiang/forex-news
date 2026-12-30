@@ -9,6 +9,6 @@
 | 08:00 | EUR | Spanish HICP (YoY) (Dec) | 3.4% | 3.9% | 4.1% |
 | 11:00 | EUR | France Jobseekers Total (Nov) | 3,175.9K |  | 3,160.4K |
 | 11:30 | BRL | Gross Debt-to-GDP ratio (MoM) (Nov) | 83.6% |  | 83.7% |
-| 15:30 | USD | Cushing Crude Oil Inventories |  |  | 1.218M |
-| 18:00 | USD | U.S. Baker Hughes Oil Rig Count |  |  | 477 |
-| 18:00 | USD | U.S. Baker Hughes Total Rig Count |  |  | 614 |
+| 15:30 | USD | Cushing Crude Oil Inventories | -0.039M |  | 1.218M |
+| 18:00 | USD | U.S. Baker Hughes Oil Rig Count | 477 |  | 477 |
+| 18:00 | USD | U.S. Baker Hughes Total Rig Count | 614 |  | 614 |
