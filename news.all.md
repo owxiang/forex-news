@@ -2,13 +2,14 @@
 
 | Time (GMT) | Currency | Importance | Event | Actual | Forecast | Previous |
 |------|----------|------------|-------|--------|----------|----------|
-| 33 min | CNY | Moderate | Chinese Composite PMI (Dec) |  |  | 50.0 |
-| 33 min | CNY | High | Manufacturing PMI (Dec) |  | 49.4 | 49.4 |
-| 33 min | CNY | Moderate | Non-Manufacturing PMI (Dec) |  | 49.7 | 49.7 |
-| 06:00 | ZAR | Low | M3 Money Supply (YoY) (Nov) |  |  | 7.29% |
-| 06:00 | ZAR | Low | Private Sector Credit (Nov) |  |  | 5.58% |
-| 08:00 | CHF | Low | Official Reserves Assets (Nov) |  |  | 878.8B |
-| 08:30 | HKD | Low | M3 Money Supply (Nov) |  |  | 7.4% |
+| 01:30 | CNY | Moderate | Chinese Composite PMI (Dec) | 50.4 |  | 50.0 |
+| 01:30 | CNY | High | Manufacturing PMI (Dec) | 49.5 | 49.4 | 49.4 |
+| 01:30 | CNY | Moderate | Non-Manufacturing PMI (Dec) | 50.0 | 49.7 | 49.7 |
+| 02:00 | SGD | Low | Bank Lending (Nov) | 993.4B |  | 985.6B |
+| 06:00 | ZAR | Low | M3 Money Supply (YoY) (Nov) | 6.67% |  | 7.29% |
+| 06:00 | ZAR | Low | Private Sector Credit (Nov) | 5.28% |  | 5.56% |
+| 9 min | CHF | Low | Official Reserves Assets (Nov) |  |  | 878.8B |
+| 39 min | HKD | Low | M3 Money Supply (Nov) |  |  | 7.4% |
 | 10:00 | INR | Low | Federal Fiscal Deficit (Nov) |  |  | 9,543.70B |
 | 11:30 | INR | Low | RBI Monetary and Credit Information Review |  |  |  |
 | 12:00 | INR | Low | Foreign Debt (USD) (Q3) |  |  | 778.2B |

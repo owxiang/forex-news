@@ -2,6 +2,6 @@
 
 | Time (GMT) | Currency | Event | Actual | Forecast | Previous |
 |------|----------|-------|--------|----------|----------|
-| 33 min | CNY | Chinese Composite PMI (Dec) |  |  | 50.0 |
-| 33 min | CNY | Non-Manufacturing PMI (Dec) |  | 49.7 | 49.7 |
+| 01:30 | CNY | Chinese Composite PMI (Dec) | 50.4 |  | 50.0 |
+| 01:30 | CNY | Non-Manufacturing PMI (Dec) | 50.0 | 49.7 | 49.7 |
 | 13:30 | USD | Continuing Jobless Claims |  |  | 1,652K |

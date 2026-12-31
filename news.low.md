@@ -2,10 +2,11 @@
 
 | Time (GMT) | Currency | Event | Actual | Forecast | Previous |
 |------|----------|-------|--------|----------|----------|
-| 06:00 | ZAR | M3 Money Supply (YoY) (Nov) |  |  | 7.29% |
-| 06:00 | ZAR | Private Sector Credit (Nov) |  |  | 5.58% |
-| 08:00 | CHF | Official Reserves Assets (Nov) |  |  | 878.8B |
-| 08:30 | HKD | M3 Money Supply (Nov) |  |  | 7.4% |
+| 02:00 | SGD | Bank Lending (Nov) | 993.4B |  | 985.6B |
+| 06:00 | ZAR | M3 Money Supply (YoY) (Nov) | 6.67% |  | 7.29% |
+| 06:00 | ZAR | Private Sector Credit (Nov) | 5.28% |  | 5.56% |
+| 9 min | CHF | Official Reserves Assets (Nov) |  |  | 878.8B |
+| 39 min | HKD | M3 Money Supply (Nov) |  |  | 7.4% |
 | 10:00 | INR | Federal Fiscal Deficit (Nov) |  |  | 9,543.70B |
 | 11:30 | INR | RBI Monetary and Credit Information Review |  |  |  |
 | 12:00 | INR | Foreign Debt (USD) (Q3) |  |  | 778.2B |
