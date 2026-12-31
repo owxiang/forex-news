@@ -14,6 +14,5 @@
 | 12:00 | ZAR | Trade Balance (Nov) | 3.43B |  | 11.23B |
 | 13:30 | USD | Jobless Claims 4-Week Avg. | 186.25K |  | 184.50K |
 | 15:30 | USD | Natural Gas Storage | -79B | -92B | -101B |
-| 21 min | USD | 4-Week Bill Auction |  |  | 4.165% |
-| 21 min | USD | 8-Week Bill Auction |  |  | 4.295% |
-| 17:30 | CHF | M3 Money Supply (Nov) |  |  | 1,248.9B |
+| 16:30 | USD | 4-Week Bill Auction | 4.180% |  | 4.165% |
+| 16:30 | USD | 8-Week Bill Auction | 4.290% |  | 4.295% |
