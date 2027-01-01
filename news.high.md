@@ -1,3 +1,3 @@
-## None - High Impact Forex News
+## 01 January 2027 - High Impact Forex News
 
 There is no high impact news today.
